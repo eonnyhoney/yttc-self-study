@@ -92,6 +92,7 @@
     q.choices.forEach(function (choice) {
       var btn = document.createElement('button');
       btn.textContent = choice.text;
+      btn._choice = choice;
       btn.addEventListener('click', function () { onAnswer(choice, btn); });
       choicesEl.appendChild(btn);
     });
@@ -102,8 +103,14 @@
     state.answered = true;
 
     var buttons = Array.from(choicesEl.querySelectorAll('button'));
-    buttons.forEach(function (b) { b.disabled = true; });
-    btnEl.classList.add(choice.isCorrect ? 'correct' : 'incorrect');
+    buttons.forEach(function (b) {
+      b.disabled = true;
+      if (b._choice.isCorrect) {
+        b.classList.add('correct');
+      } else if (b === btnEl) {
+        b.classList.add('incorrect');
+      }
+    });
 
     state.progress = Storage.recordAnswer(state.progress, state.currentQuestion.id, choice.isCorrect);
     Storage.save(window.localStorage, state.progress);
