@@ -24,16 +24,50 @@ var Quiz = (function () {
     return vocab.filter(function (e) { return set[e.id]; });
   }
 
-  function pickDistractors(entry, categoryPool, fullPool, rng) {
+  // description may be empty for some entries (real source data gap);
+  // fall back to contextMeaning (never empty) whenever description text is displayed.
+  function descriptionText(entry) {
+    return entry.description || entry.contextMeaning;
+  }
+
+  // Text shown as a multiple-choice option for a given entry+direction.
+  // term-to-desc: choices are descriptions. desc-to-term: choices are terms.
+  function answerText(entry, direction) {
+    return direction === 'term-to-desc' ? descriptionText(entry) : entry.term;
+  }
+
+  // Text shown as the question prompt: the opposite field from the choices.
+  function promptText(entry, direction) {
+    return direction === 'term-to-desc' ? entry.term : descriptionText(entry);
+  }
+
+  // Selects up to 3 distractors for entry/direction, excluding both the correct
+  // entry itself and any candidate whose displayed text duplicates a text already
+  // chosen (the correct entry's text, or another distractor's text). Without this,
+  // two visually identical choices could appear with only one marked correct.
+  function pickDistractors(entry, categoryPool, fullPool, direction, rng) {
     rng = rng || Math.random;
-    var candidates = categoryPool.filter(function (e) { return e.id !== entry.id; });
-    if (candidates.length < 3) {
-      var have = {};
-      candidates.forEach(function (e) { have[e.id] = true; });
-      var extra = fullPool.filter(function (e) {
-        return e.id !== entry.id && !have[e.id];
+    var seenTexts = {};
+    seenTexts[answerText(entry, direction)] = true;
+    var seenIds = {};
+    seenIds[entry.id] = true;
+
+    function uniqueFrom(pool) {
+      var result = [];
+      pool.forEach(function (e) {
+        if (seenIds[e.id]) return;
+        var text = answerText(e, direction);
+        if (seenTexts[text]) return;
+        seenIds[e.id] = true;
+        seenTexts[text] = true;
+        result.push(e);
       });
-      candidates = candidates.concat(extra);
+      return result;
+    }
+
+    var candidates = uniqueFrom(categoryPool);
+    if (candidates.length < 3) {
+      candidates = candidates.concat(uniqueFrom(fullPool));
     }
     return shuffle(candidates, rng).slice(0, 3);
   }
@@ -46,14 +80,11 @@ var Quiz = (function () {
   function generateQuestion(entry, categoryPool, fullPool, rng) {
     rng = rng || Math.random;
     var direction = rng() > 0.5 ? 'term-to-desc' : 'desc-to-term';
-    var distractors = pickDistractors(entry, categoryPool, fullPool, rng);
-    var getText = direction === 'term-to-desc'
-      ? function (e) { return e.description; }
-      : function (e) { return e.term; };
-    var prompt = direction === 'term-to-desc' ? entry.term : entry.description;
+    var distractors = pickDistractors(entry, categoryPool, fullPool, direction, rng);
+    var prompt = promptText(entry, direction);
     var choiceEntries = shuffle([entry].concat(distractors), rng);
     var choices = choiceEntries.map(function (e) {
-      return { text: getText(e), isCorrect: e.id === entry.id };
+      return { text: answerText(e, direction), isCorrect: e.id === entry.id };
     });
     return {
       id: entry.id,

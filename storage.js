@@ -18,7 +18,13 @@ var Storage = (function () {
   }
 
   function save(store, progress) {
-    store.setItem(STORAGE_KEY, JSON.stringify(progress));
+    try {
+      store.setItem(STORAGE_KEY, JSON.stringify(progress));
+    } catch (e) {
+      // localStorage can throw (e.g. Safari SecurityError on file:// origin).
+      // Progress persistence is best-effort; the quiz must keep working without it.
+      return;
+    }
   }
 
   function recordAnswer(progress, id, isCorrect) {

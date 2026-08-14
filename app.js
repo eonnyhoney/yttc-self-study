@@ -14,6 +14,7 @@
   var filtersEl = document.getElementById('category-filters');
   var startBtn = document.getElementById('start-btn');
   var wrongOnlyBtn = document.getElementById('wrong-only-btn');
+  var wrongOnlyNoticeEl = document.getElementById('wrong-only-notice');
   var progressEl = document.getElementById('progress-indicator');
   var promptEl = document.getElementById('prompt');
   var choicesEl = document.getElementById('choices');
@@ -55,11 +56,19 @@
   }
 
   function updateWrongOnlyButtonState() {
-    wrongOnlyBtn.disabled = Storage.wrongIds(state.progress).length === 0;
+    var hasWrong = Storage.wrongIds(state.progress).length > 0;
+    wrongOnlyBtn.disabled = !hasWrong;
+    wrongOnlyNoticeEl.hidden = hasWrong;
   }
 
   function startQuiz(pool) {
-    if (pool.length === 0) return;
+    if (pool.length === 0) {
+      // Covers stale wrong-ids: Storage says there are wrong answers, but none of
+      // those ids match a current window.VOCAB entry (e.g. vocab data regenerated).
+      wrongOnlyNoticeEl.hidden = false;
+      return;
+    }
+    wrongOnlyNoticeEl.hidden = true;
     state.pool = pool;
     setupEl.hidden = true;
     quizEl.hidden = false;
