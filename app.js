@@ -1,0 +1,138 @@
+(function () {
+  var CATEGORIES = Array.from(new Set(window.VOCAB.map(function (e) { return e.category; })));
+
+  var state = {
+    pool: [],
+    categoryPool: {},
+    progress: {},
+    currentQuestion: null,
+    answered: false
+  };
+
+  var setupEl = document.getElementById('setup');
+  var quizEl = document.getElementById('quiz');
+  var filtersEl = document.getElementById('category-filters');
+  var startBtn = document.getElementById('start-btn');
+  var wrongOnlyBtn = document.getElementById('wrong-only-btn');
+  var progressEl = document.getElementById('progress-indicator');
+  var promptEl = document.getElementById('prompt');
+  var choicesEl = document.getElementById('choices');
+  var feedbackEl = document.getElementById('feedback');
+  var nextBtn = document.getElementById('next-btn');
+  var quitBtn = document.getElementById('quit-btn');
+
+  function buildCategoryIndex() {
+    var idx = {};
+    CATEGORIES.forEach(function (c) {
+      idx[c] = window.VOCAB.filter(function (e) { return e.category === c; });
+    });
+    return idx;
+  }
+  state.categoryPool = buildCategoryIndex();
+
+  function renderFilters() {
+    filtersEl.innerHTML = '';
+    CATEGORIES.forEach(function (c) {
+      var label = document.createElement('label');
+      var input = document.createElement('input');
+      input.type = 'checkbox';
+      input.value = c;
+      input.checked = true;
+      input.addEventListener('change', updateStartButtonState);
+      label.appendChild(input);
+      label.appendChild(document.createTextNode(' ' + c));
+      filtersEl.appendChild(label);
+    });
+  }
+
+  function selectedCategories() {
+    return Array.from(filtersEl.querySelectorAll('input[type=checkbox]:checked'))
+      .map(function (el) { return el.value; });
+  }
+
+  function updateStartButtonState() {
+    startBtn.disabled = selectedCategories().length === 0;
+  }
+
+  function updateWrongOnlyButtonState() {
+    wrongOnlyBtn.disabled = Storage.wrongIds(state.progress).length === 0;
+  }
+
+  function startQuiz(pool) {
+    if (pool.length === 0) return;
+    state.pool = pool;
+    setupEl.hidden = true;
+    quizEl.hidden = false;
+    nextQuestion();
+  }
+
+  function nextQuestion() {
+    state.answered = false;
+    feedbackEl.hidden = true;
+    nextBtn.hidden = true;
+    var entry = Quiz.pickNextEntry(state.pool);
+    var categoryPool = state.categoryPool[entry.category] || state.pool;
+    state.currentQuestion = Quiz.generateQuestion(entry, categoryPool, window.VOCAB);
+    renderQuestion(state.currentQuestion);
+    progressEl.textContent = '남은 오답 노트: ' + Storage.wrongIds(state.progress).length + '개';
+  }
+
+  function renderQuestion(q) {
+    promptEl.textContent = q.prompt;
+    choicesEl.innerHTML = '';
+    q.choices.forEach(function (choice) {
+      var btn = document.createElement('button');
+      btn.textContent = choice.text;
+      btn.addEventListener('click', function () { onAnswer(choice, btn); });
+      choicesEl.appendChild(btn);
+    });
+  }
+
+  function onAnswer(choice, btnEl) {
+    if (state.answered) return;
+    state.answered = true;
+
+    var buttons = Array.from(choicesEl.querySelectorAll('button'));
+    buttons.forEach(function (b) { b.disabled = true; });
+    btnEl.classList.add(choice.isCorrect ? 'correct' : 'incorrect');
+
+    state.progress = Storage.recordAnswer(state.progress, state.currentQuestion.id, choice.isCorrect);
+    Storage.save(window.localStorage, state.progress);
+    updateWrongOnlyButtonState();
+
+    var entry = state.currentQuestion.entry;
+    var lines = [
+      choice.isCorrect ? '정답!' : '오답',
+      '산스크리트: ' + (entry.sanskrit || '-'),
+      '발음기호: ' + (entry.pronunciation || '-'),
+      '동의어: ' + (entry.synonyms || '-'),
+      '페이지: ' + (entry.page || '-')
+    ];
+    feedbackEl.textContent = lines.join(' / ');
+    feedbackEl.hidden = false;
+    nextBtn.hidden = false;
+  }
+
+  startBtn.addEventListener('click', function () {
+    var cats = selectedCategories();
+    startQuiz(Quiz.filterByCategories(window.VOCAB, cats));
+  });
+
+  wrongOnlyBtn.addEventListener('click', function () {
+    var ids = Storage.wrongIds(state.progress);
+    startQuiz(Quiz.filterByIds(window.VOCAB, ids));
+  });
+
+  nextBtn.addEventListener('click', nextQuestion);
+
+  quitBtn.addEventListener('click', function () {
+    quizEl.hidden = true;
+    setupEl.hidden = false;
+    updateWrongOnlyButtonState();
+  });
+
+  state.progress = Storage.load(window.localStorage);
+  renderFilters();
+  updateStartButtonState();
+  updateWrongOnlyButtonState();
+})();
