@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YTTC 단어 퀴즈</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>YTTC 단어 퀴즈</h1>
+
+  <section id="setup">
+    <h2>범위 선택</h2>
+    <div id="category-filters"></div>
+    <button id="start-btn">퀴즈 시작</button>
+    <button id="wrong-only-btn">틀린 것만 다시 풀기</button>
+  </section>
+
+  <section id="quiz" hidden>
+    <p id="progress-indicator"></p>
+    <p id="prompt"></p>
+    <div id="choices"></div>
+    <div id="feedback" hidden></div>
+    <button id="next-btn" hidden>다음 문제</button>
+    <button id="quit-btn">종료</button>
+  </section>
+
+  <script src="data/vocab.js"></script>
+  <script src="quiz.js"></script>
+  <script src="storage.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
