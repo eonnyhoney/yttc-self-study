@@ -1,0 +1,52 @@
+var Storage = (function () {
+  var STORAGE_KEY = 'ttc-vocab-quiz-progress-v1';
+
+  function load(store) {
+    var raw;
+    try {
+      raw = store.getItem(STORAGE_KEY);
+    } catch (e) {
+      return {};
+    }
+    if (!raw) return {};
+    try {
+      var parsed = JSON.parse(raw);
+      return (parsed && typeof parsed === 'object') ? parsed : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function save(store, progress) {
+    store.setItem(STORAGE_KEY, JSON.stringify(progress));
+  }
+
+  function recordAnswer(progress, id, isCorrect) {
+    var next = {};
+    Object.keys(progress).forEach(function (k) {
+      next[k] = progress[k];
+    });
+    if (isCorrect) {
+      delete next[id];
+    } else {
+      next[id] = true;
+    }
+    return next;
+  }
+
+  function wrongIds(progress) {
+    return Object.keys(progress);
+  }
+
+  return {
+    STORAGE_KEY: STORAGE_KEY,
+    load: load,
+    save: save,
+    recordAnswer: recordAnswer,
+    wrongIds: wrongIds
+  };
+})();
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = Storage;
+}
