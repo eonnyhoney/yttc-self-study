@@ -152,11 +152,32 @@ button:disabled {
   margin: 0 0 0.75rem;
 }
 
+#question-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  margin: 0 0 0.5rem;
+}
+
 #prompt {
-  font-size: 1.2rem;
-  font-weight: 700;
   line-height: 1.5;
   margin: 0 0 1.25rem;
+}
+
+/* Asking for a word's meaning: the word is short, so show it large. */
+#prompt.prompt-term {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Asking which word matches a description: the description is a sentence,
+   so keep it at body size and readable rather than blown up as a heading. */
+#prompt.prompt-desc {
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--text);
 }
 
 #choices {

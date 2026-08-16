@@ -38,9 +38,37 @@ var Quiz = (function () {
     return direction === 'term-to-desc' ? descriptionText(entry, lang) : entry.term;
   }
 
+  // Escapes a term for safe use inside a RegExp.
+  function escapeRegExp(s) {
+    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  // Descriptions sometimes state their own term verbatim (~26% of the English
+  // set). When the description is the prompt and the term is the answer, that
+  // gives the answer away, so blank it out into a fill-in-the-blank instead.
+  //
+  // Matching is word-bounded, so a short term does not get blanked out of
+  // unrelated words it happens to sit inside ("HA" must not gut "HATHA").
+  // The boundary is only applied on an edge that is actually a word character,
+  // so terms wrapped in punctuation — 'TRUL KHOR (YANTRA YOGA)', '"push the
+  // floor away"' — still match.
+  // Common English inflections, so 'shloka' also blanks 'shlokas' and 'attain'
+  // also blanks 'attaining'. Deliberately narrow: it must not swallow a
+  // genuinely different word built on the same root (PRANA vs pranayama).
+  var INFLECTIONS = '(?:s|es|ed|d|ing|ly)?';
+
+  function maskTerm(text, term) {
+    if (!text || !term) return text;
+    var body = escapeRegExp(term);
+    var head = /^\w/.test(term) ? '\\b' : '';
+    var tail = /\w$/.test(term) ? INFLECTIONS + '\\b' : '';
+    return text.replace(new RegExp(head + body + tail, 'gi'), '____');
+  }
+
   // Text shown as the question prompt: the opposite field from the choices.
   function promptText(entry, direction, lang) {
-    return direction === 'term-to-desc' ? entry.term : descriptionText(entry, lang);
+    if (direction === 'term-to-desc') return entry.term;
+    return maskTerm(descriptionText(entry, lang), entry.term);
   }
 
   // Selects up to 3 distractors for entry/direction, excluding both the correct

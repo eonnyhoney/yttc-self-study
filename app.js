@@ -18,6 +18,7 @@
   var wrongOnlyBtn = document.getElementById('wrong-only-btn');
   var wrongOnlyNoticeEl = document.getElementById('wrong-only-notice');
   var progressEl = document.getElementById('progress-indicator');
+  var questionLabelEl = document.getElementById('question-label');
   var promptEl = document.getElementById('prompt');
   var choicesEl = document.getElementById('choices');
   var feedbackEl = document.getElementById('feedback');
@@ -90,8 +91,15 @@
     progressEl.textContent = '남은 오답 노트: ' + Storage.wrongIds(state.progress).length + '개';
   }
 
+  var QUESTION_LABELS = {
+    'term-to-desc': '다음 단어의 뜻은?',
+    'desc-to-term': '다음 설명에 해당하는 단어는?'
+  };
+
   function renderQuestion(q) {
+    questionLabelEl.textContent = QUESTION_LABELS[q.direction];
     promptEl.textContent = q.prompt;
+    promptEl.className = q.direction === 'term-to-desc' ? 'prompt-term' : 'prompt-desc';
     choicesEl.innerHTML = '';
     q.choices.forEach(function (choice) {
       var btn = document.createElement('button');
