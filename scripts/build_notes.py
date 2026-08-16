@@ -86,7 +86,22 @@ def render_anatomy_essays(questions):
     return out
 
 
-def render_asana_pose_table(questions):
+def render_asana_pose_table(questions, units):
+    # The pose classification reference already spells "Sanskrit (English)" for
+    # every studied pose; reuse it so the quick-reference table doesn't repeat
+    # a second, possibly-drifting name list.
+    name_map = {}
+    ref = next((u for u in units if u['id'] == 'asana.pose-classification-reference'), None)
+    if ref:
+        for pose, _cls in ref['rows']:
+            base = pose.split(' (')[0].strip()
+            name_map[base] = pose
+            # "Tadasana/Samasthiti (Mountain Pose)" is filed under either half
+            # of the slash elsewhere in the data, so both need to resolve.
+            if '/' in base:
+                for alt in base.split('/'):
+                    name_map.setdefault(alt.strip(), pose)
+
     poses = questions  # list of mc questions with a "Pose — Area" topic
     grouped = {}
     order = []
@@ -109,7 +124,7 @@ def render_asana_pose_table(questions):
             + ('<p class="n-ko"><span class="n-tag">KO</span>' + esc(areas[key][1]) + '</p>' if areas[key][1] else '')
         ) if key in areas else '<span class="n-empty">—</span>'
         rows.append(
-            '<tr><th>' + esc(name) + '</th>'
+            '<tr><th>' + esc(name_map.get(name, name)) + '</th>'
             '<td>' + cell('Benefits') + '</td>'
             '<td>' + cell('Contraindications') + '</td>'
             '<td>' + cell('Cueing') + '</td></tr>'
@@ -186,7 +201,7 @@ def main():
         anatomy=render_subject_units(units, 'Anatomy'),
         anatomy_essays=render_anatomy_essays(questions),
         asana=render_subject_units(units, 'Asana'),
-        asana_poses=render_asana_pose_table(asana_mc),
+        asana_poses=render_asana_pose_table(asana_mc, units),
     )
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write(page)
