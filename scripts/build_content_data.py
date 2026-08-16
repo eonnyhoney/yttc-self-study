@@ -53,6 +53,14 @@ def validate(units, questions):
         elif t == 'fact':
             if not u.get('prompt') or not u.get('answer'):
                 errors.append('%s: fact needs prompt and answer' % u['id'])
+            distractors = u.get('distractors') or []
+            if len(distractors) != 3:
+                errors.append('%s: fact needs exactly 3 distractors, has %d'
+                              % (u['id'], len(distractors)))
+            if u.get('answer') in distractors:
+                errors.append('%s: a distractor equals the correct answer' % u['id'])
+            if len(set(distractors)) != len(distractors):
+                errors.append('%s: duplicate distractors' % u['id'])
         elif t == 'pair':
             for side in ('left', 'right'):
                 v = u.get(side)

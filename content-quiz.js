@@ -381,11 +381,15 @@ var ContentQuiz = (function (Quiz) {
   }
 
   function factRecognition(unit, pool, all, rng) {
-    var others = rankedCandidates(unit.answer,
+    // Authored distractors are wrong variants of THIS fact, so the choices
+    // cannot be told apart by topic alone the way picking from other facts
+    // would allow. Cross-fact answers only fill in if a unit lacks them.
+    var authored = shuffle((unit.distractors || []).slice(), rng);
+    var crossFact = rankedCandidates(unit.answer,
       shuffle(harvest(pool, 'answer', unit.id), rng),
       shuffle(harvest(all, 'answer', unit.id), rng)
     );
-    var choices = buildChoices(unit.answer, others, rng);
+    var choices = buildChoices(unit.answer, authored.concat(crossFact), rng);
     if (!choices) return null;
     var q = base(unit, 'fact-mc');
     q.prompt = unit.prompt;
