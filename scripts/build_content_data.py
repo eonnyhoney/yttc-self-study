@@ -7,7 +7,7 @@ UNITS_OUT = os.path.join(BASE, 'data', 'knowledge-units.js')
 QUESTIONS_OUT = os.path.join(BASE, 'data', 'content-questions.js')
 
 SUBJECTS = {'Philosophy', 'Meditation', 'Anatomy', 'Asana'}
-UNIT_TYPES = {'ordered-list', 'set', 'table', 'fact', 'pair'}
+UNIT_TYPES = {'ordered-list', 'set', 'table', 'fact', 'pair', 'cloze'}
 QUESTION_TYPES = {'mc', 'ox', 'essay'}
 
 
@@ -56,6 +56,20 @@ def validate(units, questions):
                 v = u.get(side)
                 if not isinstance(v, dict) or not v.get('en'):
                     errors.append('%s: %s needs en' % (u['id'], side))
+        elif t == 'cloze':
+            text = u.get('text') or ''
+            blanks = u.get('blanks') or []
+            if not text:
+                errors.append('%s: cloze needs text' % u['id'])
+            if not 1 <= len(blanks) <= 3:
+                errors.append('%s: cloze needs 1-3 blanks, has %d' % (u['id'], len(blanks)))
+            for b in blanks:
+                # The generator blanks by exact substring, so a blank that is
+                # not in the text would silently produce an unanswerable item.
+                if b not in text:
+                    errors.append('%s: blank %r not found in text' % (u['id'], b))
+                elif len(b) > len(text) * 0.6:
+                    errors.append('%s: blank %r covers most of the sentence' % (u['id'], b))
 
     for q in questions:
         for key in ('id', 'subject', 'source', 'type', 'question'):

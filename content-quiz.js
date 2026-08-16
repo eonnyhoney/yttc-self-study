@@ -143,8 +143,14 @@ var ContentQuiz = (function (Quiz) {
     return q2;
   }
 
+  // Many topics state their own count ("The 4 Bandhas of Hatha Yoga
+  // Pradipika"), which would print the answer inside the question.
+  function topicStatesCount(unit) {
+    return new RegExp('\\b' + unit.items.length + '\\b').test(unit.topic);
+  }
+
   function setRecognition(unit, pool, rng) {
-    if ((rng || Math.random)() < 0.5) {
+    if ((rng || Math.random)() < 0.5 && !topicStatesCount(unit)) {
       var counts = numericChoices(unit.items.length, rng);
       if (counts) {
         var q = base(unit, 'count');
@@ -192,13 +198,36 @@ var ContentQuiz = (function (Quiz) {
     );
   }
 
+  // Some cells are placeholders where the manual has nothing to state (the
+  // crown chakra has no element or mantra). Asking "which one has element
+  // '-'?" tests nothing, so those cells are never the subject of a question.
+  function isPlaceholder(cell) {
+    var v = String(cell == null ? '' : cell).trim();
+    return v === '' || v === '-' || v === '--' || v.toLowerCase() === 'n/a';
+  }
+
+  // Picks a (row, column) whose cell carries real content.
+  function pickCell(unit, rng) {
+    var candidates = [];
+    unit.rows.forEach(function (row, r) {
+      for (var c = 1; c < unit.columns.length; c++) {
+        if (!isPlaceholder(row[c])) candidates.push({ r: r, c: c });
+      }
+    });
+    if (candidates.length === 0) return null;
+    return pick(candidates, rng);
+  }
+
   function tableRecognition(unit, rng) {
     var rows = unit.rows;
-    var colIdx = 1 + Math.floor((rng || Math.random)() * (unit.columns.length - 1));
-    var rowIdx = Math.floor((rng || Math.random)() * rows.length);
+    var at = pickCell(unit, rng);
+    if (!at) return null;
+    var colIdx = at.c;
+    var rowIdx = at.r;
     var correct = rows[rowIdx][colIdx];
     var others = rows.filter(function (_, i) { return i !== rowIdx; })
-      .map(function (r) { return r[colIdx]; });
+      .map(function (r) { return r[colIdx]; })
+      .filter(function (v) { return !isPlaceholder(v); });
     var choices = buildChoices(correct, shuffle(others, rng), rng);
     if (!choices) return null;
     var q = base(unit, 'cell-lookup');
@@ -210,8 +239,10 @@ var ContentQuiz = (function (Quiz) {
   function tableRecall(unit, rng) {
     var rows = unit.rows;
     if ((rng || Math.random)() < 0.5) {
-      var colIdx = 1 + Math.floor((rng || Math.random)() * (unit.columns.length - 1));
-      var rowIdx = Math.floor((rng || Math.random)() * rows.length);
+      var at = pickCell(unit, rng);
+      if (!at) return null;
+      var colIdx = at.c;
+      var rowIdx = at.r;
       var others = rows.filter(function (_, i) { return i !== rowIdx; })
         .map(function (r) { return r[0]; });
       var choices = buildChoices(rows[rowIdx][0], shuffle(others, rng), rng);
@@ -224,13 +255,20 @@ var ContentQuiz = (function (Quiz) {
       }
     }
     var r = pick(rows, rng);
-    var attrs = unit.columns.slice(1);
+    var attrs = [];
+    for (var c = 1; c < unit.columns.length; c++) {
+      if (!isPlaceholder(r[c])) attrs.push({ name: unit.columns[c], value: r[c] });
+    }
+    if (attrs.length === 0) return null;
+    var lines = attrs.map(function (a) { return a.name + ': ' + a.value; });
     return selfCheckQuestion(
       unit,
       'row-recall',
-      'In "' + unit.topic + '", give the ' + attrs.join(' and ').toLowerCase() + ' of ' + r[0] + '.',
-      attrs.map(function (c, i) { return c + ': ' + r[i + 1]; }).join('\n'),
-      attrs.map(function (c, i) { return c + ': ' + r[i + 1]; })
+      'In "' + unit.topic + '", give the ' +
+        attrs.map(function (a) { return a.name.toLowerCase(); }).join(' and ') +
+        ' of ' + r[0] + '.',
+      lines.join('\n'),
+      lines
     );
   }
 
@@ -282,6 +320,43 @@ var ContentQuiz = (function (Quiz) {
     );
   }
 
+  // Cloze items quote the manual's own sentence, so the learner rehearses its
+  // literal wording rather than a paraphrase.
+  function clozeBlank(unit, rng) {
+    var blank = pick(unit.blanks, rng);
+    return {
+      blank: blank,
+      text: unit.text.split(blank).join('______')
+    };
+  }
+
+  function clozeRecognition(unit, pool, rng) {
+    var made = clozeBlank(unit, rng);
+    // Distractors are other manual blanks of comparable shape, so the gap
+    // cannot be filled by grammar or length alone.
+    var want = shapeOf(made.blank);
+    var same = [];
+    var rest = [];
+    shuffle(pool, rng).forEach(function (u) {
+      if (u.type !== 'cloze' || u.id === unit.id) return;
+      (u.blanks || []).forEach(function (b) {
+        (shapeOf(b) === want ? same : rest).push(b);
+      });
+    });
+    var choices = buildChoices(made.blank, same.concat(rest), rng);
+    if (!choices) return null;
+    var q = base(unit, 'cloze-mc');
+    q.prompt = made.text;
+    q.choices = choices;
+    return q;
+  }
+
+  function clozeRecall(unit, rng) {
+    var made = clozeBlank(unit, rng);
+    var q = selfCheckQuestion(unit, 'cloze-recall', made.text, unit.text, [made.blank]);
+    return q;
+  }
+
   // --- dispatch ------------------------------------------------------------
 
   // Tries the tier's generators, then falls back to the other tier, so a unit
@@ -308,16 +383,38 @@ var ContentQuiz = (function (Quiz) {
     } else if (unit.type === 'pair') {
       recognition.push(function () { return pairRecognition(unit, pool, rng); });
       recall.push(function () { return pairRecall(unit, rng); });
+    } else if (unit.type === 'cloze') {
+      recognition.push(function () { return clozeRecognition(unit, pool, rng); });
+      recall.push(function () { return clozeRecall(unit, rng); });
     }
 
     var primary = tier === 'recall' ? recall : recognition;
     var fallback = tier === 'recall' ? recognition : recall;
     var order = shuffle(primary, rng).concat(shuffle(fallback, rng));
+    var salvage = null;
     for (var i = 0; i < order.length; i++) {
       var q = order[i]();
-      if (q) return q;
+      if (!q) continue;
+      if (!leaksAnswer(q)) return q;
+      // Keep it only as a last resort: a leaked question still teaches
+      // something, but any non-leaking format is preferable.
+      if (!salvage) salvage = q;
     }
-    return null;
+    return salvage;
+  }
+
+  // True when the correct choice is already printed in the question. This
+  // happens where a topic names its own answer ("The 7 Major Chakras" asked
+  // for the number of Sahasrara), and it turns the question into a giveaway.
+  function leaksAnswer(q) {
+    if (q.selfCheck || !q.choices) return false;
+    var correct = null;
+    q.choices.forEach(function (c) { if (c.isCorrect) correct = c.text; });
+    if (!correct) return false;
+    var body = String(correct).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    var head = /^\w/.test(correct) ? '\\b' : '';
+    var tail = /\w$/.test(correct) ? '\\b' : '';
+    return new RegExp(head + body + tail).test(q.prompt);
   }
 
   // Authored questions are already written; normalise them into the same shape
