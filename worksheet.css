@@ -1,0 +1,90 @@
+/* Fill-in-the-blank worksheet: optimized for "read, write, then check", not
+   for scanning. Larger line-height and a real writing line for the blanks. */
+
+.ws-page {
+  scroll-margin-top: 1rem;
+  margin: 2.5rem 0;
+}
+
+.ws-page h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.4rem;
+  margin: 0 0 1.25rem;
+}
+
+.ws-src {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.ws-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ws-item {
+  margin-bottom: 1.4rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px dashed var(--border);
+}
+
+.ws-item:last-child {
+  border-bottom: none;
+}
+
+.ws-num {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.ws-sentence {
+  font-size: 1.02rem;
+  line-height: 2.1;
+  margin: 0;
+}
+
+.blank {
+  display: inline-block;
+  min-width: 5.5rem;
+  padding: 0 0.2rem;
+  border-bottom: 1.5px solid var(--text);
+  text-align: center;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.75rem;
+  vertical-align: baseline;
+}
+
+.ws-answers {
+  margin-top: 1rem;
+}
+
+.ws-answers summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--accent);
+  padding: 0.5rem 0;
+}
+
+.ws-answer-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 0.92rem;
+}
+
+.ws-answer-list b {
+  color: var(--text);
+}
+
+@media print {
+  .ws-answers:not([open]) { display: none; }
+  .n-toc { display: none; }
+  .blank { border-bottom-color: #000; }
+}
