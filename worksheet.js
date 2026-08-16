@@ -2,8 +2,8 @@
 // write on. Autosaves to localStorage per input so a refresh (or coming back
 // after checking answers) doesn't lose what was filled in.
 (function () {
-  var STORAGE_KEY = 'ttc-recap-worksheet-v1';
-  var REVEALED_KEY = 'ttc-recap-worksheet-revealed-v1';
+  var STORAGE_KEY = Storage.WORKSHEET_KEY;
+  var REVEALED_KEY = Storage.WORKSHEET_REVEALED_KEY;
 
   function loadJSON(key) {
     try {

@@ -38,6 +38,29 @@ PAGE = """<!doctype html>
 {cards}
   </div>
 </section>
+
+<section id="sync-section">
+  <h2>Move progress to another device</h2>
+  <p class="sync-note">
+    Progress lives only in this browser. Export it here, send the text to
+    the other device (Notes, Messages, AirDrop), then paste it into Import
+    there.
+  </p>
+  <div class="sync-block">
+    <h3>Export from this device</h3>
+    <button id="sync-export-btn">Export progress</button>
+    <textarea id="sync-export-area" readonly hidden></textarea>
+    <button id="sync-copy-btn" hidden>Copy to clipboard</button>
+  </div>
+  <div class="sync-block">
+    <h3>Import into this device</h3>
+    <textarea id="sync-import-area" placeholder="Paste exported text here"></textarea>
+    <button id="sync-import-btn">Import progress</button>
+  </div>
+  <p id="sync-status" class="sync-status"></p>
+</section>
+<script src="storage.js"></script>
+<script src="sync.js"></script>
 """ + BODY_SCRIPT + """
 </body>
 </html>

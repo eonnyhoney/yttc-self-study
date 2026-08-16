@@ -3,6 +3,11 @@ var Storage = (function () {
   // Content quiz progress is a different shape ({streak, seen} per item, not a
   // wrong-set), so it gets its own key rather than sharing the vocab one.
   var CONTENT_KEY = 'ttc-content-quiz-progress-v1';
+  // Worksheet's own keys, defined here (not just inside worksheet.js) so
+  // sync.js can list every progress key in one place without redeclaring
+  // the same strings a second time.
+  var WORKSHEET_KEY = 'ttc-recap-worksheet-v1';
+  var WORKSHEET_REVEALED_KEY = 'ttc-recap-worksheet-revealed-v1';
 
   function load(store, key) {
     var raw;
@@ -50,6 +55,8 @@ var Storage = (function () {
   return {
     STORAGE_KEY: STORAGE_KEY,
     CONTENT_KEY: CONTENT_KEY,
+    WORKSHEET_KEY: WORKSHEET_KEY,
+    WORKSHEET_REVEALED_KEY: WORKSHEET_REVEALED_KEY,
     load: load,
     save: save,
     recordAnswer: recordAnswer,
