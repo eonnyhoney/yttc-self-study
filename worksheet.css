@@ -111,6 +111,46 @@
   background: var(--incorrect-bg);
 }
 
+/* Revealed via "give up": distinct from is-correct so it's honest about not
+   having been answered, and disabled since there's nothing left to check. */
+.blank-input.is-revealed {
+  color: var(--text-muted);
+  border-bottom-color: var(--border);
+  background: transparent;
+  font-style: italic;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+.give-up-btn {
+  font: inherit;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px dashed var(--border);
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+  cursor: pointer;
+  line-height: 1.6;
+}
+
+.give-up-btn:hover:not(:disabled) {
+  color: var(--incorrect-border);
+  border-color: var(--incorrect-border);
+}
+
+.give-up-btn:disabled {
+  color: var(--border);
+  border-style: solid;
+  cursor: default;
+}
+
+@media print {
+  .give-up-btn { display: none; }
+}
+
 .ws-answers {
   margin-top: 1rem;
 }

@@ -3,10 +3,11 @@
 // after checking answers) doesn't lose what was filled in.
 (function () {
   var STORAGE_KEY = 'ttc-recap-worksheet-v1';
+  var REVEALED_KEY = 'ttc-recap-worksheet-revealed-v1';
 
-  function load() {
+  function loadJSON(key) {
     try {
-      var raw = window.localStorage.getItem(STORAGE_KEY);
+      var raw = window.localStorage.getItem(key);
       var parsed = raw ? JSON.parse(raw) : {};
       return (parsed && typeof parsed === 'object') ? parsed : {};
     } catch (e) {
@@ -14,13 +15,16 @@
     }
   }
 
-  function save(values) {
+  function saveJSON(key, obj) {
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(values));
+      window.localStorage.setItem(key, JSON.stringify(obj));
     } catch (e) {
       // Best-effort; typing still works without persistence.
     }
   }
+
+  var load = function () { return loadJSON(STORAGE_KEY); };
+  var save = function (values) { saveJSON(STORAGE_KEY, values); };
 
   function autoGrow(input) {
     // A hidden mirror measures the text's rendered width so the box grows
@@ -59,8 +63,56 @@
     input.classList.toggle('is-incorrect', !ok);
   }
 
+  // Giving up on a blank writes it into the exact progress store the
+  // Content quiz's SRS reads (same Storage key, same record() call an
+  // actual wrong answer there would produce), so the concept comes back
+  // more often next time that quiz runs — this worksheet has no review
+  // mode of its own, and doesn't need one.
+  function markWrongInContentQuiz(unitId) {
+    if (typeof Storage === 'undefined' || typeof Srs === 'undefined') return;
+    var progress = Storage.load(window.localStorage, Storage.CONTENT_KEY);
+    progress = Srs.record(progress, unitId, false);
+    Storage.save(window.localStorage, progress, Storage.CONTENT_KEY);
+  }
+
+  function revealWrap(wrap, revealed) {
+    var wordInputs = wrap.querySelectorAll('.blank-input');
+    wordInputs.forEach(function (input) {
+      input.value = input.dataset.answer;
+      autoGrow(input);
+      input.disabled = true;
+      input.classList.remove('is-correct', 'is-incorrect');
+      input.classList.add('is-revealed');
+    });
+    var btn = wrap.querySelector('.give-up-btn');
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = 'revealed';
+    }
+    revealed[wrap.dataset.blank] = true;
+  }
+
   var values = load();
-  var inputs = document.querySelectorAll('.blank-input');
+  var revealed = loadJSON(REVEALED_KEY);
+
+  var wraps = document.querySelectorAll('.blank-wrap');
+  wraps.forEach(function (wrap) {
+    if (revealed[wrap.dataset.blank]) {
+      revealWrap(wrap, revealed);
+      return; // Restored as revealed — no need to wire typing on it.
+    }
+
+    var btn = wrap.querySelector('.give-up-btn');
+    if (btn) {
+      btn.addEventListener('click', function () {
+        revealWrap(wrap, revealed);
+        saveJSON(REVEALED_KEY, revealed);
+        markWrongInContentQuiz(wrap.dataset.unit);
+      });
+    }
+  });
+
+  var inputs = document.querySelectorAll('.blank-input:not(:disabled)');
   inputs.forEach(function (input) {
     var key = input.dataset.key;
     if (values[key]) input.value = values[key];

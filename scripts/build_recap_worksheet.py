@@ -25,10 +25,12 @@ def esc(s):
     return html.escape(str(s if s is not None else ''), quote=False)
 
 
-def render_blank_group(n, answer, blank_id):
+def render_blank_group(n, answer, blank_id, unit_id):
     """One blank's input(s). A multi-word answer gets one input per word —
     the classic worksheet convention of a line per word — so the number of
-    blanks itself hints how many words are expected."""
+    blanks itself hints how many words are expected. `unit_id` lets the give-up
+    button record the miss against the same id the Content quiz's SRS tracks,
+    so giving up here actually resurfaces the concept there."""
     words = answer.split()
     inputs = []
     for wi, word in enumerate(words):
@@ -39,9 +41,10 @@ def render_blank_group(n, answer, blank_id):
             'autocomplete="off" autocapitalize="off" spellcheck="false">'
         )
     return (
-        '<span class="blank-wrap">'
+        '<span class="blank-wrap" data-unit="' + esc(unit_id) + '" data-blank="' + esc(blank_id) + '">'
         '<span class="blank-n">(' + str(n) + ')</span>'
         + ''.join(inputs) +
+        '<button type="button" class="give-up-btn" title="Reveal this answer and add it to the review queue">give up</button>'
         '</span>'
     )
 
@@ -70,7 +73,7 @@ def numbered_blanks(text, blanks, unit_id=None):
             out.append('<span class="blank">(' + str(i) + ')</span>')
         else:
             blank_id = esc(unit_id) + '__' + str(i)
-            out.append(render_blank_group(i, b, blank_id))
+            out.append(render_blank_group(i, b, blank_id, unit_id))
         key.append((i, b))
         last = end
     out.append(esc(text[last:]))
@@ -127,6 +130,8 @@ PAGE_TEMPLATE = """<!doctype html>
   <p class="n-sub">The 5 recap pages, blanked out. Fill from memory, then open each page's answers to check.</p>
 </header>
 {sections}
+<script src="storage.js"></script>
+<script src="srs.js"></script>
 <script src="worksheet.js"></script>
 </body>
 </html>
