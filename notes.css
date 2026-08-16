@@ -15,15 +15,37 @@ body.notes-page {
   margin: 0.25rem 0 1.25rem;
 }
 
+/* Sticky so the way back and the section jumps stay reachable on a long
+   page; -1.25rem cancels body's own side padding so the bar's background
+   reaches the viewport edge instead of leaving the page background exposed
+   on either side while it's pinned. */
 .n-toc {
+  position: sticky;
+  top: 0;
+  z-index: 20;
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: 0.5rem;
-  padding-bottom: 1.5rem;
+  margin: 0 -1.25rem 1.5rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
 }
 
-.n-toc a {
+.n-logo {
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--text);
+  text-decoration: none;
+  margin-right: 0.5rem;
+}
+
+.n-logo:hover {
+  color: var(--accent);
+}
+
+.n-toc a:not(.n-logo) {
   padding: 0.35rem 0.8rem;
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -33,7 +55,7 @@ body.notes-page {
   font-weight: 600;
 }
 
-.n-toc a:hover {
+.n-toc a:not(.n-logo):hover {
   border-color: var(--accent);
   color: var(--accent);
 }

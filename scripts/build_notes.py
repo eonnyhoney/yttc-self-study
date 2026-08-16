@@ -154,15 +154,16 @@ PAGE_TEMPLATE = """<!doctype html>
 </head>
 <body class="notes-page">
 <header class="n-header">
-  <h1>YTTC Exam Notes</h1>
-  <p class="n-sub">Everything the exam draws from, in one pass. English first, Korean underneath.</p>
   <nav class="n-toc">
+    <a href="index.html" class="n-logo">YTTC Study</a>
     <a href="#philosophy">Philosophy</a>
     <a href="#meditation">Meditation</a>
     <a href="#anatomy">Anatomy</a>
     <a href="#asana">Asana</a>
     <a href="index.html" class="n-back">← Back to quiz</a>
   </nav>
+  <h1>YTTC Exam Notes</h1>
+  <p class="n-sub">Everything the exam draws from, in one pass. English first, Korean underneath.</p>
 </header>
 
 <section id="philosophy" class="n-section">

@@ -90,12 +90,13 @@ PAGE_TEMPLATE = """<!doctype html>
 </head>
 <body class="notes-page">
 <header class="n-header">
-  <h1>Recap Fill-in-the-Blank</h1>
-  <p class="n-sub">The 5 recap pages, blanked out. Fill from memory, then open each page's answers to check.</p>
   <nav class="n-toc">
+    <a href="index.html" class="n-logo">YTTC Study</a>
     {toc}
     <a href="index.html" class="n-back">← Back to quiz</a>
   </nav>
+  <h1>Recap Fill-in-the-Blank</h1>
+  <p class="n-sub">The 5 recap pages, blanked out. Fill from memory, then open each page's answers to check.</p>
 </header>
 {sections}
 </body>
