@@ -36,7 +36,7 @@ def render_gnb(active_href):
     )
     return (
         '<nav class="gnb">'
-        '<a href="index.html" class="gnb-logo">YTTC Study</a>'
+        '<a href="home.html" class="gnb-logo">YTTC Study</a>'
         '<div class="gnb-links">' + links + '</div>'
         '</nav>'
     )
