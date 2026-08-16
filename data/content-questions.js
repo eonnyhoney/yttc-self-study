@@ -13,7 +13,8 @@ window.CONTENT_QUESTIONS = [
     ],
     "answerIndex": 0,
     "explanation": "The urinary system's organs are the kidney, bladder, ureter, and urethra; the others belong to the endocrine, respiratory, and skeletal systems.",
-    "explanationKo": "비뇨기계(urinary system)에 속하는 기관은 신장(kidney), 방광(bladder), 요관(ureter), 요도(urethra)임. 췌장은 내분비계, 후두는 호흡기계, 대퇴골은 골격계에 속하므로 정답은 신장(Kidney)임."
+    "explanationKo": "비뇨기계(urinary system)에 속하는 기관은 신장(kidney), 방광(bladder), 요관(ureter), 요도(urethra)임. 췌장은 내분비계, 후두는 호흡기계, 대퇴골은 골격계에 속하므로 정답은 신장(Kidney)임.",
+    "importance": "reference"
   },
   {
     "id": "anat.ox.fascia-definition",
@@ -23,7 +24,8 @@ window.CONTENT_QUESTIONS = [
     "question": "Fascia is a continuous connective tissue network that surrounds and interpenetrates every structure in the body, including muscles, bones, nerves, organs, and vessels.",
     "answer": true,
     "explanation": "This is the manual's definition of fascia, which provides support, communication, and proprioception throughout the body.",
-    "explanationKo": "근막(fascia)은 근육, 뼈, 신경, 장기, 혈관 등 신체의 모든 구조를 둘러싸고 서로 연결하는 연속적인 결합조직 네트워크이며, 신체 전반에서 지지, 소통, 고유수용감각(proprioception) 기능을 함. 매뉴얼의 정의와 일치하므로 정답은 O(true)임."
+    "explanationKo": "근막(fascia)은 근육, 뼈, 신경, 장기, 혈관 등 신체의 모든 구조를 둘러싸고 서로 연결하는 연속적인 결합조직 네트워크이며, 신체 전반에서 지지, 소통, 고유수용감각(proprioception) 기능을 함. 매뉴얼의 정의와 일치하므로 정답은 O(true)임.",
+    "importance": "reference"
   },
   {
     "id": "anat.mc.transverse-plane",
@@ -39,7 +41,8 @@ window.CONTENT_QUESTIONS = [
     ],
     "answerIndex": 2,
     "explanation": "The transverse plane governs rotational movement, unlike the sagittal (forward/backward) and coronal (side-to-side) planes.",
-    "explanationKo": "Parivrtta Trikonasana(회전 삼각자세) 같은 회전 움직임은 주로 수평면(transverse plane)에서 일어남. 시상면(sagittal plane)은 전후 움직임, 관상면(coronal/frontal plane)은 좌우 움직임을 담당하므로 정답은 수평면임."
+    "explanationKo": "Parivrtta Trikonasana(회전 삼각자세) 같은 회전 움직임은 주로 수평면(transverse plane)에서 일어남. 시상면(sagittal plane)은 전후 움직임, 관상면(coronal/frontal plane)은 좌우 움직임을 담당하므로 정답은 수평면임.",
+    "importance": "reference"
   },
   {
     "id": "anat.ox.cell-regeneration",
@@ -49,7 +52,8 @@ window.CONTENT_QUESTIONS = [
     "question": "It takes between 7 and 10 years for all the cells in the human body to be regenerated.",
     "answer": true,
     "explanation": "Individual cells live from hours to months, but the manual states it takes 7 to 10 years for the full-body cell population to turn over.",
-    "explanationKo": "개별 세포의 수명은 몇 시간에서 몇 개월까지 다양하지만, 매뉴얼에 따르면 인체 전체 세포가 교체되는 데는 7~10년이 걸림. 따라서 정답은 O(true)임."
+    "explanationKo": "개별 세포의 수명은 몇 시간에서 몇 개월까지 다양하지만, 매뉴얼에 따르면 인체 전체 세포가 교체되는 데는 7~10년이 걸림. 따라서 정답은 O(true)임.",
+    "importance": "reference"
   },
   {
     "id": "asana.mc.level-of-activity",

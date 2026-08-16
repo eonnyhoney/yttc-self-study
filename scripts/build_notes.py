@@ -56,19 +56,26 @@ def unit_body(u):
     return ''
 
 
-def unit_card(u):
+def unit_card(u, priority=False):
     body = bilingual(unit_body(u), u.get('explanationKo'))
+    badge = '<span class="n-priority">★ Priority</span>' if priority else ''
+    card_class = 'n-card n-card-priority' if priority else 'n-card'
     return (
-        '<div class="n-card">'
-        '<div class="n-card-head"><h3>' + esc(u['topic']) + '</h3>'
+        '<div class="' + card_class + '">'
+        '<div class="n-card-head"><h3>' + esc(u['topic']) + badge + '</h3>'
         '<span class="n-source">' + esc(u['source']) + '</span></div>'
         + body + '</div>'
     )
 
 
-def render_subject_units(units, subject):
-    rows = [u for u in units if u['subject'] == subject]
+def render_subject_units(units, subject, skip_ids=()):
+    rows = [u for u in units if u['subject'] == subject and u['id'] not in skip_ids]
     return ''.join(unit_card(u) for u in rows)
+
+
+def render_priority_units(units, ids):
+    by_id = {u['id']: u for u in units}
+    return ''.join(unit_card(by_id[i], priority=True) for i in ids if i in by_id)
 
 
 def render_anatomy_essays(questions):
@@ -170,6 +177,9 @@ PAGE_TEMPLATE = """<!doctype html>
 
 <section id="anatomy" class="n-section">
   <h2>Anatomy</h2>
+  <h3 class="n-subsection">Instructor's review questions (highest priority)</h3>
+  {anatomy_priority}
+  <h3 class="n-subsection">General content</h3>
   {anatomy}
   <h3 class="n-subsection">System summaries</h3>
   {anatomy_essays}
@@ -194,11 +204,13 @@ def main():
     questions = data['questions']
 
     asana_mc = [q for q in questions if q['subject'] == 'Asana' and q['type'] == 'mc']
+    priority_ids = [u['id'] for u in units if u.get('importance') == 'core']
 
     page = PAGE_TEMPLATE.format(
         philosophy=render_subject_units(units, 'Philosophy'),
         meditation=render_subject_units(units, 'Meditation'),
-        anatomy=render_subject_units(units, 'Anatomy'),
+        anatomy_priority=render_priority_units(units, priority_ids),
+        anatomy=render_subject_units(units, 'Anatomy', skip_ids=set(priority_ids)),
         anatomy_essays=render_anatomy_essays(questions),
         asana=render_subject_units(units, 'Asana'),
         asana_poses=render_asana_pose_table(asana_mc, units),

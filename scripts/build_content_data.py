@@ -9,6 +9,7 @@ QUESTIONS_OUT = os.path.join(BASE, 'data', 'content-questions.js')
 SUBJECTS = {'Philosophy', 'Meditation', 'Anatomy', 'Asana'}
 UNIT_TYPES = {'ordered-list', 'set', 'table', 'fact', 'pair', 'cloze'}
 QUESTION_TYPES = {'mc', 'ox', 'essay'}
+IMPORTANCE_TIERS = {'core', 'important', 'reference'}
 
 
 def validate(units, questions):
@@ -23,6 +24,8 @@ def validate(units, questions):
     for u in units:
         if not u.get('explanationKo'):
             errors.append('%s: missing explanationKo' % u.get('id'))
+        if 'importance' in u and u['importance'] not in IMPORTANCE_TIERS:
+            errors.append('%s: bad importance %r' % (u['id'], u['importance']))
         for key in ('id', 'subject', 'topic', 'source', 'type'):
             if not u.get(key):
                 errors.append('unit missing %s: %r' % (key, u.get('id')))
@@ -84,6 +87,8 @@ def validate(units, questions):
     for q in questions:
         if not q.get('explanationKo'):
             errors.append('%s: missing explanationKo' % q.get('id'))
+        if 'importance' in q and q['importance'] not in IMPORTANCE_TIERS:
+            errors.append('%s: bad importance %r' % (q['id'], q['importance']))
         for key in ('id', 'subject', 'source', 'type', 'question'):
             if not q.get(key):
                 errors.append('question missing %s: %r' % (key, q.get('id')))

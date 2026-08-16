@@ -24,7 +24,8 @@
           "note": "group of organs working together"
         }
       ],
-      "explanationKo": "신체는 세포(cells, 몸의 기본 구조/기능 단위) → 조직(tissues, 비슷한 세포의 집합, 4종류) → 기관(organs, 조직의 집합) → 계통(systems, 기관들이 함께 작동하는 집합) 순으로 구성됨."
+      "explanationKo": "신체는 세포(cells, 몸의 기본 구조/기능 단위) → 조직(tissues, 비슷한 세포의 집합, 4종류) → 기관(organs, 조직의 집합) → 계통(systems, 기관들이 함께 작동하는 집합) 순으로 구성됨.",
+      "importance": "reference"
     },
     {
       "id": "anat.tissue-types",
@@ -54,7 +55,8 @@
           "Outer/inner covering of organs, secretion of enzymes/mucus"
         ]
       ],
-      "explanationKo": "조직은 4종류로 나뉨: 근육조직(muscular tissue, 움직임, 자세, 체열 생성), 신경조직(nervous tissue, 감각/운동 기능과 지적/정서적 작용), 결합조직(connective tissue, 조직을 서로 연결하고 보호하며 에너지를 저장), 상피조직(epithelial tissue, 기관의 내외부를 덮고 효소/점액을 분비)."
+      "explanationKo": "조직은 4종류로 나뉨: 근육조직(muscular tissue, 움직임, 자세, 체열 생성), 신경조직(nervous tissue, 감각/운동 기능과 지적/정서적 작용), 결합조직(connective tissue, 조직을 서로 연결하고 보호하며 에너지를 저장), 상피조직(epithelial tissue, 기관의 내외부를 덮고 효소/점액을 분비).",
+      "importance": "reference"
     },
     {
       "id": "anat.digestive-pathway",
@@ -95,7 +97,8 @@
           "en": "Anus"
         }
       ],
-      "explanationKo": "음식이 이동하는 소화기계 경로임: 입(mouth, 씹기와 침으로 탄수화물 소화 시작) → 인두(pharynx, 음식을 식도로 보냄) → 식도(esophagus, 연동운동으로 음식을 위로 이동) → 위(stomach, 산과 효소로 음식을 섞음) → 소장(small intestine, 소화와 영양 흡수의 주요 장소) → 대장(large intestine, 수분/미네랄 흡수, 세균 서식) → 직장(rectum, 배설 전 노폐물 저장) → 항문(anus)."
+      "explanationKo": "음식이 이동하는 소화기계 경로임: 입(mouth, 씹기와 침으로 탄수화물 소화 시작) → 인두(pharynx, 음식을 식도로 보냄) → 식도(esophagus, 연동운동으로 음식을 위로 이동) → 위(stomach, 산과 효소로 음식을 섞음) → 소장(small intestine, 소화와 영양 흡수의 주요 장소) → 대장(large intestine, 수분/미네랄 흡수, 세균 서식) → 직장(rectum, 배설 전 노폐물 저장) → 항문(anus).",
+      "importance": "reference"
     },
     {
       "id": "anat.food-types",
@@ -140,7 +143,8 @@
           "Not digested"
         ]
       ],
-      "explanationKo": "6가지 기본 음식 유형과 소화임: 단백질(protein)은 아미노산(amino acids)으로 전환되며 절반은 위, 절반은 소장에서 소화됨. 탄수화물(carbohydrate)은 단당류/포도당(monosaccharide/glucose)으로 전환되며 입에서부터 소화가 시작됨. 지방(fat)은 지방산/글리세롤(fatty acids/glycerol)로 전환되어 소장에서 소화됨. 물, 미네랄, 비타민은 별도 전환 없이 그대로 흡수됨."
+      "explanationKo": "6가지 기본 음식 유형과 소화임: 단백질(protein)은 아미노산(amino acids)으로 전환되며 절반은 위, 절반은 소장에서 소화됨. 탄수화물(carbohydrate)은 단당류/포도당(monosaccharide/glucose)으로 전환되며 입에서부터 소화가 시작됨. 지방(fat)은 지방산/글리세롤(fatty acids/glycerol)로 전환되어 소장에서 소화됨. 물, 미네랄, 비타민은 별도 전환 없이 그대로 흡수됨.",
+      "importance": "reference"
     },
     {
       "id": "anat.respiratory-pathway",
@@ -174,7 +178,8 @@
           "note": "gas exchange with blood by diffusion"
         }
       ],
-      "explanationKo": "공기가 이동하는 호흡기계 경로임: 코(nose) → 인두(pharynx) → 후두(larynx) → 기관(trachea, 두 개의 주기관지로 갈라짐) → 기관지(bronchi) → 기관지나무(bronchial tree, 이차/삼차 기관지가 세기관지로 갈라짐) → 폐포(alveoli, 확산으로 혈액과 가스 교환)."
+      "explanationKo": "공기가 이동하는 호흡기계 경로임: 코(nose) → 인두(pharynx) → 후두(larynx) → 기관(trachea, 두 개의 주기관지로 갈라짐) → 기관지(bronchi) → 기관지나무(bronchial tree, 이차/삼차 기관지가 세기관지로 갈라짐) → 폐포(alveoli, 확산으로 혈액과 가스 교환).",
+      "importance": "reference"
     },
     {
       "id": "anat.lung-volumes",
@@ -208,7 +213,8 @@
           "6,000 ml (6 liters, average adult male)"
         ]
       ],
-      "explanationKo": "폐용적과 폐용량임: 1회호흡량(tidal volume) 500ml(평상시 들숨/날숨), 예비호기량(expiratory reserve volume) 1,200ml(더 내쉴 수 있는 여분의 공기), 잔기량(residual volume) 1,200ml(폐에 항상 남아있는 공기), 예비흡기량(inspiratory reserve volume) 3,000ml(더 들이쉴 수 있는 최대 여분의 공기), 총폐용량(total lung capacity) 6,000ml(평균 성인 남성 기준)."
+      "explanationKo": "폐용적과 폐용량임: 1회호흡량(tidal volume) 500ml(평상시 들숨/날숨), 예비호기량(expiratory reserve volume) 1,200ml(더 내쉴 수 있는 여분의 공기), 잔기량(residual volume) 1,200ml(폐에 항상 남아있는 공기), 예비흡기량(inspiratory reserve volume) 3,000ml(더 들이쉴 수 있는 최대 여분의 공기), 총폐용량(total lung capacity) 6,000ml(평균 성인 남성 기준).",
+      "importance": "reference"
     },
     {
       "id": "anat.blood-composition",
@@ -243,7 +249,8 @@
           "Immune system"
         ]
       ],
-      "explanationKo": "혈액의 구성임: 혈장(plasma) 55%(호르몬/영양분/효소/노폐물을 운반, 90%가 물), 혈소판(platelets, 45% 중 일부, 혈액 응고), 적혈구(red blood cells, RBC, 45% 중 일부, 산소 운반 및 CO2 제거), 백혈구(white blood cells, WBC, 45% 중 일부, 면역 기능)."
+      "explanationKo": "혈액의 구성임: 혈장(plasma) 55%(호르몬/영양분/효소/노폐물을 운반, 90%가 물), 혈소판(platelets, 45% 중 일부, 혈액 응고), 적혈구(red blood cells, RBC, 45% 중 일부, 산소 운반 및 CO2 제거), 백혈구(white blood cells, WBC, 45% 중 일부, 면역 기능).",
+      "importance": "reference"
     },
     {
       "id": "anat.blood-volume",
@@ -258,7 +265,8 @@
         "4 liters",
         "6 liters",
         "8 liters"
-      ]
+      ],
+      "importance": "reference"
     },
     {
       "id": "anat.systole-diastole",
@@ -272,7 +280,8 @@
       "right": {
         "en": "The contraction of the heart"
       },
-      "explanationKo": "수축기(Systole)는 심장의 수축을 의미함. 이완기(Diastole)는 그 반대인 심장의 이완을 의미하며, 심장 박동은 수축기와 이완기로 구성됨."
+      "explanationKo": "수축기(Systole)는 심장의 수축을 의미함. 이완기(Diastole)는 그 반대인 심장의 이완을 의미하며, 심장 박동은 수축기와 이완기로 구성됨.",
+      "importance": "reference"
     },
     {
       "id": "anat.bone-count",
@@ -287,7 +296,8 @@
         "204",
         "208",
         "196"
-      ]
+      ],
+      "importance": "reference"
     },
     {
       "id": "anat.tendon-ligament-cartilage",
@@ -317,7 +327,8 @@
           "Flexible, shock-absorbing"
         ]
       ],
-      "explanationKo": "건(tendon)은 근육과 뼈를 연결하며 유연하지 않음. 인대(ligament)는 뼈와 뼈를 연결하며 유연함. 연골(cartilage)은 뼈 사이 관절을 쿠션처럼 보호하며 유연하고 충격을 흡수함."
+      "explanationKo": "건(tendon)은 근육과 뼈를 연결하며 유연하지 않음. 인대(ligament)는 뼈와 뼈를 연결하며 유연함. 연골(cartilage)은 뼈 사이 관절을 쿠션처럼 보호하며 유연하고 충격을 흡수함.",
+      "importance": "reference"
     },
     {
       "id": "anat.joint-movements",
@@ -347,7 +358,8 @@
           "note": "medial/internal (inward) or lateral/external (outward)"
         }
       ],
-      "explanationKo": "관절의 5가지 기본 움직임임: 굴곡(flexion, 관절 각도가 줄어듦), 신전(extension, 관절 각도가 넓어짐, 굴곡의 반대), 내전(adduction, 다리를 모으듯 중심으로 가져옴), 외전(abduction, 다리를 벌리듯 중심에서 멀어짐), 회전(rotation, 안쪽으로 도는 내회전/medial과 바깥쪽으로 도는 외회전/lateral)."
+      "explanationKo": "관절의 5가지 기본 움직임임: 굴곡(flexion, 관절 각도가 줄어듦), 신전(extension, 관절 각도가 넓어짐, 굴곡의 반대), 내전(adduction, 다리를 모으듯 중심으로 가져옴), 외전(abduction, 다리를 벌리듯 중심에서 멀어짐), 회전(rotation, 안쪽으로 도는 내회전/medial과 바깥쪽으로 도는 외회전/lateral).",
+      "importance": "reference"
     },
     {
       "id": "anat.joint-types",
@@ -392,7 +404,8 @@
           "Multiple sliding/gliding"
         ]
       ],
-      "explanationKo": "관절의 6가지 유형임: 구상관절(ball and socket, 고관절/견관절, 모든 방향 움직임), 중쇠관절(pivot, 1,2번 경추, 단일 회전), 안장관절(saddle, 엄지 밑동, 회전 없는 움직임), 경첩관절(hinge, 무릎/팔꿈치, 단일 평면 움직임), 타원관절(ellipsoid/condyloid, 손목, 회전 불가), 평면관절(plane, 발바닥, 여러 방향의 미끄러짐/활주)."
+      "explanationKo": "관절의 6가지 유형임: 구상관절(ball and socket, 고관절/견관절, 모든 방향 움직임), 중쇠관절(pivot, 1,2번 경추, 단일 회전), 안장관절(saddle, 엄지 밑동, 회전 없는 움직임), 경첩관절(hinge, 무릎/팔꿈치, 단일 평면 움직임), 타원관절(ellipsoid/condyloid, 손목, 회전 불가), 평면관절(plane, 발바닥, 여러 방향의 미끄러짐/활주).",
+      "importance": "reference"
     },
     {
       "id": "anat.spine-regions",
@@ -422,7 +435,8 @@
           "note": "4 vertebrae, immovable"
         }
       ],
-      "explanationKo": "척추는 위에서 아래로 경추(cervical, 7개), 흉추(thoracic, 12개), 요추(lumbar, 5개), 천추(sacral, 5개, 움직이지 않음), 미추(coccyx, 4개, 움직이지 않음) 순으로 구성됨."
+      "explanationKo": "척추는 위에서 아래로 경추(cervical, 7개), 흉추(thoracic, 12개), 요추(lumbar, 5개), 천추(sacral, 5개, 움직이지 않음), 미추(coccyx, 4개, 움직이지 않음) 순으로 구성됨.",
+      "importance": "reference"
     },
     {
       "id": "anat.vertebrae-count",
@@ -437,7 +451,8 @@
         "24",
         "26",
         "34"
-      ]
+      ],
+      "importance": "reference"
     },
     {
       "id": "anat.bone-conditions",
@@ -459,7 +474,8 @@
           "note": "the ability to create new bone cells to restore bone tissue"
         }
       ],
-      "explanationKo": "뼈/관절 관련 상태임: 골관절염(osteoarthritis, 연골이 닳아 뼈끼리 마찰), 골다공증(osteoporosis, 골량 감소와 구조 약화로 뼈가 약해짐), 골가소성(osteoplasticity, 새로운 뼈세포를 만들어 뼈조직을 회복하는 능력)."
+      "explanationKo": "뼈/관절 관련 상태임: 골관절염(osteoarthritis, 연골이 닳아 뼈끼리 마찰), 골다공증(osteoporosis, 골량 감소와 구조 약화로 뼈가 약해짐), 골가소성(osteoplasticity, 새로운 뼈세포를 만들어 뼈조직을 회복하는 능력).",
+      "importance": "reference"
     },
     {
       "id": "anat.muscle-types",
@@ -489,7 +505,8 @@
           "Makes up the heart wall, heart contractions"
         ]
       ],
-      "explanationKo": "근육 유형 3가지임: 골격근(skeletal muscle, 수의적, 소뇌가 조정, 뼈에 부착, 640개), 평활근(smooth muscle, 불수의적, 소화기/호흡기 등 내부 움직임 담당), 심장근(cardiac muscle, 불수의적, 심장벽을 구성하며 심장 수축을 담당)."
+      "explanationKo": "근육 유형 3가지임: 골격근(skeletal muscle, 수의적, 소뇌가 조정, 뼈에 부착, 640개), 평활근(smooth muscle, 불수의적, 소화기/호흡기 등 내부 움직임 담당), 심장근(cardiac muscle, 불수의적, 심장벽을 구성하며 심장 수축을 담당).",
+      "importance": "reference"
     },
     {
       "id": "anat.skeletal-muscle-count",
@@ -504,7 +521,8 @@
         "600",
         "650",
         "700"
-      ]
+      ],
+      "importance": "reference"
     },
     {
       "id": "anat.muscle-fiber-types",
@@ -534,7 +552,8 @@
           "Explosive power"
         ]
       ],
-      "explanationKo": "골격근 섬유 3가지 유형임: Type I(Slow Oxidative, 지구력에 적합), Type IIa(Fast Oxidative-Glycolytic, 파워/스피드에 적합), Type IIx(Fast Glycolytic, 폭발적인 힘에 적합)."
+      "explanationKo": "골격근 섬유 3가지 유형임: Type I(Slow Oxidative, 지구력에 적합), Type IIa(Fast Oxidative-Glycolytic, 파워/스피드에 적합), Type IIx(Fast Glycolytic, 폭발적인 힘에 적합).",
+      "importance": "reference"
     },
     {
       "id": "anat.contraction-types",
@@ -559,7 +578,8 @@
           "Holding a Hatha yoga asana"
         ]
       ],
-      "explanationKo": "근수축 유형임: 등장성 수축(isotonic, 근육 길이가 줄어들고 혈류 공급도 줄어듦, 예 헬스장 운동), 등척성 수축(isometric, 근육 길이가 그대로 유지되고 혈류 공급도 그대로 유지됨, 예 하타요가 아사나 유지)."
+      "explanationKo": "근수축 유형임: 등장성 수축(isotonic, 근육 길이가 줄어들고 혈류 공급도 줄어듦, 예 헬스장 운동), 등척성 수축(isometric, 근육 길이가 그대로 유지되고 혈류 공급도 그대로 유지됨, 예 하타요가 아사나 유지).",
+      "importance": "reference"
     },
     {
       "id": "anat.upper-body-muscle-groups",
@@ -589,7 +609,8 @@
           "note": "inverted triangle muscle from middle back to hips"
         }
       ],
-      "explanationKo": "상체 5대 근육군임: 복근(abdominals, 옆구리근/obliques 포함 4개 근육군), 흉근(pectorals, 대흉근/소흉근 2개), 삼각근(deltoids, 어깨 근육), 승모근(trapezius, 어깨와 목을 등 중앙까지 잇는 마름모꼴 근육), 광배근(latissimus dorsi, 등 중앙에서 골반까지 이어지는 역삼각형 근육)."
+      "explanationKo": "상체 5대 근육군임: 복근(abdominals, 옆구리근/obliques 포함 4개 근육군), 흉근(pectorals, 대흉근/소흉근 2개), 삼각근(deltoids, 어깨 근육), 승모근(trapezius, 어깨와 목을 등 중앙까지 잇는 마름모꼴 근육), 광배근(latissimus dorsi, 등 중앙에서 골반까지 이어지는 역삼각형 근육).",
+      "importance": "reference"
     },
     {
       "id": "anat.lower-body-muscle-groups",
@@ -619,7 +640,8 @@
           "note": "group of 2 muscles, linked to the heel by the Achilles tendon"
         }
       ],
-      "explanationKo": "하체 5대 근육군임: 둔근(glutes, 대둔근/gluteus maximus 포함 3개 엉덩이 근육, 대둔근은 인체 최대 근육), 내전근(adductors, 허벅지 안쪽 5개 근육), 대퇴사두근(quadriceps, 허벅지 앞쪽 4개 근육), 햄스트링(hamstrings, 허벅지 뒤쪽 3개 근육), 종아리근(calves, 아킬레스건으로 발뒤꿈치와 연결된 2개 근육)."
+      "explanationKo": "하체 5대 근육군임: 둔근(glutes, 대둔근/gluteus maximus 포함 3개 엉덩이 근육, 대둔근은 인체 최대 근육), 내전근(adductors, 허벅지 안쪽 5개 근육), 대퇴사두근(quadriceps, 허벅지 앞쪽 4개 근육), 햄스트링(hamstrings, 허벅지 뒤쪽 3개 근육), 종아리근(calves, 아킬레스건으로 발뒤꿈치와 연결된 2개 근육).",
+      "importance": "reference"
     },
     {
       "id": "anat.nervous-system-divisions",
@@ -644,7 +666,8 @@
           "Transmits signals between CNS and body"
         ]
       ],
-      "explanationKo": "신경계는 중추신경계(Central Nervous System, CNS, 뇌와 척수로 구성, 정보 처리)와 말초신경계(Peripheral Nervous System, PNS, 몸 전체로 뻗어나가는 신경, 중추신경계와 몸 사이 신호 전달)로 나뉨."
+      "explanationKo": "신경계는 중추신경계(Central Nervous System, CNS, 뇌와 척수로 구성, 정보 처리)와 말초신경계(Peripheral Nervous System, PNS, 몸 전체로 뻗어나가는 신경, 중추신경계와 몸 사이 신호 전달)로 나뉨.",
+      "importance": "reference"
     },
     {
       "id": "anat.brain-parts",
@@ -666,7 +689,8 @@
           "note": "breathing, heart rate, temperature; includes midbrain, pons, medulla"
         }
       ],
-      "explanationKo": "뇌의 3대 부위임: 대뇌(cerebrum/cortex, 지능/인지/학습), 소뇌(cerebellum, 균형/협응/근육 조절/언어/기억), 뇌간(brain stem, 호흡/심박/체온 조절, 중뇌/교뇌/연수 포함)."
+      "explanationKo": "뇌의 3대 부위임: 대뇌(cerebrum/cortex, 지능/인지/학습), 소뇌(cerebellum, 균형/협응/근육 조절/언어/기억), 뇌간(brain stem, 호흡/심박/체온 조절, 중뇌/교뇌/연수 포함).",
+      "importance": "reference"
     },
     {
       "id": "anat.ans-branches",
@@ -691,7 +715,8 @@
           "Decreases metabolic rate"
         ]
       ],
-      "explanationKo": "자율신경계 두 갈래임: 교감신경(sympathetic, 위험/분노/운동/스트레스 상황에서 활성화, 투쟁-도피 반응, 대사율 증가), 부교감신경(parasympathetic, 이완/평온/수면/명상/프라나야마 상황에서 활성화, 휴식-소화 반응, 대사율 감소)."
+      "explanationKo": "자율신경계 두 갈래임: 교감신경(sympathetic, 위험/분노/운동/스트레스 상황에서 활성화, 투쟁-도피 반응, 대사율 증가), 부교감신경(parasympathetic, 이완/평온/수면/명상/프라나야마 상황에서 활성화, 휴식-소화 반응, 대사율 감소).",
+      "importance": "reference"
     },
     {
       "id": "asana.body-posture-types",
@@ -3528,6 +3553,166 @@
         "only 3mins"
       ],
       "explanationKo": "SKY 명상 수업 4부분 문장의 빈칸 채우기임: PRANAYAMA는 외부 세계와의 연결을 끊는(disconnect from outside world) 단계, FIND YOUR OBJECT & STAY THERE는 대상 하나만(one object only) 정하는 단계, WRAP UP은 단 3분(only 3mins)의 마무리 단계임."
+    },
+    {
+      "id": "anat.instructor.digestion-and-yoga",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "Yoga & Digestion",
+      "source": "p.83",
+      "prompt": "How does yoga affect digestion?",
+      "answer": "Forward bends compress the abdomen, mechanically pushing food through the stomach/intestines; twists activate glandular secretion along the digestive path; back bends improve blood supply to the sacral ganglia; hip-contraction poses raise pelvic heat to ease defecation. Dhauti stimulates the vagus nerve to boost secretion; nauli massages internal organs to relieve constipation. Pranayama and meditation activate the parasympathetic 'rest and digest' state; mitahara and short fasting rest the digestive glands.",
+      "distractors": [
+        "Forward bends stimulate gland secretion while twists compress the abdomen to push food through the tract; back bends worsen blood supply to the sacral ganglia, and pranayama activates the sympathetic fight-and-flight state needed for digestion.",
+        "Digestion is aided mainly by back bends, which compress the abdomen and push food through the intestines; nauli stimulates the vagus nerve while dhauti massages internal organs to relieve constipation.",
+        "Yoga's main digestive tool is fast, vigorous vinyasa flow, which shifts the body into sympathetic dominance and mechanically massages the intestines through movement; mitahara recommends eating as much as possible before practice."
+      ],
+      "explanationKo": "전굴은 복부를 압박해 위·장을 물리적으로 자극하고, 트위스트는 소화 경로의 분비샘을 활성화하고, 후굴은 천골 신경절 혈류를 개선하고, 고관절 조임 자세는 골반 열을 높여 배변을 도움. Dhauti(다우티)는 미주신경을 자극해 분비를 촉진, Nauli(나울리)는 내장 마사지로 변비 완화. 프라나야마·명상은 부교감신경(휴식-소화) 상태를 유도하고, Mitahara(절제된 식습관)와 단식은 소화샘을 쉬게 함.",
+      "importance": "core"
+    },
+    {
+      "id": "anat.instructor.respiratory-tract",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "Upper & Lower Respiratory Tract",
+      "source": "p.86, 88",
+      "prompt": "Explain the upper and lower respiratory tract.",
+      "answer": "Upper respiratory tract: nasal cavity, pharynx, larynx. Lower respiratory tract: trachea, primary bronchi, lungs. Full pathway: nose > pharynx > larynx > trachea > bronchi > bronchial tree > alveoli > blood > cells. The trachea splits into 2 main bronchi, each dividing into 5 secondary then 10 tertiary bronchi, ending at the alveoli where gas exchange occurs.",
+      "distractors": [
+        "Upper respiratory tract: trachea, primary bronchi, and lungs. Lower respiratory tract: nasal cavity, pharynx, and larynx.",
+        "The trachea splits into 3 main bronchi, each dividing into 4 secondary and 8 tertiary bronchi before reaching the alveoli, where blood is produced.",
+        "Upper respiratory tract: nasal cavity, larynx, and trachea. Lower respiratory tract: pharynx, bronchi, and lungs."
+      ],
+      "explanationKo": "상기도는 비강·인두·후두, 하기도는 기관·주기관지·폐. 전체 경로는 코>인두>후두>기관>기관지>기관지나무>폐포>혈액>세포. 기관은 주기관지 2개로 나뉘고 각각 2차 기관지 5개, 3차 기관지 10개로 갈라져 폐포에서 가스 교환이 일어남.",
+      "importance": "core"
+    },
+    {
+      "id": "anat.instructor.breath-holding-difficult-asana",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "Holding the Breath in a Difficult Asana",
+      "source": "p.87, 120, 122",
+      "prompt": "What happens if you hold your breath instead of breathing smoothly during a difficult asana?",
+      "answer": "The manual states 'when breath is calm, mind is calm, and vice versa' — holding the breath removes that calming mechanism and can push the nervous system toward the sympathetic 'fight and flight' state instead of the parasympathetic state yoga targets. 'Ignoring breath awareness' is listed as a common teaching mistake causing tension and disconnection from practice; breath should guide movement, not be sacrificed for depth.",
+      "distractors": [
+        "Holding the breath during a difficult pose safely activates the parasympathetic rest-and-digest state, which is why the manual recommends breath retention (kumbhaka) during all challenging asanas.",
+        "The manual states that breath and mind are unrelated, so holding the breath during a difficult pose has no effect on the nervous system or the quality of the practice.",
+        "Breath-holding during effort is encouraged because it increases oxygen storage in the muscles, improving strength and stability in the pose."
+      ],
+      "explanationKo": "매뉴얼은 호흡이 고요하면 마음이 고요하고 그 반대도 성립한다고 함. 어려운 자세에서 숨을 참으면 이 진정 기전이 끊기고, 요가가 지향하는 부교감신경 대신 교감신경(투쟁-도피) 쪽으로 기울 수 있음. 호흡 인식 무시는 흔한 티칭 실수로 긴장과 연습으로부터의 단절을 초래한다고 명시됨.",
+      "importance": "core"
+    },
+    {
+      "id": "anat.instructor.joint-types",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "Joint Types, Movements & Examples",
+      "source": "p.94",
+      "prompt": "What types of joints are there, how do they move, and what's an example of each?",
+      "answer": "5 basic joint movements: flexion (angle decreases), extension (angle increases), adduction (toward midline), abduction (away from midline), rotation (medial/lateral). 6 joint types with examples: ball-and-socket (hip, shoulder), pivot (1st/2nd cervical vertebrae), saddle (base of thumb), hinge (knee, elbow), ellipsoid/condyloid (wrist), plane (base of foot).",
+      "distractors": [
+        "There are 4 basic joint movements: flexion, extension, rotation, and circumduction. Joint types include ball-and-socket (elbow), hinge (hip), and pivot (wrist).",
+        "6 joint movements include flexion, extension, adduction, abduction, rotation, and pronation. The hinge joint, found at the hip, allows movement in all directions.",
+        "Ball-and-socket joints, found at the knee and elbow, allow movement in a single plane, while hinge joints, found at the hip and shoulder, allow movement in all directions."
+      ],
+      "explanationKo": "5가지 기본 관절 움직임: 굴곡(각도 감소), 신전(각도 증가), 내전(정중선 방향), 외전(정중선에서 멀어짐), 회전(내회전/외회전). 관절 종류 6가지: 절구관절(고관절·어깨), 중쇠관절(1·2번 경추), 안장관절(엄지 밑), 경첩관절(무릎·팔꿈치), 타원관절(손목), 평면관절(발바닥).",
+      "importance": "core"
+    },
+    {
+      "id": "anat.instructor.fascia",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "What Is Fascia",
+      "source": "p.110",
+      "prompt": "What is fascia?",
+      "answer": "A continuous, intelligent connective tissue network surrounding and interpenetrating every structure (muscles, bones, nerves, organs, vessels), providing support, communication, and proprioception. Key properties: elasticity, plasticity, innervation, hydration, adaptability. Myofascia forms functional lines that transmit force across the whole body, e.g. the Superficial Back Line (foot to scalp), stretched in Uttanasana.",
+      "distractors": [
+        "Fascia is a type of muscle tissue found only around the joints, responsible solely for lubrication. It has no nerve supply and does not respond to stretching or injury.",
+        "Myofascial lines are isolated to single muscles and do not transmit force between body regions. The Superficial Back Line runs from the lower back to the knee only.",
+        "Fascia is rigid and does not change over time regardless of movement habits or injury, unlike muscle, which adapts through training."
+      ],
+      "explanationKo": "몸의 모든 구조(근육, 뼈, 신경, 장기, 혈관)를 감싸고 관통하는 연속적이고 지능적인 결합조직으로, 지지·소통·고유수용감각 기능을 함. 주요 특성은 탄력성, 가소성, 신경분포, 수분함유, 적응성. Myofascia(근막 라인)는 힘을 전달하는 기능적 라인을 형성하며, 예로 Superficial Back Line(표층 후면선, 발바닥~두피)이 Uttanasana(전굴)에서 스트레칭됨.",
+      "importance": "core"
+    },
+    {
+      "id": "anat.instructor.core-muscles",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "The Core Muscles",
+      "source": "p.98, 100, 114",
+      "prompt": "What are the core muscles?",
+      "answer": "The abdominal group of 4 muscles: rectus abdominis (the 'six-pack', most superficial), external oblique, internal oblique, transversus abdominis (deepest). 'Core stabilization' is named as a functional movement pattern, with Navasana and Chaturanga as examples.",
+      "distractors": [
+        "The core consists of 3 muscles: rectus abdominis (deepest), transversus abdominis (most superficial), and the erector spinae. Example poses are Trikonasana and Tadasana.",
+        "The deepest abdominal muscle is the rectus abdominis (the 'six-pack'), with the transversus abdominis lying just beneath the skin as the most superficial layer.",
+        "Core stabilization refers only to the muscles of the lower back (erector spinae group), not the abdominal wall. Savasana is the primary pose used to train it."
+      ],
+      "explanationKo": "복근 4개로 구성: rectus abdominis(복직근, '식스팩', 가장 표층), external oblique(외복사근), internal oblique(내복사근), transversus abdominis(복횡근, 가장 깊은 층). '코어 안정화'가 별도 기능적 움직임 패턴으로 언급되며, Navasana(보트 자세)와 Chaturanga가 예시로 나옴.",
+      "importance": "core"
+    },
+    {
+      "id": "anat.instructor.tight-hamstrings-teaching",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "Teaching a Student With Tight Hamstrings",
+      "source": "p.110-111, 119-123, 126",
+      "prompt": "If a student says their hamstrings are tight, how would you teach/modify the class for them?",
+      "answer": "Hamstrings are part of the Superficial Back Line; tightness there can show up as knee or lower-back tension. Offer a strap, blocks, or bent knees to shorten the lever; cue 'function over aesthetics' rather than forcing depth; modify deep forward folds since tight hamstrings often pull the pelvis into posterior tilt, rounding the low back. Always get verbal consent before hands-on assists.",
+      "distractors": [
+        "Hamstring tightness is unrelated to other areas of the body, so no modification to forward folds is needed. The teacher should physically push the student deeper into the stretch without asking, since deeper is always more beneficial.",
+        "The correct approach is to have the student fully straighten the knees and reach for the floor regardless of discomfort, since props like straps and blocks should only be used for advanced students, not beginners with tight hamstrings.",
+        "Tight hamstrings are best addressed by deepening backbends rather than forward folds, since the Superficial Front Line, not the Superficial Back Line, governs hamstring flexibility."
+      ],
+      "explanationKo": "햄스트링은 Superficial Back Line(표층 후면선)의 일부라 타이트하면 무릎·허리 긴장으로 나타날 수 있음. Strap, 블록, 무릎 굽히기로 지렛대를 짧게 하고, 깊이를 강요하지 않고 '기능이 미학보다 우선'이라는 원칙으로 자가조정 유도. 햄스트링이 타이트하면 골반이 후방경사되며 허리가 말리기 쉬우므로 전굴 강도를 조절. 핸즈온 조정 전엔 반드시 언어적 동의를 구함.",
+      "importance": "core"
+    },
+    {
+      "id": "anat.instructor.endocrine-and-yoga",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "Yoga & the Endocrine System",
+      "source": "p.104-105",
+      "prompt": "What is the relationship between yoga and the endocrine system?",
+      "answer": "Hypothalamus (master of the pituitary) > pituitary (master of all other glands) > gland > hormone release. The hypothalamus is also part of the limbic (emotional) system, making it 'the bridge between the endocrine system and the nervous system'. Core logic: yoga reduces stress and increases calmness/awareness, which keeps the limbic system under control, letting the hypothalamus work in its natural rhythm and improving hormonal balance.",
+      "distractors": [
+        "The pituitary gland controls the hypothalamus, which in turn directly controls all other glands; this hierarchy is unrelated to the limbic (emotional) system.",
+        "Emotional disturbance has no effect on hormone balance, since the hypothalamus is part of the digestive system, not the limbic system, and functions independently of stress levels.",
+        "Yoga's stress-reducing effect increases activity in the limbic system, which overrides the hypothalamus and directly increases hormone output regardless of the body's needs."
+      ],
+      "explanationKo": "시상하부(뇌하수체의 주인)>뇌하수체(다른 분비샘의 주인)>분비샘>호르몬 방출 순서. 시상하부는 변연계(감정)의 일부이기도 해서 '내분비계와 신경계를 잇는 다리'로 표현됨. 핵심 논리: 요가는 스트레스를 줄이고 평온함을 높임 → 변연계가 통제됨 → 시상하부가 자연스러운 리듬으로 작동함 → 호르몬 균형 개선.",
+      "importance": "core"
+    },
+    {
+      "id": "anat.instructor.peripheral-nervous-system",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "Peripheral Nervous System & Sympathetic/Parasympathetic Teaching",
+      "source": "p.98, 107, 125",
+      "prompt": "Explain the peripheral nervous system, and how would you teach a class to help someone shift from sympathetic to parasympathetic state?",
+      "answer": "The PNS is everything outside the brain/spinal cord, split into somatic (voluntary) and autonomic/ANS (involuntary). ANS splits into sympathetic ('fight and flight': danger, stress, exercise, raised metabolic rate) and parasympathetic ('rest and digest': relaxed, e.g. meditation/pranayama, lowered metabolic rate), both governed by the hypothalamus. The manual states directly that yoga helps you stay in the parasympathetic system and supports the coordination of both. To teach the shift: use pranayama and meditation as direct triggers, favor slow isometric (Hatha-style) holds over fast movement, and close class with pranayama and dhyana after savasana to settle the nervous system.",
+      "distractors": [
+        "The peripheral nervous system includes the brain and spinal cord, and splits into the sympathetic (rest-and-digest) and parasympathetic (fight-and-flight) branches, both governed by the pituitary gland.",
+        "To shift a student toward the sympathetic state at the end of class, the teacher should use fast vinyasa flow and skip savasana, since sympathetic dominance is the goal of a well-taught yoga class.",
+        "The autonomic nervous system is entirely voluntary and consciously controlled, while the somatic nervous system operates involuntarily below conscious awareness."
+      ],
+      "explanationKo": "말초신경계(PNS)는 뇌·척수 외 나머지 전체로, 체성신경계(수의적)와 자율신경계(ANS, 불수의)로 나뉨. ANS는 교감신경(투쟁-도피, 위험·스트레스·운동, 대사율 증가)과 부교감신경(휴식-소화, 이완, 대사율 감소)으로 나뉘고 둘 다 시상하부가 관장함. 매뉴얼은 요가가 부교감신경계에 머물도록 돕고 두 시스템의 조화를 지지한다고 직접 명시함. 티칭: 프라나야마·명상을 직접 트리거로, 빠른 움직임 대신 느리고 등척성인 하타식 유지를 선호하고, Savasana 뒤 프라나야마와 명상으로 클래스를 마무리해 신경계를 안정시킴.",
+      "importance": "core"
+    },
+    {
+      "id": "anat.instructor.systems-interconnection",
+      "subject": "Anatomy",
+      "type": "fact",
+      "topic": "How the Body Systems Connect, and to Yoga",
+      "source": "p.81, 104, 106",
+      "prompt": "How does all of this connect: the body systems to each other, and to yoga?",
+      "answer": "The manual states directly: 'All systems work together to ensure full body functionality... they are interconnected & dependent of each other, neglecting one affects the others.' The nervous system is named as controlling the function of all other body systems, and the hypothalamus is explicitly the bridge between the endocrine and nervous systems. The autonomic nervous system is the shared control lever: pranayama and meditation trigger parasympathetic dominance, which separately improves digestion, circulation, and hormonal balance, so yoga (breath, asana, meditation) is the one tool acting on all these systems at once.",
+      "distractors": [
+        "The manual states that each body system operates entirely independently of the others, and that yoga practice affects only the muscular and skeletal systems directly.",
+        "The digestive system, not the nervous system, is described as controlling the function of all other body systems, since digestion determines overall energy availability.",
+        "The circulatory system, not the hypothalamus, is described as the bridge between the endocrine and nervous systems, since blood carries both hormones and nerve signals."
+      ],
+      "explanationKo": "매뉴얼은 '모든 시스템은 함께 작동해 몸 전체 기능을 보장하며, 서로 연결되고 의존적이라 하나를 소홀히 하면 다른 것들에 영향을 준다'고 직접 명시함. 신경계는 다른 모든 신체 시스템의 기능을 통제하는 것으로 언급되고, 시상하부는 내분비계와 신경계를 잇는 다리로 명시됨. 자율신경계가 공유하는 제어 레버로, 프라나야마·명상이 부교감신경 우위를 유도하고 이것이 소화·순환·호르몬 균형 개선으로 각각 나타남. 즉 요가(호흡, 아사나, 명상)가 이 모든 시스템에 동시에 작용하는 공통 도구임.",
+      "importance": "core"
     }
   ],
   "questions": [
@@ -3548,7 +3733,8 @@
         "Osteoarthritis vs osteoporosis vs osteoplasticity",
         "Yoga: asana improves osteoplasticity, posture, bone density"
       ],
-      "explanationKo": "골격계(skeletal system)의 핵심 요점임: 성인은 뼈 206개, 골격계는 신체의 틀 형성, 장기 보호, 움직임과 자세 유지 기능을 함. 뼈는 칼슘 99%와 인산염 약 80%를 저장하고 골수(bone marrow)가 혈액세포를 생성함. 건(tendon, 근육과 뼈 연결, 비유연)과 인대(ligament, 뼈와 뼈 연결, 유연), 연골(cartilage, 관절 쿠션)의 차이, 활막관절(synovial joint)은 활막액으로 뼈끼리 직접 닿지 않게 함. 관절의 기본 움직임 5가지와 관절 유형 6가지, 척추 33개(경추7, 흉추12, 요추5, 천추5, 미추4)를 포함함. 골관절염, 골다공증, 골가소성(osteoplasticity)의 차이도 핵심이며, 체중 부하 아사나 수련이 골가소성을 통해 자세 개선과 골밀도 증가에 도움이 됨."
+      "explanationKo": "골격계(skeletal system)의 핵심 요점임: 성인은 뼈 206개, 골격계는 신체의 틀 형성, 장기 보호, 움직임과 자세 유지 기능을 함. 뼈는 칼슘 99%와 인산염 약 80%를 저장하고 골수(bone marrow)가 혈액세포를 생성함. 건(tendon, 근육과 뼈 연결, 비유연)과 인대(ligament, 뼈와 뼈 연결, 유연), 연골(cartilage, 관절 쿠션)의 차이, 활막관절(synovial joint)은 활막액으로 뼈끼리 직접 닿지 않게 함. 관절의 기본 움직임 5가지와 관절 유형 6가지, 척추 33개(경추7, 흉추12, 요추5, 천추5, 미추4)를 포함함. 골관절염, 골다공증, 골가소성(osteoplasticity)의 차이도 핵심이며, 체중 부하 아사나 수련이 골가소성을 통해 자세 개선과 골밀도 증가에 도움이 됨.",
+      "importance": "reference"
     },
     {
       "id": "anat.essay.muscular",
@@ -3566,7 +3752,8 @@
         "Big 5 upper body groups and big 5 lower body groups",
         "Yoga: holding asana = isometric, dynamic styles = isotonic"
       ],
-      "explanationKo": "근육계(muscular system)의 핵심 요점임: 근육은 골격근(skeletal, 640개, 수의적), 평활근(smooth, 불수의적), 심장근(cardiac, 불수의적) 3종류로 나뉨. 근섬유(fiber) > 근원섬유(myofibril) > 근절(sarcomere) 구조와 Type I(지구력), Type IIa(파워/스피드), Type IIx(폭발적 힘)의 3가지 섬유 유형이 있음. 움직임은 수축하는 주동근(agonist)과 늘어나는 길항근(antagonist)의 짝으로 이루어지며, 수축은 등장성(isotonic, 길이 감소, 예 헬스장 운동)과 등척성(isometric, 길이 유지, 예 아사나 유지)으로 나뉨. 상체 5대 근육군과 하체 5대 근육군이 핵심이며, 아사나 유지는 등척성 수축, 아쉬탕가/빈야사 같은 동적 스타일은 등장성 수축에 가까움."
+      "explanationKo": "근육계(muscular system)의 핵심 요점임: 근육은 골격근(skeletal, 640개, 수의적), 평활근(smooth, 불수의적), 심장근(cardiac, 불수의적) 3종류로 나뉨. 근섬유(fiber) > 근원섬유(myofibril) > 근절(sarcomere) 구조와 Type I(지구력), Type IIa(파워/스피드), Type IIx(폭발적 힘)의 3가지 섬유 유형이 있음. 움직임은 수축하는 주동근(agonist)과 늘어나는 길항근(antagonist)의 짝으로 이루어지며, 수축은 등장성(isotonic, 길이 감소, 예 헬스장 운동)과 등척성(isometric, 길이 유지, 예 아사나 유지)으로 나뉨. 상체 5대 근육군과 하체 5대 근육군이 핵심이며, 아사나 유지는 등척성 수축, 아쉬탕가/빈야사 같은 동적 스타일은 등장성 수축에 가까움.",
+      "importance": "reference"
     },
     {
       "id": "anat.essay.digestive",
@@ -3584,7 +3771,8 @@
         "Assimilation vs absorption",
         "Yoga: forward bend, twist, back bend, dhauti, nauli"
       ],
-      "explanationKo": "소화계(digestive system)의 핵심 요점임: 기능은 음식 소화와 배설이며, 경로는 입에서 항문까지 8단계임. 6가지 기본 음식 유형 중 단백질/탄수화물/지방은 전환되고 물/미네랄/비타민은 전환이 필요 없음. 침샘(아밀라아제), 위액(단백질분해효소), 장액 등 하루 6~8리터의 소화액이 분비됨. 간(bile 생성), 담낭(bile 저장), 췌장(효소와 중탄산염 분비) 같은 부속기관이 소화를 돕고, 흡수된 영양소를 신체가 활용하는 것을 동화(assimilation), 소장 점막에서 혈류로 넘어가는 것을 흡수(absorption)라 함. 요가에서는 전굴이 복부 장기를 자극하고 트위스트가 분비를 활성화하며 후굴이 천골신경절 혈류를 개선함."
+      "explanationKo": "소화계(digestive system)의 핵심 요점임: 기능은 음식 소화와 배설이며, 경로는 입에서 항문까지 8단계임. 6가지 기본 음식 유형 중 단백질/탄수화물/지방은 전환되고 물/미네랄/비타민은 전환이 필요 없음. 침샘(아밀라아제), 위액(단백질분해효소), 장액 등 하루 6~8리터의 소화액이 분비됨. 간(bile 생성), 담낭(bile 저장), 췌장(효소와 중탄산염 분비) 같은 부속기관이 소화를 돕고, 흡수된 영양소를 신체가 활용하는 것을 동화(assimilation), 소장 점막에서 혈류로 넘어가는 것을 흡수(absorption)라 함. 요가에서는 전굴이 복부 장기를 자극하고 트위스트가 분비를 활성화하며 후굴이 천골신경절 혈류를 개선함.",
+      "importance": "reference"
     },
     {
       "id": "anat.essay.respiratory",
@@ -3602,7 +3790,8 @@
         "Lung volumes: tidal 500ml, total capacity 6,000ml",
         "Yoga: pranayama, neti, vaman dhauti, kapalbhati, ujjayi"
       ],
-      "explanationKo": "호흡계(respiratory system)의 핵심 요점임: 기능은 산소 공급, CO2 제거, 체온 조절이며 공기는 코에서 폐포(alveoli)까지 7단계 경로를 거쳐 확산으로 가스 교환이 일어남. 횡격막(diaphragm)은 흉골/하부 갈비뼈/요추에 부착된 우산 모양 근육으로 들숨과 날숨을 주도하며 부비동(paranasal sinuses, 4쌍)은 공기를 가습, 여과함. 1회호흡량은 500ml, 총폐용량은 평균 6,000ml임. 요가에서는 프라나야마가 핵심이며, 네티/바만 다우티가 코와 기도를 정화하고 카팔바티가 잔기를 배출하며 우짜이가 폐 탄력조직을 확장시킴."
+      "explanationKo": "호흡계(respiratory system)의 핵심 요점임: 기능은 산소 공급, CO2 제거, 체온 조절이며 공기는 코에서 폐포(alveoli)까지 7단계 경로를 거쳐 확산으로 가스 교환이 일어남. 횡격막(diaphragm)은 흉골/하부 갈비뼈/요추에 부착된 우산 모양 근육으로 들숨과 날숨을 주도하며 부비동(paranasal sinuses, 4쌍)은 공기를 가습, 여과함. 1회호흡량은 500ml, 총폐용량은 평균 6,000ml임. 요가에서는 프라나야마가 핵심이며, 네티/바만 다우티가 코와 기도를 정화하고 카팔바티가 잔기를 배출하며 우짜이가 폐 탄력조직을 확장시킴.",
+      "importance": "reference"
     },
     {
       "id": "anat.essay.circulatory",
@@ -3621,7 +3810,8 @@
         "Peripheral resistance and blood pressure/hypertension",
         "Yoga: forward bend, back bend, inverted pose, pranayama/meditation"
       ],
-      "explanationKo": "순환계(circulatory system)의 핵심 요점임: 기능은 세포로 영양분, 산소, 호르몬을 운반하고 노폐물, CO2를 제거하는 것이며, 심혈관계와 림프계로 구성됨. 혈액량은 5리터이며 혈장 55%와 혈구(혈소판, 적혈구, 백혈구) 45%로 구성됨. 심장은 4개의 독립된 방(심방2, 심실2)을 가지며, 체순환은 좌심실에서 온몸으로, 폐순환은 우심실에서 폐로 혈액을 보냄. 수축기(systole)와 이완기(diastole)가 심장 박동을 이루고 부교감신경이 전기 자극을 조절함. 림프계는 림프절을 통해 면역을 담당하고, 말초저항이 혈압을 결정하며 저항이 크면 고혈압이 됨. 요가에서는 전굴, 후굴, 역자세가 혈류를 돕고 프라나야마와 명상이 부교감 우세를 유지시킴."
+      "explanationKo": "순환계(circulatory system)의 핵심 요점임: 기능은 세포로 영양분, 산소, 호르몬을 운반하고 노폐물, CO2를 제거하는 것이며, 심혈관계와 림프계로 구성됨. 혈액량은 5리터이며 혈장 55%와 혈구(혈소판, 적혈구, 백혈구) 45%로 구성됨. 심장은 4개의 독립된 방(심방2, 심실2)을 가지며, 체순환은 좌심실에서 온몸으로, 폐순환은 우심실에서 폐로 혈액을 보냄. 수축기(systole)와 이완기(diastole)가 심장 박동을 이루고 부교감신경이 전기 자극을 조절함. 림프계는 림프절을 통해 면역을 담당하고, 말초저항이 혈압을 결정하며 저항이 크면 고혈압이 됨. 요가에서는 전굴, 후굴, 역자세가 혈류를 돕고 프라나야마와 명상이 부교감 우세를 유지시킴.",
+      "importance": "reference"
     },
     {
       "id": "anat.essay.nervous",
@@ -3639,7 +3829,8 @@
         "ANS: sympathetic (fight/flight) vs parasympathetic (rest/digest)",
         "Yoga: asana (coordination), pranayama (calms ANS), meditation (brain plasticity)"
       ],
-      "explanationKo": "신경계(nervous system)의 핵심 요점임: 중추신경계(CNS, 뇌와 척수)와 말초신경계(PNS, 신경)로 나뉘며, 뉴런(neuron)은 시냅스(synapse)로 신호를 주고받고 신경교세포(neuroglia)가 이를 보호, 지지함. 뇌는 대뇌(지능, 인지), 소뇌(균형, 협응), 뇌간(호흡, 심박 등 자동기능) 3부위로 나뉘고, 대뇌는 전두엽, 후두엽, 측두엽, 두정엽 4엽으로 구성됨. 변연계(amygdala, septal nuclei)와 시상하부(hypothalamus)가 감정과 자동기능을 관장함. 말초신경계는 체성신경계(수의적)와 자율신경계(ANS, 불수의적)로 나뉘며, ANS는 다시 교감신경(투쟁-도피, 대사율 증가)과 부교감신경(휴식-소화, 대사율 감소)으로 나뉨. 요가에서는 아사나가 협응력을, 프라나야마가 부교감 우세를, 명상이 뇌 가소성을 강화함."
+      "explanationKo": "신경계(nervous system)의 핵심 요점임: 중추신경계(CNS, 뇌와 척수)와 말초신경계(PNS, 신경)로 나뉘며, 뉴런(neuron)은 시냅스(synapse)로 신호를 주고받고 신경교세포(neuroglia)가 이를 보호, 지지함. 뇌는 대뇌(지능, 인지), 소뇌(균형, 협응), 뇌간(호흡, 심박 등 자동기능) 3부위로 나뉘고, 대뇌는 전두엽, 후두엽, 측두엽, 두정엽 4엽으로 구성됨. 변연계(amygdala, septal nuclei)와 시상하부(hypothalamus)가 감정과 자동기능을 관장함. 말초신경계는 체성신경계(수의적)와 자율신경계(ANS, 불수의적)로 나뉘며, ANS는 다시 교감신경(투쟁-도피, 대사율 증가)과 부교감신경(휴식-소화, 대사율 감소)으로 나뉨. 요가에서는 아사나가 협응력을, 프라나야마가 부교감 우세를, 명상이 뇌 가소성을 강화함.",
+      "importance": "reference"
     },
     {
       "id": "anat.mc.urinary-organ",
@@ -3655,7 +3846,8 @@
       ],
       "answerIndex": 0,
       "explanation": "The urinary system's organs are the kidney, bladder, ureter, and urethra; the others belong to the endocrine, respiratory, and skeletal systems.",
-      "explanationKo": "비뇨기계(urinary system)에 속하는 기관은 신장(kidney), 방광(bladder), 요관(ureter), 요도(urethra)임. 췌장은 내분비계, 후두는 호흡기계, 대퇴골은 골격계에 속하므로 정답은 신장(Kidney)임."
+      "explanationKo": "비뇨기계(urinary system)에 속하는 기관은 신장(kidney), 방광(bladder), 요관(ureter), 요도(urethra)임. 췌장은 내분비계, 후두는 호흡기계, 대퇴골은 골격계에 속하므로 정답은 신장(Kidney)임.",
+      "importance": "reference"
     },
     {
       "id": "anat.ox.fascia-definition",
@@ -3665,7 +3857,8 @@
       "question": "Fascia is a continuous connective tissue network that surrounds and interpenetrates every structure in the body, including muscles, bones, nerves, organs, and vessels.",
       "answer": true,
       "explanation": "This is the manual's definition of fascia, which provides support, communication, and proprioception throughout the body.",
-      "explanationKo": "근막(fascia)은 근육, 뼈, 신경, 장기, 혈관 등 신체의 모든 구조를 둘러싸고 서로 연결하는 연속적인 결합조직 네트워크이며, 신체 전반에서 지지, 소통, 고유수용감각(proprioception) 기능을 함. 매뉴얼의 정의와 일치하므로 정답은 O(true)임."
+      "explanationKo": "근막(fascia)은 근육, 뼈, 신경, 장기, 혈관 등 신체의 모든 구조를 둘러싸고 서로 연결하는 연속적인 결합조직 네트워크이며, 신체 전반에서 지지, 소통, 고유수용감각(proprioception) 기능을 함. 매뉴얼의 정의와 일치하므로 정답은 O(true)임.",
+      "importance": "reference"
     },
     {
       "id": "anat.mc.transverse-plane",
@@ -3681,7 +3874,8 @@
       ],
       "answerIndex": 2,
       "explanation": "The transverse plane governs rotational movement, unlike the sagittal (forward/backward) and coronal (side-to-side) planes.",
-      "explanationKo": "Parivrtta Trikonasana(회전 삼각자세) 같은 회전 움직임은 주로 수평면(transverse plane)에서 일어남. 시상면(sagittal plane)은 전후 움직임, 관상면(coronal/frontal plane)은 좌우 움직임을 담당하므로 정답은 수평면임."
+      "explanationKo": "Parivrtta Trikonasana(회전 삼각자세) 같은 회전 움직임은 주로 수평면(transverse plane)에서 일어남. 시상면(sagittal plane)은 전후 움직임, 관상면(coronal/frontal plane)은 좌우 움직임을 담당하므로 정답은 수평면임.",
+      "importance": "reference"
     },
     {
       "id": "anat.ox.cell-regeneration",
@@ -3691,7 +3885,8 @@
       "question": "It takes between 7 and 10 years for all the cells in the human body to be regenerated.",
       "answer": true,
       "explanation": "Individual cells live from hours to months, but the manual states it takes 7 to 10 years for the full-body cell population to turn over.",
-      "explanationKo": "개별 세포의 수명은 몇 시간에서 몇 개월까지 다양하지만, 매뉴얼에 따르면 인체 전체 세포가 교체되는 데는 7~10년이 걸림. 따라서 정답은 O(true)임."
+      "explanationKo": "개별 세포의 수명은 몇 시간에서 몇 개월까지 다양하지만, 매뉴얼에 따르면 인체 전체 세포가 교체되는 데는 7~10년이 걸림. 따라서 정답은 O(true)임.",
+      "importance": "reference"
     },
     {
       "id": "asana.mc.level-of-activity",
