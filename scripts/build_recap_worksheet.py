@@ -44,7 +44,7 @@ def render_blank_group(n, answer, blank_id, unit_id):
         '<span class="blank-wrap" data-unit="' + esc(unit_id) + '" data-blank="' + esc(blank_id) + '">'
         '<span class="blank-n">(' + str(n) + ')</span>'
         + ''.join(inputs) +
-        '<button type="button" class="give-up-btn" title="Reveal this answer and add it to the review queue">give up</button>'
+        '<button type="button" class="give-up-btn" title="Give up: reveal this answer and add it to the review queue">&#127987;&#65039;</button>'
         '</span>'
     )
 

@@ -87,7 +87,7 @@
     var btn = wrap.querySelector('.give-up-btn');
     if (btn) {
       btn.disabled = true;
-      btn.textContent = 'revealed';
+      btn.title = 'Revealed';
     }
     revealed[wrap.dataset.blank] = true;
   }

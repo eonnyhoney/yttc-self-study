@@ -111,39 +111,35 @@
   background: var(--incorrect-bg);
 }
 
-/* Revealed via "give up": distinct from is-correct so it's honest about not
-   having been answered, and disabled since there's nothing left to check. */
+/* Revealed via "give up": styled identically to a wrong answer, since giving
+   up is recorded as one in the shared progress store too. */
 .blank-input.is-revealed {
-  color: var(--text-muted);
-  border-bottom-color: var(--border);
-  background: transparent;
-  font-style: italic;
-  font-weight: 400;
-  opacity: 0.85;
+  color: var(--incorrect-text);
+  border-bottom-color: var(--incorrect-border);
+  background: var(--incorrect-bg);
 }
 
+/* An icon, not a labeled button — small enough to sit inline with the blank
+   without competing with it for attention. */
 .give-up-btn {
-  font: inherit;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--text-muted);
+  font-size: 0.8rem;
+  line-height: 1;
+  padding: 0;
+  border: none;
   background: transparent;
-  border: 1px dashed var(--border);
-  border-radius: 999px;
-  padding: 0.1rem 0.5rem;
   cursor: pointer;
-  line-height: 1.6;
+  opacity: 0.4;
+  filter: grayscale(1);
+  transition: opacity 0.15s ease, filter 0.15s ease;
 }
 
 .give-up-btn:hover:not(:disabled) {
-  color: var(--incorrect-border);
-  border-color: var(--incorrect-border);
+  opacity: 0.9;
+  filter: grayscale(0);
 }
 
 .give-up-btn:disabled {
-  color: var(--border);
-  border-style: solid;
+  opacity: 0.25;
   cursor: default;
 }
 
