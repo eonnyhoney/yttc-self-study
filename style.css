@@ -419,15 +419,28 @@ button:disabled {
   gap: 0.75rem;
 }
 
-button.mode-card {
+/* Shared by <button> (mode switches) and <a> (links to a separate page like
+   notes.html) so both read as the same kind of choice. */
+.mode-card {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 0.3rem;
   text-align: left;
+  text-decoration: none;
+  font: inherit;
   padding: 1.1rem 1.25rem;
   margin: 0;
+  border: 1px solid var(--border);
   border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.mode-card:hover {
+  border-color: var(--accent);
 }
 
 .mode-title {
