@@ -163,6 +163,13 @@ var ContentQuiz = (function (Quiz) {
       choices: null,
       explanation: explain(unit),
       explanationKo: unit.explanationKo || '',
+      // Structured alongside the flattened `explanation` string (not instead
+      // of it) so the UI can render an actual <table> for a table unit
+      // instead of a wall of pipe-joined text — the string stays as-is for
+      // anything that just wants a plain-text summary.
+      table: unit.type === 'table'
+        ? { topic: unit.topic, columns: unit.columns, rows: unit.rows }
+        : null,
       modelAnswer: '',
       keyPoints: []
     };
@@ -394,6 +401,33 @@ var ContentQuiz = (function (Quiz) {
     var q = base(unit, 'fact-mc');
     q.prompt = unit.prompt;
     q.choices = choices;
+
+    // A long paragraph fact whose distractors are the same wording with one
+    // clause swapped repeats that whole paragraph 3-4 times, burying the
+    // actual difference in restated boilerplate. blankTemplate/blankValues
+    // (build-verified to reconstruct answer/distractors verbatim) let the
+    // shared passage show once, with each choice compacted to just its
+    // blank values — but only once every choice buildChoices actually kept
+    // is one of the 4 authored variants (never a cross-fact fallback,
+    // which wouldn't have a matching tuple to compact).
+    if (unit.blankTemplate && unit.blankValues) {
+      var byText = {};
+      byText[unit.answer] = unit.blankValues[0];
+      (unit.distractors || []).forEach(function (d, i) {
+        byText[d] = unit.blankValues[i + 1];
+      });
+      var allMapped = q.choices.every(function (c) { return !!byText[c.text]; });
+      if (allMapped) {
+        q.passage = unit.blankTemplate;
+        q.choices = q.choices.map(function (c) {
+          var parts = byText[c.text];
+          return {
+            text: parts.map(function (p, i) { return '(' + (i + 1) + ') ' + p; }).join('   '),
+            isCorrect: c.isCorrect
+          };
+        });
+      }
+    }
     return q;
   }
 
@@ -444,11 +478,29 @@ var ContentQuiz = (function (Quiz) {
 
   // Cloze items quote the manual's own sentence, so the learner rehearses its
   // literal wording rather than a paraphrase.
+  //
+  // Some blanks are now short numbers pulled out of a longer phrase (e.g.
+  // "4" out of "4 petals", so "petals" stays visible as context), and
+  // regular \b doesn't work at a digit edge: \b treats digits and letters
+  // as the same "word" class, so "100" has no boundary before the "A" in
+  // "100AD" (both sides are word chars) and would silently fail to match
+  // at all. Digit edges get a digit-specific boundary instead ((?<!\d) /
+  // (?!\d)), which still blocks "1" from matching inside "15" while
+  // letting "100" match inside "100AD". Letter edges keep plain \b;
+  // punctuation-led blanks like "½ food" need no boundary. Mirrors
+  // nav.py's find_blank and quiz.js's maskTerm — same problem, same fix.
+  function maskBlank(text, blank) {
+    var body = String(blank).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    var head = /^\d/.test(blank) ? '(?<!\\d)' : (/^\w/.test(blank) ? '\\b' : '');
+    var tail = /\d$/.test(blank) ? '(?!\\d)' : (/\w$/.test(blank) ? '\\b' : '');
+    return text.replace(new RegExp(head + body + tail, 'g'), '______');
+  }
+
   function clozeBlank(unit, rng) {
     var blank = pick(unit.blanks, rng);
     return {
       blank: blank,
-      text: unit.text.split(blank).join('______')
+      text: maskBlank(unit.text, blank)
     };
   }
 
@@ -536,8 +588,8 @@ var ContentQuiz = (function (Quiz) {
     q.choices.forEach(function (c) { if (c.isCorrect) correct = c.text; });
     if (!correct) return false;
     var body = String(correct).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    var head = /^\w/.test(correct) ? '\\b' : '';
-    var tail = /\w$/.test(correct) ? '\\b' : '';
+    var head = /^\d/.test(correct) ? '(?<!\\d)' : (/^\w/.test(correct) ? '\\b' : '');
+    var tail = /\d$/.test(correct) ? '(?!\\d)' : (/\w$/.test(correct) ? '\\b' : '');
     return new RegExp(head + body + tail).test(q.prompt);
   }
 

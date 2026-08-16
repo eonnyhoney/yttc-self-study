@@ -5,14 +5,35 @@ drift out of sync with what the quiz actually asks.
 """
 import json
 import os
+import random
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from nav import esc, render_nav_shell, render_lnb, HEAD_LINKS, BODY_SCRIPT  # noqa: E402
+from nav import esc, find_blank, render_nav_shell, render_lnb, HEAD_LINKS, BODY_SCRIPT  # noqa: E402
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(BASE, 'data', 'content-source.json')
 OUT = os.path.join(BASE, 'recap-worksheet.html')
+
+# Fixed seed: the worksheet is a static, reviewable document (unlike the
+# quiz's per-session randomization), so option order should stay the same
+# across rebuilds rather than reshuffling every time the build runs.
+_RNG = random.Random(20260814)
+
+
+def select_choices(blank, unit):
+    """4 shuffled options (blank + its 3 curated distractors) for a
+    concept-phrase dropdown. The distractors are hand-picked per blank in
+    content-source.json's selectBlanks (sibling facts from the same
+    sentence/unit, or precise word-swaps of the real answer) — a
+    shape-matched pool from unrelated sentences produced options that were
+    obviously wrong by grammar alone, without requiring any real recall."""
+    distractors = (unit.get('selectBlanks') or {}).get(blank)
+    if not distractors:
+        return None
+    choices = [blank] + list(distractors)
+    _RNG.shuffle(choices)
+    return choices
 
 PAGE_ORDER = ['p.214', 'p.215', 'p.216', 'p.217', 'p.218']
 PAGE_TITLES = {
@@ -24,37 +45,54 @@ PAGE_TITLES = {
 }
 
 
-def render_blank_group(n, answer, blank_id, unit_id):
-    """One blank, one input, sized to the whole answer. Splitting per word
+def render_blank_group(n, answer, blank_id, unit_id, choices=None):
+    """One blank, one field, sized to the whole answer. Splitting per word
     (tried and reverted) works for a genuine 2-word term like "TO UNITE" but
     falls apart on a phrase like "3000 BC to 100AD" — four tiny boxes with no
     room to just recall the gist. `unit_id` lets the give-up button record the
     miss against the same id the Content quiz's SRS tracks, so giving up here
-    actually resurfaces the concept there."""
-    inputs = [(
-        '<input type="text" class="blank-input" id="b-' + esc(blank_id) + '" '
-        'data-key="' + esc(blank_id) + '" data-answer="' + esc(answer) + '" '
-        'autocomplete="off" autocapitalize="off" spellcheck="false">'
-    )]
+    actually resurfaces the concept there.
+
+    `choices`, when given, renders a <select> instead of a typed <input>: for
+    a genuine concept phrase ("stopping the thoughts"), recognizing the right
+    idea among distractors is the actual skill being tested, not reproducing
+    the manual's exact wording from memory."""
+    if choices:
+        options = ['<option value="">— choose —</option>'] + [
+            '<option value="' + esc(c) + '">' + esc(c) + '</option>' for c in choices
+        ]
+        field = (
+            '<select class="blank-input" id="b-' + esc(blank_id) + '" '
+            'data-key="' + esc(blank_id) + '" data-answer="' + esc(answer) + '">'
+            + ''.join(options) +
+            '</select>'
+        )
+    else:
+        field = (
+            '<input type="text" class="blank-input" id="b-' + esc(blank_id) + '" '
+            'data-key="' + esc(blank_id) + '" data-answer="' + esc(answer) + '" '
+            'autocomplete="off" autocapitalize="off" spellcheck="false">'
+        )
     return (
         '<span class="blank-wrap" data-unit="' + esc(unit_id) + '" data-blank="' + esc(blank_id) + '">'
         '<span class="blank-n">(' + str(n) + ')</span>'
-        + ''.join(inputs) +
+        + field +
         '<button type="button" class="give-up-btn" title="Give up: reveal this answer and add it to the review queue">&#127987;&#65039;</button>'
         '</span>'
     )
 
 
-def numbered_blanks(text, blanks, unit_id=None):
+def numbered_blanks(text, blanks, unit=None):
     """Locates each blank's position in the sentence and replaces it with a
-    numbered input the reader types into, numbered by where it actually falls
+    numbered field the reader fills in, numbered by where it actually falls
     in the sentence (not by the order the data happens to list them in).
-    `unit_id` is required to render inputs (each needs a stable, page-unique
-    key for localStorage); pass None to get plain (n) markers for the answer
-    key, which has no input to key."""
+    `unit` is required to render fields (each needs a stable, page-unique
+    key for localStorage, and its own selectBlanks for dropdown lookup);
+    pass None to get plain (n) markers for the answer key, which has no
+    field to key."""
     spans = []
     for b in blanks:
-        idx = text.find(b)
+        idx = find_blank(text, b)
         if idx == -1:
             continue
         spans.append((idx, idx + len(b), b))
@@ -65,11 +103,13 @@ def numbered_blanks(text, blanks, unit_id=None):
     key = []
     for i, (start, end, b) in enumerate(spans, 1):
         out.append(esc(text[last:start]))
-        if unit_id is None:
+        if unit is None:
             out.append('<span class="blank">(' + str(i) + ')</span>')
         else:
+            unit_id = unit['id']
             blank_id = esc(unit_id) + '__' + str(i)
-            out.append(render_blank_group(i, b, blank_id, unit_id))
+            choices = select_choices(b, unit)
+            out.append(render_blank_group(i, b, blank_id, unit_id, choices))
         key.append((i, b))
         last = end
     out.append(esc(text[last:]))
@@ -77,7 +117,7 @@ def numbered_blanks(text, blanks, unit_id=None):
 
 
 def render_item(n, unit):
-    sentence, _key = numbered_blanks(unit['text'], unit['blanks'], unit_id=unit['id'])
+    sentence, _key = numbered_blanks(unit['text'], unit['blanks'], unit=unit)
     return (
         '<li class="ws-item">'
         '<p class="ws-sentence"><span class="ws-num">' + str(n) + '.</span> ' + sentence + '</p>'

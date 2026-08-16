@@ -97,6 +97,15 @@
   font-weight: 400;
 }
 
+/* A concept-phrase blank (dropdown, not typed) reuses .blank-input for
+   layout/grading, but needs the native <select> chrome stripped so it reads
+   as the same underlined blank instead of a form widget. */
+select.blank-input {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+}
+
 /* Graded on blur (see worksheet.js). Cleared while the field is being
    retyped so a stale color never disagrees with what's currently in it. */
 .blank-input.is-correct {

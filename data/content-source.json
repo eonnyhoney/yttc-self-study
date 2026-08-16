@@ -1669,6 +1669,29 @@
         "Yoga is a philosophy as well as a range of practices (physical, mental & spiritual) aiming at reaching enlightenment through mind control and/or pranic control. Yoga is essentially asana, and mastering asana is the core of Yoga — Yoga is primarily a physical science with many aspects.",
         "Yoga is a religion as well as a range of practices (physical, mental & spiritual) aiming at reaching enlightenment through devotion and ritual. Yoga is not asana, and asana is not Yoga — Yoga is a holistic science with many aspects.",
         "Yoga is a philosophy as well as a range of practices (physical, mental & spiritual) aiming at reaching enlightenment through breath control alone. Yoga is not asana, but asana is the highest limb of Yoga — Yoga is a holistic science with many aspects."
+      ],
+      "blankTemplate": "Yoga is {1} as well as a range of practices (physical, mental & spiritual) aiming at reaching enlightenment through {2}. {3}",
+      "blankValues": [
+        [
+          "a philosophy",
+          "mind control and/or pranic control",
+          "Yoga is not asana, and asana is not Yoga — Yoga is a holistic science with many aspects."
+        ],
+        [
+          "a philosophy",
+          "mind control and/or pranic control",
+          "Yoga is essentially asana, and mastering asana is the core of Yoga — Yoga is primarily a physical science with many aspects."
+        ],
+        [
+          "a religion",
+          "devotion and ritual",
+          "Yoga is not asana, and asana is not Yoga — Yoga is a holistic science with many aspects."
+        ],
+        [
+          "a philosophy",
+          "breath control alone",
+          "Yoga is not asana, but asana is the highest limb of Yoga — Yoga is a holistic science with many aspects."
+        ]
       ]
     },
     {
@@ -1684,6 +1707,33 @@
         "Ultimately, Yoga is about reaching enlightenment / self-realisation / kaivalya / freedom. This is done either by stopping the thoughts in the mind (Hatha Yoga) or by awakening the kundalini energy for it to merge with the universal energy (Raja Yoga).",
         "Ultimately, Yoga is about reaching enlightenment / self-realisation / kaivalya / freedom. This is done either by controlling the breath (Raja Yoga) or by awakening the kundalini energy for it to merge with the universal energy (Hatha Yoga).",
         "Ultimately, Yoga is about reaching enlightenment / self-realisation / kaivalya / freedom. This is done either by stopping the thoughts in the mind (Raja Yoga) or by awakening the kundalini energy for it to merge with the individual soul (Hatha Yoga)."
+      ],
+      "blankTemplate": "Ultimately, Yoga is about reaching enlightenment / self-realisation / kaivalya / freedom. This is done either by {1} ({2}) or by awakening the kundalini energy for it to merge with {3} ({4}).",
+      "blankValues": [
+        [
+          "stopping the thoughts in the mind",
+          "Raja Yoga",
+          "the universal energy",
+          "Hatha Yoga"
+        ],
+        [
+          "stopping the thoughts in the mind",
+          "Hatha Yoga",
+          "the universal energy",
+          "Raja Yoga"
+        ],
+        [
+          "controlling the breath",
+          "Raja Yoga",
+          "the universal energy",
+          "Hatha Yoga"
+        ],
+        [
+          "stopping the thoughts in the mind",
+          "Raja Yoga",
+          "the individual soul",
+          "Hatha Yoga"
+        ]
       ]
     },
     {
@@ -1887,6 +1937,25 @@
         "Spirituality is to accept & experience Universal Consciousness (Yoga is spiritual by nature). It IS a form of religion — it involves rules/rituals and dogma/doctrines, though not a story of origins. It is to be EXPERIENCED, not analysed, and is PERSONAL, practiced alone with no need for a group.",
         "Spirituality is to accept & experience Universal Consciousness (Yoga is spiritual by nature). It is NOT religion — it doesn't involve rules/rituals, dogma/doctrines, or a story of origins. It is to be ANALYSED, not experienced, and is COMMUNAL, best practiced in a group.",
         "Spirituality is to accept & experience Universal Consciousness (Yoga is spiritual by nature). It is NOT religion, although it does involve a story of origins. It is to be EXPERIENCED, not analysed, and is PERSONAL, practiced alone with no need for a group."
+      ],
+      "blankTemplate": "Spirituality is to accept & experience Universal Consciousness (Yoga is spiritual by nature). {1} {2}",
+      "blankValues": [
+        [
+          "It is NOT religion — it doesn't involve rules/rituals, dogma/doctrines, or a story of origins.",
+          "It is to be EXPERIENCED, not analysed, and is PERSONAL, practiced alone with no need for a group."
+        ],
+        [
+          "It IS a form of religion — it involves rules/rituals and dogma/doctrines, though not a story of origins.",
+          "It is to be EXPERIENCED, not analysed, and is PERSONAL, practiced alone with no need for a group."
+        ],
+        [
+          "It is NOT religion — it doesn't involve rules/rituals, dogma/doctrines, or a story of origins.",
+          "It is to be ANALYSED, not experienced, and is COMMUNAL, best practiced in a group."
+        ],
+        [
+          "It is NOT religion, although it does involve a story of origins.",
+          "It is to be EXPERIENCED, not analysed, and is PERSONAL, practiced alone with no need for a group."
+        ]
       ]
     },
     {
@@ -1902,6 +1971,29 @@
         "Written between 3000 BC and 100 AD; it is the foundation text of Yoga philosophy and contains 196 sutras, mainly focusing on philosophy and mind control through meditation.",
         "Written between 200 BC and 400 AD; it is the foundation text of Yoga philosophy and contains 216 sutras, mainly focusing on asana and pranayama practices.",
         "Written between 200 BC and 400 AD; it is the foundation text of Hatha Yoga and contains 196 sutras, mainly focusing on philosophy and mind control through meditation."
+      ],
+      "blankTemplate": "Written between {1}; it is the foundation text of {2} and contains {3}.",
+      "blankValues": [
+        [
+          "200 BC and 400 AD",
+          "Yoga philosophy",
+          "196 sutras, mainly focusing on philosophy and mind control through meditation"
+        ],
+        [
+          "3000 BC and 100 AD",
+          "Yoga philosophy",
+          "196 sutras, mainly focusing on philosophy and mind control through meditation"
+        ],
+        [
+          "200 BC and 400 AD",
+          "Yoga philosophy",
+          "216 sutras, mainly focusing on asana and pranayama practices"
+        ],
+        [
+          "200 BC and 400 AD",
+          "Hatha Yoga",
+          "196 sutras, mainly focusing on philosophy and mind control through meditation"
+        ]
       ]
     },
     {
@@ -1917,6 +2009,29 @@
         "Yoga is the cessation of the activities of the mind. Yoga helps cleanse the mind by quieting it and ultimately removing all the modifications/activities (kleshas) taking place in its mind-stuff (Citta = intellect, mind, ego).",
         "Yoga is the union of the activities of the mind. Yoga helps cleanse the mind by quieting it and ultimately removing all the modifications/activities (vrittis) taking place in its mind-stuff (Citta = intellect, mind, ego).",
         "Yoga is the cessation of the activities of the mind. Yoga helps cleanse the mind by quieting it and ultimately removing all the modifications/activities (vrittis) taking place in its mind-stuff (Prana = intellect, mind, ego)."
+      ],
+      "blankTemplate": "Yoga is the {1} of the activities of the mind. Yoga helps cleanse the mind by quieting it and ultimately removing all the modifications/activities ({2}) taking place in its mind-stuff ({3} = intellect, mind, ego).",
+      "blankValues": [
+        [
+          "cessation",
+          "vrittis",
+          "Citta"
+        ],
+        [
+          "cessation",
+          "kleshas",
+          "Citta"
+        ],
+        [
+          "union",
+          "vrittis",
+          "Citta"
+        ],
+        [
+          "cessation",
+          "vrittis",
+          "Prana"
+        ]
       ]
     },
     {
@@ -2034,6 +2149,25 @@
         "Asana should be steady and comfortable, bringing ease in effort and awareness while transcending body consciousness, i.e. fixed on the infinite. A total of 5 sutras address Asana.",
         "Asana should be strong and dynamic, bringing intensity in effort and awareness while embracing body consciousness, i.e. fixed on the physical. A total of 3 sutras address Asana.",
         "Asana should be steady and comfortable, bringing ease in effort and awareness while transcending body consciousness, i.e. fixed on the infinite. A total of 2 sutras address Asana."
+      ],
+      "blankTemplate": "Asana should be {1}. A total of {2} sutras address Asana.",
+      "blankValues": [
+        [
+          "steady and comfortable, bringing ease in effort and awareness while transcending body consciousness, i.e. fixed on the infinite",
+          "3"
+        ],
+        [
+          "steady and comfortable, bringing ease in effort and awareness while transcending body consciousness, i.e. fixed on the infinite",
+          "5"
+        ],
+        [
+          "strong and dynamic, bringing intensity in effort and awareness while embracing body consciousness, i.e. fixed on the physical",
+          "3"
+        ],
+        [
+          "steady and comfortable, bringing ease in effort and awareness while transcending body consciousness, i.e. fixed on the infinite",
+          "2"
+        ]
       ]
     },
     {
@@ -2049,6 +2183,29 @@
         "Pranayama focuses on Kumbhaka (hold) and on 'removing the veil covering the light of the citta' (enhancing clarity of thoughts), so the mind becomes ready for meditation. A total of 3 sutras address Pranayama.",
         "Pranayama focuses on Rechaka (exhale) and on 'removing the veil covering the light of the citta' (enhancing clarity of thoughts), so the mind becomes ready for meditation. A total of 5 sutras address Pranayama.",
         "Pranayama focuses on Kumbhaka (hold) and on 'transcending body consciousness to become fixed on the infinite', so the mind becomes ready for meditation. A total of 5 sutras address Pranayama."
+      ],
+      "blankTemplate": "Pranayama focuses on {1} and on {2}, so the mind becomes ready for meditation. A total of {3} sutras address Pranayama.",
+      "blankValues": [
+        [
+          "Kumbhaka (hold)",
+          "'removing the veil covering the light of the citta' (enhancing clarity of thoughts)",
+          "5"
+        ],
+        [
+          "Kumbhaka (hold)",
+          "'removing the veil covering the light of the citta' (enhancing clarity of thoughts)",
+          "3"
+        ],
+        [
+          "Rechaka (exhale)",
+          "'removing the veil covering the light of the citta' (enhancing clarity of thoughts)",
+          "5"
+        ],
+        [
+          "Kumbhaka (hold)",
+          "'transcending body consciousness to become fixed on the infinite'",
+          "5"
+        ]
       ]
     },
     {
@@ -2064,6 +2221,29 @@
         "Meditation is composed of concentration (Dhyana), meditation (Dharana) and Samadhi, and aims at an uninterrupted flow of awareness toward an object.",
         "Meditation is composed of concentration (Dharana), meditation (Dhyana) and Pratyahara, and aims at an uninterrupted flow of awareness toward an object.",
         "Meditation is composed of concentration (Dharana), meditation (Dhyana) and Samadhi, and aims at a brief, interrupted flow of awareness toward an object."
+      ],
+      "blankTemplate": "Meditation is composed of {1} and {2}, and aims at {3} flow of awareness toward an object.",
+      "blankValues": [
+        [
+          "concentration (Dharana), meditation (Dhyana)",
+          "Samadhi",
+          "an uninterrupted"
+        ],
+        [
+          "concentration (Dhyana), meditation (Dharana)",
+          "Samadhi",
+          "an uninterrupted"
+        ],
+        [
+          "concentration (Dharana), meditation (Dhyana)",
+          "Pratyahara",
+          "an uninterrupted"
+        ],
+        [
+          "concentration (Dharana), meditation (Dhyana)",
+          "Samadhi",
+          "a brief, interrupted"
+        ]
       ]
     },
     {
@@ -2154,6 +2334,25 @@
         "Abhyasa = detachment (non-craving for things experienced or heard of). Vairagya = practice (efforts put over a long time, uninterrupted and with reverence).",
         "Abhyasa = practice (short bursts of effort done occasionally, without reverence). Vairagya = detachment (non-craving for things experienced or heard of).",
         "Abhyasa = practice (efforts put over a long time, uninterrupted and with reverence). Vairagya = surrender (complete submission to a higher power)."
+      ],
+      "blankTemplate": "Abhyasa = {1}. Vairagya = {2}.",
+      "blankValues": [
+        [
+          "practice (efforts put over a long time, uninterrupted and with reverence)",
+          "detachment (non-craving for things experienced or heard of)"
+        ],
+        [
+          "detachment (non-craving for things experienced or heard of)",
+          "practice (efforts put over a long time, uninterrupted and with reverence)"
+        ],
+        [
+          "practice (short bursts of effort done occasionally, without reverence)",
+          "detachment (non-craving for things experienced or heard of)"
+        ],
+        [
+          "practice (efforts put over a long time, uninterrupted and with reverence)",
+          "surrender (complete submission to a higher power)"
+        ]
       ]
     },
     {
@@ -2218,6 +2417,29 @@
         "Traditionally, Hatha Yoga's aim is the union of the individual soul with the universal soul (Shakti + Shiva / Kundalini energy + Cosmic energy / own Self + collective Self), pursued through Kundalini awakening. Since being labelled 'Yoga as exercise', it has become about holding asana for about 30 minutes and focusing on mind/body awareness.",
         "Traditionally, Hatha Yoga's aim is the cessation of the thoughts in the mind (Shakti + Shiva / Kundalini energy + Cosmic energy / own Self + collective Self), pursued through Kundalini awakening. Since being labelled 'Yoga as exercise', it has become about holding asana for about 30 seconds and focusing on mind/body awareness.",
         "Traditionally, Hatha Yoga's aim is the union of the individual soul with the universal soul (Shakti + Shiva / Kundalini energy + Cosmic energy / own Self + collective Self), pursued through Pranayama mastery. Since being labelled 'Yoga as exercise', it has become about holding asana for about 30 seconds and focusing on mind/body awareness."
+      ],
+      "blankTemplate": "Traditionally, Hatha Yoga's aim is {1} (Shakti + Shiva / Kundalini energy + Cosmic energy / own Self + collective Self), pursued through {2}. Since being labelled 'Yoga as exercise', it has become about holding asana for about {3} and focusing on mind/body awareness.",
+      "blankValues": [
+        [
+          "the union of the individual soul with the universal soul",
+          "Kundalini awakening",
+          "30 seconds"
+        ],
+        [
+          "the union of the individual soul with the universal soul",
+          "Kundalini awakening",
+          "30 minutes"
+        ],
+        [
+          "the cessation of the thoughts in the mind",
+          "Kundalini awakening",
+          "30 seconds"
+        ],
+        [
+          "the union of the individual soul with the universal soul",
+          "Pranayama mastery",
+          "30 seconds"
+        ]
       ]
     },
     {
@@ -2233,6 +2455,29 @@
         "There are over 2000 Hatha Yoga texts, written from the 11th to the 19th century. The 2 most important are Hatha Yoga Pradipika (17th century) and Gheranda Samhita (15th century). Other well-known texts include Shiv Samhita and Goraksha Shatak.",
         "There are over 200 Hatha Yoga texts, written from the 15th to the 19th century. The 2 most important are Hatha Yoga Pradipika (15th century) and Gheranda Samhita (17th century). Other well-known texts include Shiv Samhita and Goraksha Shatak.",
         "There are over 2000 Hatha Yoga texts, written from the 11th to the 19th century. The 2 most important are Shiv Samhita and Goraksha Shatak. Other well-known texts include Hatha Yoga Pradipika (15th century) and Gheranda Samhita (17th century)."
+      ],
+      "blankTemplate": "There are {1}. The 2 most important are {2}. Other well-known texts include {3}.",
+      "blankValues": [
+        [
+          "over 2000 Hatha Yoga texts, written from the 11th to the 19th century",
+          "Hatha Yoga Pradipika (15th century) and Gheranda Samhita (17th century)",
+          "Shiv Samhita and Goraksha Shatak (manual: 'GorakshaShatak')"
+        ],
+        [
+          "over 2000 Hatha Yoga texts, written from the 11th to the 19th century",
+          "Hatha Yoga Pradipika (17th century) and Gheranda Samhita (15th century)",
+          "Shiv Samhita and Goraksha Shatak"
+        ],
+        [
+          "over 200 Hatha Yoga texts, written from the 15th to the 19th century",
+          "Hatha Yoga Pradipika (15th century) and Gheranda Samhita (17th century)",
+          "Shiv Samhita and Goraksha Shatak"
+        ],
+        [
+          "over 2000 Hatha Yoga texts, written from the 11th to the 19th century",
+          "Shiv Samhita and Goraksha Shatak",
+          "Hatha Yoga Pradipika (15th century) and Gheranda Samhita (17th century)"
+        ]
       ]
     },
     {
@@ -2248,6 +2493,33 @@
         "Hatha Yoga Pradipika focuses more on purification of body and mind, and describes many more practices than Gheranda Samhita: 32 asanas, 21 shuddhi kriyas, 25 mudras, etc.",
         "Gheranda Samhita focuses more on purification of body and mind, and describes many more practices than Hatha Yoga Pradipika: 15 asanas, 6 shuddhi kriyas, 10 mudras, etc.",
         "Gheranda Samhita focuses more on breath control and energy locks, and describes many more practices than Hatha Yoga Pradipika: 32 asanas, 21 shuddhi kriyas, 25 mudras, etc."
+      ],
+      "blankTemplate": "{1} focuses more on {2}, and describes many more practices than {3}: {4}, etc.",
+      "blankValues": [
+        [
+          "Gheranda Samhita",
+          "purification of body and mind",
+          "Hatha Yoga Pradipika",
+          "32 asanas, 21 shuddhi kriyas (manual: 'shuddi kriyas'), 25 mudras"
+        ],
+        [
+          "Hatha Yoga Pradipika",
+          "purification of body and mind",
+          "Gheranda Samhita",
+          "32 asanas, 21 shuddhi kriyas, 25 mudras"
+        ],
+        [
+          "Gheranda Samhita",
+          "purification of body and mind",
+          "Hatha Yoga Pradipika",
+          "15 asanas, 6 shuddhi kriyas, 10 mudras"
+        ],
+        [
+          "Gheranda Samhita",
+          "breath control and energy locks",
+          "Hatha Yoga Pradipika",
+          "32 asanas, 21 shuddhi kriyas, 25 mudras"
+        ]
       ]
     },
     {
@@ -2442,6 +2714,29 @@
         "Mudras facilitate prana entering sushumna. Of the 10 mudras, 6 are bandhas (energy locks).",
         "Mudras cleanse the body's energy channels. Of the 10 mudras, 4 are bandhas (energy locks).",
         "Mudras facilitate prana entering sushumna. Of the 15 mudras, 4 are bandhas (energy locks)."
+      ],
+      "blankTemplate": "{1}. Of the {2} mudras, {3} are bandhas (energy locks).",
+      "blankValues": [
+        [
+          "Mudras facilitate prana entering sushumna",
+          "10",
+          "4"
+        ],
+        [
+          "Mudras facilitate prana entering sushumna",
+          "10",
+          "6"
+        ],
+        [
+          "Mudras cleanse the body's energy channels",
+          "10",
+          "4"
+        ],
+        [
+          "Mudras facilitate prana entering sushumna",
+          "15",
+          "4"
+        ]
       ]
     },
     {
@@ -2482,6 +2777,29 @@
         "Trataka — the only meditation technique described. It is a deep meditation on the inner sounds (not studied in the 200h YTT).",
         "Nadanusandhana — the only meditation technique described. It is a deep meditation on the inner sounds (fully covered in the 200h YTT).",
         "Nadanusandhana — the only meditation technique described. It is a deep meditation on visualising light at the third eye (not studied in the 200h YTT)."
+      ],
+      "blankTemplate": "{1} — the only meditation technique described. It is a deep meditation on {2} ({3}).",
+      "blankValues": [
+        [
+          "Nadanusandhana",
+          "the inner sounds",
+          "not studied in the 200h YTT"
+        ],
+        [
+          "Trataka",
+          "the inner sounds",
+          "not studied in the 200h YTT"
+        ],
+        [
+          "Nadanusandhana",
+          "the inner sounds",
+          "fully covered in the 200h YTT"
+        ],
+        [
+          "Nadanusandhana",
+          "visualising light at the third eye",
+          "not studied in the 200h YTT"
+        ]
       ]
     },
     {
@@ -2497,6 +2815,29 @@
         "The moderate yogic diet — not just about healthy eating but about MODERATION (¼ food, ½ water, ¼ empty stomach). It was an advanced concept for its time, since civilisations then had no concept of healthy eating.",
         "The moderate yogic diet — not just about healthy eating but about MODERATION (½ food, ¼ water, ¼ empty stomach). It was a basic, common concept for its time, since most civilisations already practiced healthy eating.",
         "The moderate yogic diet — primarily about healthy eating rather than moderation (½ food, ¼ water, ¼ empty stomach). It was an advanced concept for its time, since civilisations then had no concept of healthy eating."
+      ],
+      "blankTemplate": "The moderate yogic diet — {1} ({2}). {3}",
+      "blankValues": [
+        [
+          "not just about healthy eating but about MODERATION",
+          "½ food, ¼ water, ¼ empty stomach",
+          "It was an advanced concept for its time, since civilisations then had no concept of healthy eating."
+        ],
+        [
+          "not just about healthy eating but about MODERATION",
+          "¼ food, ½ water, ¼ empty stomach",
+          "It was an advanced concept for its time, since civilisations then had no concept of healthy eating."
+        ],
+        [
+          "not just about healthy eating but about MODERATION",
+          "½ food, ¼ water, ¼ empty stomach",
+          "It was a basic, common concept for its time, since most civilisations already practiced healthy eating."
+        ],
+        [
+          "primarily about healthy eating rather than moderation",
+          "½ food, ¼ water, ¼ empty stomach",
+          "It was an advanced concept for its time, since civilisations then had no concept of healthy eating."
+        ]
       ]
     },
     {
@@ -2512,6 +2853,25 @@
         "It lists recommended foods, including alcohol and meat/fish, and separately lists foods to avoid. Most importantly, food must be nourishing, pleasing, and suitable for the person.",
         "It lists recommended foods and foods to avoid (including alcohol and meat/fish). Most importantly, food must be inexpensive, easy to prepare, and locally sourced.",
         "It lists recommended foods and foods to avoid (including dairy and root vegetables). Most importantly, food must be nourishing, pleasing, and suitable for the person."
+      ],
+      "blankTemplate": "{1} Most importantly, food must be {2}.",
+      "blankValues": [
+        [
+          "It lists recommended foods and foods to avoid (including alcohol and meat/fish).",
+          "nourishing, pleasing, and suitable for the person"
+        ],
+        [
+          "It lists recommended foods, including alcohol and meat/fish, and separately lists foods to avoid.",
+          "nourishing, pleasing, and suitable for the person"
+        ],
+        [
+          "It lists recommended foods and foods to avoid (including alcohol and meat/fish).",
+          "inexpensive, easy to prepare, and locally sourced"
+        ],
+        [
+          "It lists recommended foods and foods to avoid (including dairy and root vegetables).",
+          "nourishing, pleasing, and suitable for the person"
+        ]
       ]
     },
     {
@@ -2527,6 +2887,29 @@
         "The dormant energy at the base of the spine that flows all over the body. Prana is the source of life and regulates all functions and activities in the body.",
         "Vital Energy (vital force, life force) that is concentrated only in the breath. Prana is the source of life and regulates all functions and activities in the body.",
         "Vital Energy (vital force, life force) that flows all over the body. Prana is a byproduct of digestion and regulates only the respiratory system."
+      ],
+      "blankTemplate": "{1} that {2}. {3}",
+      "blankValues": [
+        [
+          "Vital Energy (vital force, life force)",
+          "flows all over the body",
+          "Prana is the source of life and regulates all functions and activities in the body."
+        ],
+        [
+          "The dormant energy at the base of the spine",
+          "flows all over the body",
+          "Prana is the source of life and regulates all functions and activities in the body."
+        ],
+        [
+          "Vital Energy (vital force, life force)",
+          "is concentrated only in the breath",
+          "Prana is the source of life and regulates all functions and activities in the body."
+        ],
+        [
+          "Vital Energy (vital force, life force)",
+          "flows all over the body",
+          "Prana is a byproduct of digestion and regulates only the respiratory system."
+        ]
       ]
     },
     {
@@ -2576,6 +2959,29 @@
         "Nadis are the body's energy channels; they need to be cleansed for prana to flow freely. There are 27,000 nadis in total, with 10 major ones, including the 3 most important (Ida, Pingala, Sushumna).",
         "Nadis are the body's energy channels; they need to be cleansed for prana to flow freely. There are 72,000 nadis in total, with 7 major ones, including the 3 most important (Ida, Pingala, Sushumna).",
         "Nadis are blockages of energy that spin in a circle and need unblocking. There are 72,000 nadis in total, with 10 major ones, including the 3 most important (Ida, Pingala, Sushumna)."
+      ],
+      "blankTemplate": "{1} There are {2} nadis in total, with {3} major ones, including the 3 most important (Ida, Pingala, Sushumna).",
+      "blankValues": [
+        [
+          "Nadis are the body's energy channels; they need to be cleansed for prana to flow freely.",
+          "72,000",
+          "10"
+        ],
+        [
+          "Nadis are the body's energy channels; they need to be cleansed for prana to flow freely.",
+          "27,000",
+          "10"
+        ],
+        [
+          "Nadis are the body's energy channels; they need to be cleansed for prana to flow freely.",
+          "72,000",
+          "7"
+        ],
+        [
+          "Nadis are blockages of energy that spin in a circle and need unblocking.",
+          "72,000",
+          "10"
+        ]
       ]
     },
     {
@@ -2744,6 +3150,25 @@
         "It is essentially the range of spiritual practices done to awaken dormant energy, although it can also mean a 'mini-awakening' — a non-permanent state.",
         "It is essentially self-realisation, and it always represents a fully permanent, irreversible state with no lesser form.",
         "It is essentially the theory of dormant energy within us, although it can also mean a 'mini-awakening' — a non-permanent state."
+      ],
+      "blankTemplate": "It is essentially {1}, {2}",
+      "blankValues": [
+        [
+          "self-realisation",
+          "although it can also mean a 'mini-awakening' — a non-permanent state."
+        ],
+        [
+          "the range of spiritual practices done to awaken dormant energy",
+          "although it can also mean a 'mini-awakening' — a non-permanent state."
+        ],
+        [
+          "self-realisation",
+          "and it always represents a fully permanent, irreversible state with no lesser form."
+        ],
+        [
+          "the theory of dormant energy within us",
+          "although it can also mean a 'mini-awakening' — a non-permanent state."
+        ]
       ]
     },
     {
@@ -2757,7 +3182,14 @@
         "Yuj",
         "TO UNITE"
       ],
-      "explanationKo": "요가(Yoga)라는 단어가 산스크리트어 어근 유즈(Yuj)에서 왔고 뜻이 하나로 묶다(TO UNITE)라는 것을 빈칸으로 확인하는 문제임."
+      "explanationKo": "요가(Yoga)라는 단어가 산스크리트어 어근 유즈(Yuj)에서 왔고 뜻이 하나로 묶다(TO UNITE)라는 것을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "TO UNITE": [
+          "TO BALANCE",
+          "TO PURIFY",
+          "TO AWAKEN"
+        ]
+      }
     },
     {
       "id": "phil.cloze.yoga-def-union",
@@ -2783,7 +3215,14 @@
         "CONCENTRATION",
         "Patanjali's Yoga Sutras"
       ],
-      "explanationKo": "파탄잘리(Patanjali)의 요가수트라가 요가를 마음을 초월하려는 의도를 가진 집중(CONCENTRATION)으로 정의한다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "파탄잘리(Patanjali)의 요가수트라가 요가를 마음을 초월하려는 의도를 가진 집중(CONCENTRATION)으로 정의한다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "Patanjali's Yoga Sutras": [
+          "Hatha Yoga Pradipika",
+          "Gheranda Samhita",
+          "the Vedas"
+        ]
+      }
     },
     {
       "id": "phil.cloze.yoga-def-control",
@@ -2810,7 +3249,19 @@
         "stopping the thoughts",
         "awakening the kundalini energy"
       ],
-      "explanationKo": "요가의 궁극 목표인 카이발리아(kaivalya, 해탈)와 이를 이루는 두 경로, 즉 라자요가의 생각 멈추기(stopping the thoughts)와 하타요가의 쿤달리니 각성(awakening the kundalini energy)을 빈칸으로 확인하는 문제임."
+      "explanationKo": "요가의 궁극 목표인 카이발리아(kaivalya, 해탈)와 이를 이루는 두 경로, 즉 라자요가의 생각 멈추기(stopping the thoughts)와 하타요가의 쿤달리니 각성(awakening the kundalini energy)을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "stopping the thoughts": [
+          "awakening the kundalini energy",
+          "purifying the body and mind",
+          "balancing Ha and Tha"
+        ],
+        "awakening the kundalini energy": [
+          "stopping the thoughts",
+          "reaching mind control",
+          "balancing Ha and Tha"
+        ]
+      }
     },
     {
       "id": "phil.cloze.yoga-not-asana",
@@ -2823,7 +3274,19 @@
         "Yoga is not asana",
         "holistic science"
       ],
-      "explanationKo": "요가는 아사나가 아니며(Yoga is not asana) 다양한 측면을 아우르는 총체적 학문(holistic science)이라는 문장을 빈칸으로 확인하는 문제임."
+      "explanationKo": "요가는 아사나가 아니며(Yoga is not asana) 다양한 측면을 아우르는 총체적 학문(holistic science)이라는 문장을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "Yoga is not asana": [
+          "Yoga is not religion",
+          "Asana is the goal of Yoga",
+          "Yoga is only meditation"
+        ],
+        "holistic science": [
+          "moderate yogic diet",
+          "foundation text",
+          "spiritual practice"
+        ]
+      }
     },
     {
       "id": "phil.cloze.yoga-history-early",
@@ -2833,8 +3296,10 @@
       "type": "cloze",
       "text": "PRE-CLASSICAL YOGA runs from 3000 BC to 100AD, while CLASSICAL YOGA is defined by the systematic Yoga system from Patanjali (200 BC - 400AD).",
       "blanks": [
-        "3000 BC to 100AD",
-        "200 BC - 400AD"
+        "3000",
+        "100",
+        "200",
+        "400"
       ],
       "explanationKo": "요가 역사 중 전고전기(기원전 3000년부터 기원후 100년)와 파탄잘리가 체계를 세운 고전기(기원전 200년부터 기원후 400년)의 연대를 빈칸으로 확인하는 문제임."
     },
@@ -2850,7 +3315,24 @@
         "Vivekananda",
         "'Yoga as exercise'"
       ],
-      "explanationKo": "후고전기에 탄트라(Tantra)와 하타요가가 등장하고, 근대기(1900년대)에 비베카난다(Vivekananda)와 함께 운동으로서의 요가('Yoga as exercise')가 발전했다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "후고전기에 탄트라(Tantra)와 하타요가가 등장하고, 근대기(1900년대)에 비베카난다(Vivekananda)와 함께 운동으로서의 요가('Yoga as exercise')가 발전했다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "Tantra": [
+          "Vivekananda",
+          "Kundalini awakening",
+          "Vedanta"
+        ],
+        "Vivekananda": [
+          "Tantra",
+          "Patanjali",
+          "Gheranda"
+        ],
+        "'Yoga as exercise'": [
+          "'Yoga as therapy'",
+          "Hatha Yoga Pradipika",
+          "Kundalini awakening"
+        ]
+      }
     },
     {
       "id": "phil.cloze.veda-scripture",
@@ -2861,9 +3343,19 @@
       "text": "VEDA: The oldest scripture in the world divided into 4 parts (Rig, Yajur, Sam, Atharva)",
       "blanks": [
         "oldest scripture",
-        "Rig, Yajur, Sam, Atharva"
+        "Rig",
+        "Yajur",
+        "Sam",
+        "Atharva"
       ],
-      "explanationKo": "베다(Veda)가 세계에서 가장 오래된 경전(oldest scripture)이며 리그/야주르/사마/아타르바(Rig, Yajur, Sam, Atharva) 4부로 구성된다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "베다(Veda)가 세계에서 가장 오래된 경전(oldest scripture)이며 리그/야주르/사마/아타르바(Rig, Yajur, Sam, Atharva) 4부로 구성된다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "oldest scripture": [
+          "foundation text",
+          "most recent scripture",
+          "most important text"
+        ]
+      }
     },
     {
       "id": "phil.cloze.four-schools-of-yoga",
@@ -2877,7 +3369,24 @@
         "Path of Devotion",
         "Royal path"
       ],
-      "explanationKo": "요가의 네 갈래인 카르마요가(행위의 길), 박티요가(헌신의 길), 즈나나요가(지혜의 길), 라자요가(마음 통제의 왕도)를 빈칸으로 확인하는 문제임."
+      "explanationKo": "요가의 네 갈래인 카르마요가(행위의 길), 박티요가(헌신의 길), 즈나나요가(지혜의 길), 라자요가(마음 통제의 왕도)를 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "Path of Action": [
+          "Path of Devotion",
+          "Path of Knowledge",
+          "Royal path"
+        ],
+        "Path of Devotion": [
+          "Path of Action",
+          "Path of Knowledge",
+          "Royal path"
+        ],
+        "Royal path": [
+          "Path of Action",
+          "Path of Devotion",
+          "Path of Knowledge"
+        ]
+      }
     },
     {
       "id": "phil.cloze.three-gunas",
@@ -2919,7 +3428,19 @@
         "NOT RELIGION",
         "EXPERIENCED"
       ],
-      "explanationKo": "영성(spirituality)이 우주의식(Universal Consciousness)을 경험하는 것이며 종교가 아니고(NOT RELIGION) 직접 경험되어야(EXPERIENCED) 한다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "영성(spirituality)이 우주의식(Universal Consciousness)을 경험하는 것이며 종교가 아니고(NOT RELIGION) 직접 경험되어야(EXPERIENCED) 한다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "Universal Consciousness": [
+          "dormant energy",
+          "Vital Energy",
+          "central path"
+        ],
+        "NOT RELIGION": [
+          "NOT PHILOSOPHY",
+          "NOT ASANA",
+          "NOT PRACTICED"
+        ]
+      }
     },
     {
       "id": "phil.cloze.yoga-sutras-dating",
@@ -2929,10 +3450,18 @@
       "type": "cloze",
       "text": "Written between the 200 BC - 400 AD, it is the foundation text of Yoga philosophy.",
       "blanks": [
-        "200 BC - 400 AD",
+        "200",
+        "400",
         "foundation text"
       ],
-      "explanationKo": "요가수트라가 기원전 200년에서 기원후 400년 사이에 쓰였고 요가 철학의 근본 경전(foundation text)이라는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "요가수트라가 기원전 200년에서 기원후 400년 사이에 쓰였고 요가 철학의 근본 경전(foundation text)이라는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "foundation text": [
+          "oldest scripture",
+          "modern text",
+          "sacred scripture"
+        ]
+      }
     },
     {
       "id": "phil.cloze.yoga-sutras-196",
@@ -2942,10 +3471,17 @@
       "type": "cloze",
       "text": "It has 196 sutras mainly focuses on philosophy and mind control through meditation",
       "blanks": [
-        "196 sutras",
+        "196",
         "mind control"
       ],
-      "explanationKo": "요가수트라가 총 196개 수트라로 구성되며 주로 마음 통제(mind control)를 다룬다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "요가수트라가 총 196개 수트라로 구성되며 주로 마음 통제(mind control)를 다룬다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "mind control": [
+          "body purification",
+          "breath awareness",
+          "energy balance"
+        ]
+      }
     },
     {
       "id": "phil.cloze.yogah-citta-vritti-nirodhah",
@@ -2958,7 +3494,19 @@
         "cessation",
         "activities"
       ],
-      "explanationKo": "요가는 마음 작용의 소멸(cessation of the activities)이라는 핵심 구절을 빈칸으로 확인하는 문제임."
+      "explanationKo": "요가는 마음 작용의 소멸(cessation of the activities)이라는 핵심 구절을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "cessation": [
+          "control",
+          "awareness",
+          "acceptance"
+        ],
+        "activities": [
+          "modifications",
+          "fluctuations",
+          "thoughts"
+        ]
+      }
     },
     {
       "id": "phil.cloze.mind-cleansing-vrittis",
@@ -3023,9 +3571,16 @@
       "text": "ASANA should be steady and comfortable; by bringing ease in efforts and awareness transcending body consciousness i.e. fixed on the infinite (total 3 sutras on Asanas)",
       "blanks": [
         "steady and comfortable",
-        "3 sutras"
+        "3"
       ],
-      "explanationKo": "아사나가 안정되고 편안해야 한다(steady and comfortable)는 것과, 아사나를 다루는 수트라가 총 3개(3 sutras)라는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "아사나가 안정되고 편안해야 한다(steady and comfortable)는 것과, 아사나를 다루는 수트라가 총 3개(3 sutras)라는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "steady and comfortable": [
+          "safe and effective",
+          "strong and flexible",
+          "balanced and centered"
+        ]
+      }
     },
     {
       "id": "phil.cloze.pranayama-sutras",
@@ -3036,7 +3591,7 @@
       "text": "PRANAYAMA focuses on Kumbhaka (hold) and \"remove the veil covering the light of the citta\" (enhance clarity of thoughts) for the mind to become ready for meditation (total 5 sutras on Pranayama)",
       "blanks": [
         "Kumbhaka",
-        "5 sutras"
+        "5"
       ],
       "explanationKo": "프라나야마가 쿰바카(Kumbhaka, 숨 멈춤)에 초점을 두며 이를 다루는 수트라가 총 5개(5 sutras)라는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3066,7 +3621,14 @@
         "the root of all others",
         "ABHINIVESHA"
       ],
-      "explanationKo": "5가지 클레샤 중 다른 모든 번뇌의 뿌리인 무지 아비디야(AVIDYA, the root of all others)와 삶에 대한 집착을 뜻하는 아비니베샤(ABHINIVESHA)를 빈칸으로 확인하는 문제임."
+      "explanationKo": "5가지 클레샤 중 다른 모든 번뇌의 뿌리인 무지 아비디야(AVIDYA, the root of all others)와 삶에 대한 집착을 뜻하는 아비니베샤(ABHINIVESHA)를 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "the root of all others": [
+          "fear of death",
+          "attachment with addiction",
+          "repulsion and disgust"
+        ]
+      }
     },
     {
       "id": "phil.cloze.abhyasa-vairagya",
@@ -3080,7 +3642,14 @@
         "VAIRAGYA",
         "non - craving"
       ],
-      "explanationKo": "수련을 뜻하는 아비아사(ABHYASA)와 초연함, 즉 갈망하지 않음(non-craving)을 뜻하는 바이라기야(VAIRAGYA)를 빈칸으로 확인하는 문제임."
+      "explanationKo": "수련을 뜻하는 아비아사(ABHYASA)와 초연함, 즉 갈망하지 않음(non-craving)을 뜻하는 바이라기야(VAIRAGYA)를 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "non - craving": [
+          "efforts put over a long time",
+          "long-term practice",
+          "steady mind control"
+        ]
+      }
     },
     {
       "id": "phil.cloze.hatha-meaning",
@@ -3090,10 +3659,18 @@
       "type": "cloze",
       "text": "HATHA represent the union of Ha and Tha, balance of opposites (but not actually merging)",
       "blanks": [
-        "Ha and Tha",
-        "balance of opposites"
+        "balance of opposites",
+        "Ha",
+        "Tha"
       ],
-      "explanationKo": "하타(HATHA)가 하(Ha)와 타(Tha)의 결합이며 대립의 균형(balance of opposites)을 상징한다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "하타(HATHA)가 하(Ha)와 타(Tha)의 결합이며 대립의 균형(balance of opposites)을 상징한다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "balance of opposites": [
+          "union of the individual soul with the universal soul",
+          "purification of body and mind",
+          "awakening the kundalini energy"
+        ]
+      }
     },
     {
       "id": "phil.cloze.hatha-yoga-aim",
@@ -3104,9 +3681,17 @@
       "text": "Hatha Yoga's aim is actually the union of the individual soul with the universal soul (Shakti + Shiva / Kundalini energy + Cosmic energy / own Self + collective Self)",
       "blanks": [
         "union of the individual soul with the universal soul",
-        "Shakti + Shiva"
+        "Shakti",
+        "Shiva"
       ],
-      "explanationKo": "하타요가의 진짜 목표가 개아와 우주아의 합일(union of the individual soul with the universal soul), 즉 샥티와 시바(Shakti + Shiva)의 합일이라는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "하타요가의 진짜 목표가 개아와 우주아의 합일(union of the individual soul with the universal soul), 즉 샥티와 시바(Shakti + Shiva)의 합일이라는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "union of the individual soul with the universal soul": [
+          "balance of opposites",
+          "awakening the kundalini energy",
+          "purification of body and mind"
+        ]
+      }
     },
     {
       "id": "phil.cloze.hatha-yoga-as-exercise",
@@ -3119,7 +3704,14 @@
         "Kundalini awakening",
         "30\""
       ],
-      "explanationKo": "전통적으로 하타요가는 쿤달리니 각성(Kundalini awakening)이 목적이었지만, 운동으로서의 요가로 불리게 된 이후 아사나를 약 30초(30\") 유지하는 방식으로 바뀌었다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "전통적으로 하타요가는 쿤달리니 각성(Kundalini awakening)이 목적이었지만, 운동으로서의 요가로 불리게 된 이후 아사나를 약 30초(30\") 유지하는 방식으로 바뀌었다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "Kundalini awakening": [
+          "union of the individual soul",
+          "asana holding practice",
+          "balance of opposites"
+        ]
+      }
     },
     {
       "id": "phil.cloze.hatha-texts-count",
@@ -3129,8 +3721,9 @@
       "type": "cloze",
       "text": "There are over 2000 Hatha Yoga texts written from the 11th to the 19th century.",
       "blanks": [
-        "over 2000",
-        "11th to the 19th century"
+        "2000",
+        "11th",
+        "19th"
       ],
       "explanationKo": "하타요가 문헌이 2000종 이상(over 2000)이며 11세기부터 19세기(11th to the 19th century)까지 쓰였다는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3146,7 +3739,24 @@
         "Gheranda Samhita",
         "GorakshaShatak"
       ],
-      "explanationKo": "가장 중요한 두 하타요가 문헌인 하타요가 프라디피카(Hatha Yoga Pradipika)와 게란다 상히타(Gheranda Samhita), 그 외 잘 알려진 고락샤 샤타크(GorakshaShatak)를 빈칸으로 확인하는 문제임."
+      "explanationKo": "가장 중요한 두 하타요가 문헌인 하타요가 프라디피카(Hatha Yoga Pradipika)와 게란다 상히타(Gheranda Samhita), 그 외 잘 알려진 고락샤 샤타크(GorakshaShatak)를 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "Hatha Yoga Pradipika": [
+          "Gheranda Samhita",
+          "Patanjali's Yoga Sutras",
+          "GorakshaShatak"
+        ],
+        "Gheranda Samhita": [
+          "Hatha Yoga Pradipika",
+          "Shiv Samhita",
+          "GorakshaShatak"
+        ],
+        "GorakshaShatak": [
+          "Hatha Yoga Pradipika",
+          "Gheranda Samhita",
+          "Shiv Samhita"
+        ]
+      }
     },
     {
       "id": "phil.cloze.gheranda-samhita-focus",
@@ -3157,10 +3767,17 @@
       "text": "Gheranda Samhita focuses more on purification of body and mind, and describes a lot more practices than Hatha Yoga Pradipika (32 asanas, 21 shuddi kriyas, 25 mudras, etc)",
       "blanks": [
         "purification of body and mind",
-        "32 asanas",
-        "25 mudras"
+        "32",
+        "25"
       ],
-      "explanationKo": "게란다 상히타가 몸과 마음의 정화(purification of body and mind)에 중점을 두며 아사나 32개, 무드라 25개 등 더 많은 수련법을 다룬다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "게란다 상히타가 몸과 마음의 정화(purification of body and mind)에 중점을 두며 아사나 32개, 무드라 25개 등 더 많은 수련법을 다룬다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "purification of body and mind": [
+          "union of the individual soul with the universal soul",
+          "balance of opposites",
+          "moderate yogic diet"
+        ]
+      }
     },
     {
       "id": "phil.cloze.limbs-hyp-vs-gheranda",
@@ -3170,8 +3787,8 @@
       "type": "cloze",
       "text": "Hatha Yoga Pradipika has 4 limbs (Asana, Pranayama, Mudra & Nadanusandhan) while Gheranda Samhita has 7 limbs (Shatkarma, Asana, Mudra, Pratyahara, Pranayama, Dhyana & Samadhi).",
       "blanks": [
-        "4 limbs",
-        "7 limbs",
+        "4",
+        "7",
         "Shatkarma"
       ],
       "explanationKo": "하타요가 프라디피카가 4단계(4 limbs), 게란다 상히타가 7단계(7 limbs)로 구성되며 게란다 상히타에만 있는 정화법 샤트카르마(Shatkarma)를 빈칸으로 확인하는 문제임."
@@ -3184,9 +3801,9 @@
       "type": "cloze",
       "text": "In the Hatha Yoga Pradipika, there are 15 Asanas, 8 Pranayama techniques, 6 Shuddhi Kriyas, 10 Mudras and 1 Meditation technique.",
       "blanks": [
-        "15 Asanas",
-        "10 Mudras",
-        "1 Meditation technique"
+        "15",
+        "10",
+        "1"
       ],
       "explanationKo": "하타요가 프라디피카가 다루는 아사나 15개, 무드라 10개, 명상 기법 1개의 개수를 빈칸으로 확인하는 문제임."
     },
@@ -3201,7 +3818,19 @@
         "inner sounds",
         "not studied in 200h YTT"
       ],
-      "explanationKo": "하타요가 프라디피카의 유일한 명상 기법인 나단누산다나(Nadanusandhana)가 내면의 소리(inner sounds)에 대한 명상이며 200시간 지도자과정에서는 다루지 않는다(not studied in 200h YTT)는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "하타요가 프라디피카의 유일한 명상 기법인 나단누산다나(Nadanusandhana)가 내면의 소리(inner sounds)에 대한 명상이며 200시간 지도자과정에서는 다루지 않는다(not studied in 200h YTT)는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "inner sounds": [
+          "breath awareness",
+          "universal concept",
+          "object visualisation"
+        ],
+        "not studied in 200h YTT": [
+          "studied in advanced YTT only",
+          "core part of the exam",
+          "optional homework practice"
+        ]
+      }
     },
     {
       "id": "phil.cloze.four-bandhas",
@@ -3215,7 +3844,14 @@
         "Maha Bandha",
         "all at same time"
       ],
-      "explanationKo": "4가지 반다 중 물라 반다(Moola Bandha)와, 나머지 셋을 동시에(all at same time) 행하는 마하 반다(Maha Bandha)를 빈칸으로 확인하는 문제임."
+      "explanationKo": "4가지 반다 중 물라 반다(Moola Bandha)와, 나머지 셋을 동시에(all at same time) 행하는 마하 반다(Maha Bandha)를 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "all at same time": [
+          "held for 30 seconds",
+          "one after another",
+          "only during pranayama"
+        ]
+      }
     },
     {
       "id": "phil.cloze.mitahara",
@@ -3226,10 +3862,20 @@
       "text": "MITAHARA = MODERATE YOGIC DIET: it is not only about a healthy diet but a moderate one (½ food, ¼ water, ¼ empty), and the recommended food list excludes alcohol and meat/fish.",
       "blanks": [
         "MODERATE YOGIC DIET",
-        "½ food, ¼ water, ¼ empty",
-        "alcohol and meat/fish"
+        "½ food",
+        "¼ water",
+        "¼ empty",
+        "alcohol",
+        "meat/fish"
       ],
-      "explanationKo": "미타하라(MITAHARA)가 절제된 요가식 식단(MODERATE YOGIC DIET)이며 음식 1/2, 물 1/4, 빈 공간 1/4(½ food, ¼ water, ¼ empty) 비율을 지키고 술과 육류/생선을 피한다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "미타하라(MITAHARA)가 절제된 요가식 식단(MODERATE YOGIC DIET)이며 음식 1/2, 물 1/4, 빈 공간 1/4(½ food, ¼ water, ¼ empty) 비율을 지키고 술과 육류/생선을 피한다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "MODERATE YOGIC DIET": [
+          "STRICT YOGIC DIET",
+          "VEGETARIAN YOGIC DIET",
+          "PURE YOGIC DIET"
+        ]
+      }
     },
     {
       "id": "phil.cloze.prana-definition",
@@ -3242,7 +3888,19 @@
         "Vital Energy",
         "flows all over our body"
       ],
-      "explanationKo": "프라나(PRANA)가 몸 전체를 흐르는(flows all over our body) 생명 에너지(Vital Energy)라는 정의를 빈칸으로 확인하는 문제임."
+      "explanationKo": "프라나(PRANA)가 몸 전체를 흐르는(flows all over our body) 생명 에너지(Vital Energy)라는 정의를 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "Vital Energy": [
+          "dormant energy",
+          "central path",
+          "Universal Consciousness"
+        ],
+        "flows all over our body": [
+          "regulates all functions",
+          "is the source of life",
+          "enters sushumna and rises"
+        ]
+      }
     },
     {
       "id": "phil.cloze.prana-source-of-life",
@@ -3255,7 +3913,19 @@
         "source of life",
         "regulates all functions"
       ],
-      "explanationKo": "프라나가 생명의 근원(source of life)이며 몸의 모든 기능을 조절한다(regulates all functions)는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "프라나가 생명의 근원(source of life)이며 몸의 모든 기능을 조절한다(regulates all functions)는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "source of life": [
+          "flows all over our body",
+          "Vital Energy",
+          "central path"
+        ],
+        "regulates all functions": [
+          "flows all over our body",
+          "is the root of all others",
+          "needs to be awakened"
+        ]
+      }
     },
     {
       "id": "phil.cloze.prana-prime-sources",
@@ -3265,7 +3935,9 @@
       "type": "cloze",
       "text": "The prime sources of prana - breath, sunlight and food.",
       "blanks": [
-        "breath, sunlight and food"
+        "breath",
+        "sunlight",
+        "food"
       ],
       "explanationKo": "프라나의 주요 원천이 호흡, 햇빛, 음식(breath, sunlight and food)이라는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3279,9 +3951,16 @@
       "blanks": [
         "body's energy channels",
         "72,000",
-        "10 major"
+        "10"
       ],
-      "explanationKo": "나디(nadi)가 몸의 에너지 통로(body's energy channels)이며 총 72,000개 중 10개가 주요 나디라는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "나디(nadi)가 몸의 에너지 통로(body's energy channels)이며 총 72,000개 중 10개가 주요 나디라는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "body's energy channels": [
+          "the central path",
+          "blockages in energy flow",
+          "the most active nadis"
+        ]
+      }
     },
     {
       "id": "phil.cloze.ida-pingala",
@@ -3292,9 +3971,17 @@
       "text": "IDA / PINGALA = the most active nadis representing opposites (left/right, cold/hot)",
       "blanks": [
         "most active nadis",
-        "left/right, cold/hot"
+        "left/right",
+        "cold/hot"
       ],
-      "explanationKo": "이다와 핑갈라가 가장 활발한 나디(most active nadis)로서 왼쪽/오른쪽, 차가움/뜨거움(left/right, cold/hot) 같은 대립 성질을 나타낸다는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "이다와 핑갈라가 가장 활발한 나디(most active nadis)로서 왼쪽/오른쪽, 차가움/뜨거움(left/right, cold/hot) 같은 대립 성질을 나타낸다는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "most active nadis": [
+          "body's energy channels",
+          "central path",
+          "blockages in nadis"
+        ]
+      }
     },
     {
       "id": "phil.cloze.sushumna",
@@ -3307,7 +3994,19 @@
         "central path",
         "kundalini to rise"
       ],
-      "explanationKo": "수슘나가 쿤달리니가 상승하기 위해 활성화되어야 하는 중심 통로(central path)라는 내용을 빈칸으로 확인하는 문제임."
+      "explanationKo": "수슘나가 쿤달리니가 상승하기 위해 활성화되어야 하는 중심 통로(central path)라는 내용을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "central path": [
+          "most active nadis",
+          "body's energy channels",
+          "blockages in nadis"
+        ],
+        "kundalini to rise": [
+          "prana to flow",
+          "dormant energy to awaken",
+          "spiritual practices to begin"
+        ]
+      }
     },
     {
       "id": "phil.cloze.chakras-as-blockages",
@@ -3319,7 +4018,14 @@
       "blanks": [
         "blockages in nadis"
       ],
-      "explanationKo": "차크라가 나디 안에서 에너지가 막혀 있는 지점(blockages in nadis)이라는 정의를 빈칸으로 확인하는 문제임."
+      "explanationKo": "차크라가 나디 안에서 에너지가 막혀 있는 지점(blockages in nadis)이라는 정의를 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "blockages in nadis": [
+          "the central path",
+          "the most active nadis",
+          "body's energy channels"
+        ]
+      }
     },
     {
       "id": "phil.cloze.chakra-mooladhara",
@@ -3331,7 +4037,7 @@
       "blanks": [
         "Earth",
         "LAM",
-        "4 petals"
+        "4"
       ],
       "explanationKo": "1번 차크라 물라다라(Mooladhara)가 흙(Earth) 원소, 만트라 LAM, 꽃잎 4장(4 petals)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3345,7 +4051,7 @@
       "blanks": [
         "Water",
         "VAM",
-        "6 petals"
+        "6"
       ],
       "explanationKo": "2번 차크라 스와디스타나(Swadhistana)가 물(Water) 원소, 만트라 VAM, 꽃잎 6장(6 petals)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3359,7 +4065,9 @@
       "blanks": [
         "Fire",
         "RAM",
-        "Willpower, ego, self-esteem"
+        "Willpower",
+        "ego",
+        "self-esteem"
       ],
       "explanationKo": "3번 차크라 마니푸라(Manipura)가 불(Fire) 원소, 만트라 RAM, 의지력과 자아, 자존감(Willpower, ego, self-esteem)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3373,7 +4081,7 @@
       "blanks": [
         "Air",
         "YAM",
-        "12 petals"
+        "12"
       ],
       "explanationKo": "4번 차크라 아나하타(Anahata)가 공기(Air) 원소, 만트라 YAM, 꽃잎 12장(12 petals)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3387,7 +4095,7 @@
       "blanks": [
         "Space",
         "HAM",
-        "16 petals"
+        "16"
       ],
       "explanationKo": "5번 차크라 비슛디(Vishuddi)가 공간(Space) 원소, 만트라 HAM, 꽃잎 16장(16 petals)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3399,8 +4107,10 @@
       "type": "cloze",
       "text": "Ajna, the 6th chakra, has 2 petals and is linked to The World, with the keywords Intuition, intellect, wisdom.",
       "blanks": [
-        "2 petals",
-        "Intuition, intellect, wisdom"
+        "2",
+        "Intuition",
+        "intellect",
+        "wisdom"
       ],
       "explanationKo": "6번 차크라 아즈나(Ajna)가 꽃잎 2장(2 petals)을 가지며 직관과 지성, 지혜(Intuition, intellect, wisdom)와 연결된다는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3413,7 +4123,8 @@
       "text": "Sahasrara, the 7th chakra, is linked to The Universe, with the keywords Spirituality, enlightenment.",
       "blanks": [
         "The Universe",
-        "Spirituality, enlightenment"
+        "Spirituality",
+        "enlightenment"
       ],
       "explanationKo": "7번 차크라 사하스라라(Sahasrara)가 우주(The Universe) 전체와 연결되며 영성과 깨달음(Spirituality, enlightenment)을 상징한다는 내용을 빈칸으로 확인하는 문제임."
     },
@@ -3429,7 +4140,24 @@
         "spiritual practices",
         "enters sushumna"
       ],
-      "explanationKo": "쿤달리니(잠재된 에너지, dormant energy), 쿤달리니 요가(영적 수행들, spiritual practices), 쿤달리니 각성(수슘나에 들어감, enters sushumna)의 세 용어 구분을 빈칸으로 확인하는 문제임."
+      "explanationKo": "쿤달리니(잠재된 에너지, dormant energy), 쿤달리니 요가(영적 수행들, spiritual practices), 쿤달리니 각성(수슘나에 들어감, enters sushumna)의 세 용어 구분을 빈칸으로 확인하는 문제임.",
+      "selectBlanks": {
+        "dormant energy": [
+          "central path",
+          "spiritual practices",
+          "Vital Energy"
+        ],
+        "spiritual practices": [
+          "dormant energy",
+          "enters sushumna",
+          "purification techniques"
+        ],
+        "enters sushumna": [
+          "dormant energy",
+          "spiritual practices",
+          "central path activated"
+        ]
+      }
     },
     {
       "id": "med.cloze.three-components-patanjali",
@@ -3443,7 +4171,24 @@
         "continuous flow of awareness",
         "without consciousness of self"
       ],
-      "explanationKo": "파탄잘리의 명상 3요소를 설명하는 문장의 빈칸 채우기임: 집중(concentration)은 대상에 주의가 안정적으로 유지되는 것, 명상(meditation)은 그 대상에 대한 알아차림이 끊기지 않고 이어지는 것, 삼매(samadhi)는 자기 인식 없이 대상만 남는 것을 의미함."
+      "explanationKo": "파탄잘리의 명상 3요소를 설명하는 문장의 빈칸 채우기임: 집중(concentration)은 대상에 주의가 안정적으로 유지되는 것, 명상(meditation)은 그 대상에 대한 알아차림이 끊기지 않고 이어지는 것, 삼매(samadhi)는 자기 인식 없이 대상만 남는 것을 의미함.",
+      "selectBlanks": {
+        "attention held steadily": [
+          "continuous flow of awareness",
+          "without consciousness of self",
+          "focused attention"
+        ],
+        "continuous flow of awareness": [
+          "attention held steadily",
+          "without consciousness of self",
+          "beyond thinking"
+        ],
+        "without consciousness of self": [
+          "attention held steadily",
+          "continuous flow of awareness",
+          "object to objectless"
+        ]
+      }
     },
     {
       "id": "med.cloze.meditation-is",
@@ -3457,7 +4202,24 @@
         "becomes nothing",
         "object to objectless"
       ],
-      "explanationKo": "명상의 정의를 설명하는 문장의 빈칸 채우기임: 명상은 생각을 넘어선 것이고, 무언가에 집중하다 그것이 무(nothing)가 되는 것이며, 대상(object)에서 대상 없음(objectless)으로 가는 여정임."
+      "explanationKo": "명상의 정의를 설명하는 문장의 빈칸 채우기임: 명상은 생각을 넘어선 것이고, 무언가에 집중하다 그것이 무(nothing)가 되는 것이며, 대상(object)에서 대상 없음(objectless)으로 가는 여정임.",
+      "selectBlanks": {
+        "beyond thinking": [
+          "becomes nothing",
+          "object to objectless",
+          "attention held steadily"
+        ],
+        "becomes nothing": [
+          "beyond thinking",
+          "object to objectless",
+          "without consciousness of self"
+        ],
+        "object to objectless": [
+          "beyond thinking",
+          "becomes nothing",
+          "continuous flow of awareness"
+        ]
+      }
     },
     {
       "id": "med.cloze.secret-of-meditation",
@@ -3470,7 +4232,19 @@
         "stay in one place",
         "wait for it to happen"
       ],
-      "explanationKo": "명상의 비밀을 설명하는 문장의 빈칸 채우기임: 한 자리에 머물며(stay in one place) 그것이 일어나기를 기다리는 것(wait for it to happen)임."
+      "explanationKo": "명상의 비밀을 설명하는 문장의 빈칸 채우기임: 한 자리에 머물며(stay in one place) 그것이 일어나기를 기다리는 것(wait for it to happen)임.",
+      "selectBlanks": {
+        "stay in one place": [
+          "wait for it to happen",
+          "disconnect from outside world",
+          "one object only"
+        ],
+        "wait for it to happen": [
+          "stay in one place",
+          "focus until it becomes nothing",
+          "control the breath"
+        ]
+      }
     },
     {
       "id": "med.cloze.warm-up-techniques",
@@ -3493,11 +4267,23 @@
       "type": "cloze",
       "text": "The 4 steps of preparing for meditation are POSE (hold for at least 30mins), EYES (close naturally), RELAX (NO tension in body) and BREATH (don't alter the breath apart from pranayama warm up).",
       "blanks": [
-        "at least 30mins",
+        "30",
         "NO tension",
         "don't alter the breath"
       ],
-      "explanationKo": "명상 준비 4단계 문장의 빈칸 채우기임: POSE는 최소 30분(at least 30mins) 유지, RELAX는 몸에 긴장이 전혀 없어야(NO tension) 함, BREATH는 호흡을 바꾸지 않는(don't alter the breath) 것임."
+      "explanationKo": "명상 준비 4단계 문장의 빈칸 채우기임: POSE는 최소 30분(at least 30mins) 유지, RELAX는 몸에 긴장이 전혀 없어야(NO tension) 함, BREATH는 호흡을 바꾸지 않는(don't alter the breath) 것임.",
+      "selectBlanks": {
+        "NO tension": [
+          "minimal tension",
+          "don't alter the breath",
+          "steady and comfortable"
+        ],
+        "don't alter the breath": [
+          "NO tension",
+          "breathe deeply and slowly",
+          "close naturally"
+        ]
+      }
     },
     {
       "id": "med.cloze.buddhist-meditation-progression",
@@ -3511,7 +4297,19 @@
         "focused attention",
         "universal concept"
       ],
-      "explanationKo": "불교 명상의 목표와 진행 순서를 설명하는 문장의 빈칸 채우기임: 목표는 열반(Nirvana)에 이르는 것이며, 집중된 주의(focused attention)로 시작해 보편적 개념(universal concept)에 대한 알아차림으로 나아감."
+      "explanationKo": "불교 명상의 목표와 진행 순서를 설명하는 문장의 빈칸 채우기임: 목표는 열반(Nirvana)에 이르는 것이며, 집중된 주의(focused attention)로 시작해 보편적 개념(universal concept)에 대한 알아차림으로 나아감.",
+      "selectBlanks": {
+        "focused attention": [
+          "attention held steadily",
+          "universal concept",
+          "continuous flow of awareness"
+        ],
+        "universal concept": [
+          "focused attention",
+          "Universal Consciousness",
+          "object to objectless"
+        ]
+      }
     },
     {
       "id": "med.cloze.modern-meditation",
@@ -3524,7 +4322,19 @@
         "visualisation to mindfulness of thoughts",
         "more focused on the journey than the results"
       ],
-      "explanationKo": "현대 명상과 불교 명상을 비교하는 문장의 빈칸 채우기임: 현대 명상은 시각화부터 생각에 대한 마음챙김까지(visualisation to mindfulness of thoughts) 다양하며, 결과보다 과정에 더 초점을 둠(more focused on the journey than the results)."
+      "explanationKo": "현대 명상과 불교 명상을 비교하는 문장의 빈칸 채우기임: 현대 명상은 시각화부터 생각에 대한 마음챙김까지(visualisation to mindfulness of thoughts) 다양하며, 결과보다 과정에 더 초점을 둠(more focused on the journey than the results).",
+      "selectBlanks": {
+        "visualisation to mindfulness of thoughts": [
+          "concentration to samadhi",
+          "focused attention to universal concept",
+          "object to objectless"
+        ],
+        "more focused on the journey than the results": [
+          "is the outcome, not the process",
+          "rarely stays with 1 object",
+          "transcends the mind to reach Nirvana"
+        ]
+      }
     },
     {
       "id": "med.cloze.sky-five-techniques",
@@ -3550,9 +4360,21 @@
       "blanks": [
         "disconnect from outside world",
         "one object only",
-        "only 3mins"
+        "3"
       ],
-      "explanationKo": "SKY 명상 수업 4부분 문장의 빈칸 채우기임: PRANAYAMA는 외부 세계와의 연결을 끊는(disconnect from outside world) 단계, FIND YOUR OBJECT & STAY THERE는 대상 하나만(one object only) 정하는 단계, WRAP UP은 단 3분(only 3mins)의 마무리 단계임."
+      "explanationKo": "SKY 명상 수업 4부분 문장의 빈칸 채우기임: PRANAYAMA는 외부 세계와의 연결을 끊는(disconnect from outside world) 단계, FIND YOUR OBJECT & STAY THERE는 대상 하나만(one object only) 정하는 단계, WRAP UP은 단 3분(only 3mins)의 마무리 단계임.",
+      "selectBlanks": {
+        "disconnect from outside world": [
+          "get the mind ready for full focus",
+          "stay in one place",
+          "close naturally"
+        ],
+        "one object only": [
+          "disconnect from outside world",
+          "get the mind ready for full focus",
+          "stay in one place"
+        ]
+      }
     },
     {
       "id": "anat.instructor.digestion-and-yoga",

@@ -1,5 +1,9 @@
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from nav import find_blank  # noqa: E402
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(BASE, 'data', 'content-source.json')
@@ -64,6 +68,31 @@ def validate(units, questions):
                 errors.append('%s: a distractor equals the correct answer' % u['id'])
             if len(set(distractors)) != len(distractors):
                 errors.append('%s: duplicate distractors' % u['id'])
+            # blankTemplate/blankValues let a long-paragraph fact (answer +
+            # near-identical distractors) render as one shared passage with
+            # numbered blanks instead of repeating the whole paragraph once
+            # per choice. Each values tuple must reconstruct, verbatim, its
+            # corresponding text in [answer, *distractors] — a wrong hand-
+            # authored split would otherwise ship a choice with silently
+            # different wording than what it's supposed to represent.
+            template = u.get('blankTemplate')
+            values = u.get('blankValues')
+            if template or values:
+                if not template or not values:
+                    errors.append('%s: blankTemplate and blankValues must both be present' % u['id'])
+                else:
+                    originals = [u.get('answer')] + distractors
+                    if len(values) != len(originals):
+                        errors.append('%s: blankValues has %d tuples, need %d (answer + distractors)'
+                                      % (u['id'], len(values), len(originals)))
+                    else:
+                        for i, (orig, tup) in enumerate(zip(originals, values)):
+                            rebuilt = template
+                            for j, val in enumerate(tup):
+                                rebuilt = rebuilt.replace('{%d}' % (j + 1), val)
+                            if rebuilt != orig:
+                                errors.append('%s: blankValues[%d] does not reconstruct its source text'
+                                              % (u['id'], i))
         elif t == 'pair':
             for side in ('left', 'right'):
                 v = u.get(side)
@@ -74,15 +103,35 @@ def validate(units, questions):
             blanks = u.get('blanks') or []
             if not text:
                 errors.append('%s: cloze needs text' % u['id'])
-            if not 1 <= len(blanks) <= 3:
-                errors.append('%s: cloze needs 1-3 blanks, has %d' % (u['id'], len(blanks)))
+            if not 1 <= len(blanks) <= 6:
+                errors.append('%s: cloze needs 1-6 blanks, has %d' % (u['id'], len(blanks)))
             for b in blanks:
-                # The generator blanks by exact substring, so a blank that is
-                # not in the text would silently produce an unanswerable item.
-                if b not in text:
+                # find_blank matches on word boundaries, same as the
+                # generator (content-quiz.js's maskBlank) actually does at
+                # render time — a plain `b not in text` containment check
+                # would pass a blank that's really a substring collision
+                # (e.g. "1" silently matching inside "15") and let it ship.
+                if find_blank(text, b) == -1:
                     errors.append('%s: blank %r not found in text' % (u['id'], b))
                 elif len(b) > len(text) * 0.6:
                     errors.append('%s: blank %r covers most of the sentence' % (u['id'], b))
+            # selectBlanks marks which blanks the worksheet renders as a
+            # multiple-choice dropdown instead of a typed input (concept
+            # phrases, where the gist matters more than exact wording), and
+            # carries the 3 hand-picked distractors for each — each key must
+            # be one of this unit's own blanks, and each distractor list
+            # must be exactly 3 distinct strings that don't include the
+            # answer itself (a generic shape-matched pool made the dropdown
+            # trivially easy to solve by grammar alone; these are curated to
+            # be genuinely confusable).
+            for b, distractors in (u.get('selectBlanks') or {}).items():
+                if b not in blanks:
+                    errors.append('%s: selectBlanks key %r not in blanks' % (u['id'], b))
+                if len(distractors) != 3 or len(set(distractors)) != 3:
+                    errors.append('%s: selectBlanks %r needs exactly 3 distinct distractors, has %r'
+                                  % (u['id'], b, distractors))
+                if b in distractors:
+                    errors.append('%s: selectBlanks %r lists itself as a distractor' % (u['id'], b))
 
     for q in questions:
         if not q.get('explanationKo'):

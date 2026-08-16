@@ -52,15 +52,16 @@
     return (s || '').trim().replace(/\s+/g, ' ').toLowerCase();
   }
 
-  function grade(input) {
-    if (!input.value.trim()) {
-      // Nothing attempted yet — leave neutral rather than marking it wrong.
-      input.classList.remove('is-correct', 'is-incorrect');
-      return;
-    }
-    var ok = normalize(input.value) === normalize(input.dataset.answer);
-    input.classList.toggle('is-correct', ok);
-    input.classList.toggle('is-incorrect', !ok);
+  // '' means nothing attempted yet — kept distinct from 'incorrect' so an
+  // empty field never counts as a wrong answer.
+  function computeGrade(input) {
+    if (!input.value.trim()) return '';
+    return normalize(input.value) === normalize(input.dataset.answer) ? 'correct' : 'incorrect';
+  }
+
+  function applyGrade(input, result) {
+    input.classList.toggle('is-correct', result === 'correct');
+    input.classList.toggle('is-incorrect', result === 'incorrect');
   }
 
   // Disables give-up once every word in its blank is correct, so a stray
@@ -79,15 +80,16 @@
     btn.disabled = allCorrect;
   }
 
-  // Giving up on a blank writes it into the exact progress store the
-  // Content quiz's SRS reads (same Storage key, same record() call an
-  // actual wrong answer there would produce), so the concept comes back
-  // more often next time that quiz runs — this worksheet has no review
-  // mode of its own, and doesn't need one.
-  function markWrongInContentQuiz(unitId) {
+  // Writes a right/wrong result into the exact progress store the Content
+  // quiz's SRS reads (same Storage key, same record() call an actual quiz
+  // answer there would produce), so a miss here comes back more often next
+  // time that quiz runs — this worksheet has no review mode of its own, and
+  // doesn't need one. Used both for giving up (always wrong) and for a
+  // blank actually graded right or wrong on blur.
+  function recordInContentQuiz(unitId, isCorrect) {
     if (typeof Storage === 'undefined' || typeof Srs === 'undefined') return;
     var progress = Storage.load(window.localStorage, Storage.CONTENT_KEY);
-    progress = Srs.record(progress, unitId, false);
+    progress = Srs.record(progress, unitId, isCorrect);
     Storage.save(window.localStorage, progress, Storage.CONTENT_KEY);
   }
 
@@ -128,7 +130,7 @@
         if (btn.disabled) return;
         revealWrap(wrap, revealed);
         saveJSON(REVEALED_KEY, revealed);
-        markWrongInContentQuiz(wrap.dataset.unit);
+        recordInContentQuiz(wrap.dataset.unit, false);
       });
     }
   });
@@ -138,20 +140,41 @@
     var key = input.dataset.key;
     if (values[key]) input.value = values[key];
     autoGrow(input);
-    grade(input);
+    var lastRecorded = computeGrade(input);
+    applyGrade(input, lastRecorded);
+    // ^ Seeds the baseline from the restored value without recording it —
+    // reopening the worksheet shouldn't resubmit a grade from a past
+    // session. Only a change made *this* session, caught on blur below,
+    // should touch the Content quiz's SRS.
 
-    input.addEventListener('input', function () {
+    function onChange() {
       values[key] = input.value;
       save(values);
       autoGrow(input);
       // Retyping invalidates the last grade; blur re-grades it.
       input.classList.remove('is-correct', 'is-incorrect');
       syncGiveUpButton(input);
-    });
+    }
+    // 'input' covers keystrokes; a <select> doesn't reliably fire it across
+    // browsers (Safari in particular), so 'change' is also bound — it's
+    // <select>'s actual native event and redundant-but-harmless on a text
+    // input, where it just fires once more on blur alongside 'input'.
+    input.addEventListener('input', onChange);
+    input.addEventListener('change', onChange);
 
     input.addEventListener('blur', function () {
-      grade(input);
+      var result = computeGrade(input);
+      applyGrade(input, result);
       syncGiveUpButton(input);
+      // Every actual right/wrong swing feeds the shared SRS, not just
+      // giving up — getting it wrong resets the concept's streak so it
+      // resurfaces in the Content quiz, and fixing it afterwards counts as
+      // a real correct rep, same as answering it right there would.
+      if (result && result !== lastRecorded) {
+        var wrap = input.closest('.blank-wrap');
+        if (wrap) recordInContentQuiz(wrap.dataset.unit, result === 'correct');
+      }
+      lastRecorded = result;
     });
   });
 })();

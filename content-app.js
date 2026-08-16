@@ -28,6 +28,7 @@
   var progressEl = document.getElementById('content-progress');
   var labelEl = document.getElementById('content-label');
   var promptEl = document.getElementById('content-prompt');
+  var passageEl = document.getElementById('content-passage');
   var choicesEl = document.getElementById('content-choices');
 
 
@@ -197,6 +198,32 @@
     }
   }
 
+  // A shared passage (long-paragraph fact questions only) is shown once
+  // above the choices, with {1}/{2}/... replaced by numbered blank markers
+  // — each choice then only has to show its own blank values, not repeat
+  // the whole paragraph. Built with text nodes + spans rather than
+  // innerHTML since the passage text comes from data, not a fixed template.
+  function renderPassage(passage) {
+    passageEl.textContent = '';
+    if (!passage) {
+      passageEl.hidden = true;
+      return;
+    }
+    passageEl.hidden = false;
+    var re = /\{(\d+)\}/g;
+    var last = 0;
+    var m;
+    while ((m = re.exec(passage))) {
+      if (m.index > last) passageEl.appendChild(document.createTextNode(passage.slice(last, m.index)));
+      var mark = document.createElement('span');
+      mark.className = 'passage-blank';
+      mark.textContent = '(' + m[1] + ')';
+      passageEl.appendChild(mark);
+      last = re.lastIndex;
+    }
+    if (last < passage.length) passageEl.appendChild(document.createTextNode(passage.slice(last)));
+  }
+
   function renderQuestion(q, streak) {
     renderMeta(q);
     var parts = [(state.index + 1) + ' of ' + state.queue.length];
@@ -204,6 +231,7 @@
     progressEl.textContent = parts.join('  ·  ');
     labelEl.textContent = FORMAT_LABELS[q.format] || 'Choose one';
     promptEl.textContent = q.prompt;
+    renderPassage(q.passage);
 
     q.choices.forEach(function (choice) {
       var btn = document.createElement('button');
@@ -228,18 +256,67 @@
     finish(choice.isCorrect, choice.isCorrect ? 'Correct' : 'Incorrect');
   }
 
-  function renderExplanationInto(container, q) {
-    [['EN', q.explanation], ['KO', q.explanationKo]].forEach(function (row) {
-      if (!row[1]) return;
-      var p = document.createElement('p');
-      p.className = 'explain-line';
-      var tag = document.createElement('span');
-      tag.className = 'explain-lang';
-      tag.textContent = row[0];
-      p.appendChild(tag);
-      p.appendChild(document.createTextNode(row[1]));
-      container.appendChild(p);
+  // A table unit's flattened `explanation` string (topic + pipe-joined rows)
+  // reads fine as plain text but collapses into an unreadable single line
+  // once it's textContent inside a <p> — an actual <table> keeps the rows
+  // and columns a table unit already has, instead of re-parsing them back
+  // out of the flattened string.
+  function renderTableInto(container, table) {
+    var wrap = document.createElement('div');
+    wrap.className = 'explain-table-wrap';
+    var el = document.createElement('table');
+    el.className = 'explain-table';
+
+    var caption = document.createElement('caption');
+    caption.textContent = table.topic;
+    el.appendChild(caption);
+
+    var thead = document.createElement('thead');
+    var headRow = document.createElement('tr');
+    table.columns.forEach(function (col) {
+      var th = document.createElement('th');
+      th.textContent = col;
+      headRow.appendChild(th);
     });
+    thead.appendChild(headRow);
+    el.appendChild(thead);
+
+    var tbody = document.createElement('tbody');
+    table.rows.forEach(function (row) {
+      var tr = document.createElement('tr');
+      row.forEach(function (cell) {
+        var td = document.createElement('td');
+        td.textContent = cell;
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    el.appendChild(tbody);
+
+    wrap.appendChild(el);
+    container.appendChild(wrap);
+  }
+
+  function renderLangLine(container, lang, text) {
+    var p = document.createElement('p');
+    p.className = 'explain-line';
+    var tag = document.createElement('span');
+    tag.className = 'explain-lang';
+    tag.textContent = lang;
+    p.appendChild(tag);
+    if (text) p.appendChild(document.createTextNode(text));
+    container.appendChild(p);
+    return p;
+  }
+
+  function renderExplanationInto(container, q) {
+    if (q.table) {
+      renderLangLine(container, 'EN', '');
+      renderTableInto(container, q.table);
+    } else if (q.explanation) {
+      renderLangLine(container, 'EN', q.explanation);
+    }
+    if (q.explanationKo) renderLangLine(container, 'KO', q.explanationKo);
     var meta = [];
     if (q.topic) meta.push(q.topic);
     if (q.source) meta.push(q.source);

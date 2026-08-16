@@ -411,6 +411,46 @@ button:disabled {
   color: var(--text-muted);
 }
 
+/* A table unit's explanation, e.g. the 7-chakra or Raja-vs-Hatha comparison
+   — wrapped so a wide table scrolls on its own instead of pushing the whole
+   feedback panel (and the page) sideways on a phone. */
+.explain-table-wrap {
+  margin: 0 0 0.5rem;
+  overflow-x: auto;
+}
+
+.explain-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.85rem;
+}
+
+.explain-table caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+}
+
+.explain-table th,
+.explain-table td {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.explain-table th {
+  background: var(--border);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.explain-table td {
+  color: var(--text-muted);
+}
+
 /* --- mode select --- */
 
 .mode-cards {
@@ -518,6 +558,31 @@ button.ghost:hover:not(:disabled) {
   line-height: 1.6;
   margin: 0 0 1.25rem;
   white-space: pre-wrap;
+}
+
+/* The shared passage for a long-paragraph fact question (see
+   content-quiz.js's factRecognition + content-app.js's renderPassage):
+   shown once above the choices, with (1)/(2)/... marking where each
+   choice's own compacted values plug in. */
+#content-passage {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin: 0 0 1.1rem;
+}
+
+.passage-blank {
+  display: inline-block;
+  padding: 0 0.3rem;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.82rem;
 }
 
 #content-choices {
