@@ -76,6 +76,26 @@ def is_concept_term(entry):
     return True
 
 
+MULTIWORD = re.compile(r'[\s/]')
+
+
+def kind_for(entry):
+    """Rough character of the headword, used to keep distractors comparable.
+
+    A question whose answer is a Sanskrit noun surrounded by three English
+    verbs can be solved without knowing anything, so choices are drawn from
+    the same kind where possible.
+    """
+    term = entry['term'].strip().strip('"')
+    if entry.get('sanskrit', '').strip():
+        return 'sanskrit'
+    if term.isupper() and len(term) > 2:
+        return 'sanskrit'
+    if MULTIWORD.search(term):
+        return 'phrase'
+    return 'english'
+
+
 def tier_for(entry, text):
     if appears_in(entry['term'], text):
         return 'core'
@@ -100,6 +120,7 @@ def main():
 
     for entry in vocab:
         entry['importance'] = tier_for(entry, text)
+        entry['kind'] = kind_for(entry)
 
     with open(VOCAB_PATH, 'w', encoding='utf-8') as f:
         f.write('window.VOCAB = ')
@@ -110,6 +131,7 @@ def main():
     overall = Counter(e['importance'] for e in vocab)
     print('scope text: %d chars' % len(text))
     print('tiers: %s' % dict(overall))
+    print('kinds: %s' % dict(Counter(e['kind'] for e in vocab)))
     print()
     print('%-10s %6s %6s %10s %10s' % ('category', 'total', 'core', 'important', 'reference'))
     for cat in sorted({e['category'] for e in vocab}):

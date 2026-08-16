@@ -65,15 +65,31 @@ var ContentQuiz = (function (Quiz) {
     );
   }
 
-  // Item texts drawn from other units of the same type, for plausible distractors.
-  function foreignItemTexts(unit, pool, rng) {
+  // Rough shape of an option: how long it is and whether it reads as a proper
+  // term or as prose. Options of matching shape cannot be told apart by
+  // appearance alone, which is what makes a distractor do any work.
+  function shapeOf(text) {
+    var words = String(text).trim().split(/\s+/).length;
+    var bucket = words === 1 ? 1 : (words <= 3 ? 2 : (words <= 8 ? 3 : 4));
+    var proper = /^[A-Z]/.test(String(text).trim()) && !/[.!?]$/.test(String(text).trim());
+    return bucket + (proper ? 'P' : 'p');
+  }
+
+  // Item texts drawn from other units, ordered so the ones shaped like the
+  // correct answer come first.
+  function foreignItemTexts(unit, pool, rng, likeText) {
     var texts = [];
     shuffle(pool, rng).forEach(function (u) {
       if (u.id === unit.id) return;
       if (u.type !== 'set' && u.type !== 'ordered-list') return;
       (u.items || []).forEach(function (it) { texts.push(itemText(it)); });
     });
-    return texts;
+    if (!likeText) return texts;
+    var want = shapeOf(likeText);
+    var same = [];
+    var other = [];
+    texts.forEach(function (t) { (shapeOf(t) === want ? same : other).push(t); });
+    return same.concat(other);
   }
 
   function base(unit, format) {
@@ -140,7 +156,7 @@ var ContentQuiz = (function (Quiz) {
     var correct = itemText(pick(unit.items, rng));
     var mine = {};
     unit.items.forEach(function (it) { mine[itemText(it)] = true; });
-    var foreign = foreignItemTexts(unit, pool, rng).filter(function (t) { return !mine[t]; });
+    var foreign = foreignItemTexts(unit, pool, rng, correct).filter(function (t) { return !mine[t]; });
     var choices = buildChoices(correct, foreign, rng);
     if (!choices) return null;
     var q2 = base(unit, 'which-belongs');
@@ -152,7 +168,8 @@ var ContentQuiz = (function (Quiz) {
   function oddOneOut(unit, pool, rng) {
     var mine = {};
     unit.items.forEach(function (it) { mine[itemText(it)] = true; });
-    var foreign = foreignItemTexts(unit, pool, rng).filter(function (t) { return !mine[t]; });
+    var foreign = foreignItemTexts(unit, pool, rng, itemText(unit.items[0]))
+      .filter(function (t) { return !mine[t]; });
     if (foreign.length === 0) return null;
     var members = shuffle(unit.items, rng).slice(0, 3).map(itemText);
     if (members.length < 3) return null;
@@ -221,7 +238,10 @@ var ContentQuiz = (function (Quiz) {
     var others = shuffle(pool, rng)
       .filter(function (u) { return u.type === 'fact' && u.id !== unit.id; })
       .map(function (u) { return u.answer; });
-    var choices = buildChoices(unit.answer, others, rng);
+    var want = shapeOf(unit.answer);
+    var same = [], rest = [];
+    others.forEach(function (t) { (shapeOf(t) === want ? same : rest).push(t); });
+    var choices = buildChoices(unit.answer, same.concat(rest), rng);
     if (!choices) return null;
     var q = base(unit, 'fact-mc');
     q.prompt = unit.prompt;
@@ -237,7 +257,11 @@ var ContentQuiz = (function (Quiz) {
     var others = shuffle(pool, rng)
       .filter(function (u) { return u.type === 'pair' && u.id !== unit.id; })
       .map(function (u) { return itemText(u.right); });
-    var choices = buildChoices(itemText(unit.right), others, rng);
+    var target = itemText(unit.right);
+    var want = shapeOf(target);
+    var same = [], rest = [];
+    others.forEach(function (t) { (shapeOf(t) === want ? same : rest).push(t); });
+    var choices = buildChoices(target, same.concat(rest), rng);
     if (!choices) return null;
     var q = base(unit, 'pair-forward');
     q.prompt = 'What does ' + itemText(unit.left) + ' mean?';

@@ -30,6 +30,10 @@
       <label><input type="radio" name="lang" value="ko" checked> Korean</label>
       <label><input type="radio" name="lang" value="en"> English</label>
     </div>
+    <p class="per-section">
+      <label for="per-section-input">Questions per section before moving on</label>
+      <input id="per-section-input" type="number" min="1" max="50" value="10">
+    </p>
     <button id="start-btn">Start</button>
     <button id="wrong-only-btn">Review missed only</button>
     <p id="wrong-only-notice" hidden>Nothing missed yet.</p>
@@ -39,12 +43,17 @@
   <section id="content-setup" hidden>
     <h2>Choose your subjects</h2>
     <div id="subject-filters"></div>
+    <p class="per-section">
+      <label for="content-per-section-input">Questions per subject before moving on</label>
+      <input id="content-per-section-input" type="number" min="1" max="50" value="10">
+    </p>
     <p id="mastery-indicator"></p>
     <button id="content-start-btn">Start</button>
     <button id="content-back-btn" class="ghost">← Back</button>
   </section>
 
   <section id="quiz" hidden>
+    <div id="question-meta"></div>
     <p id="progress-indicator"></p>
     <p id="question-label"></p>
     <p id="prompt"></p>
@@ -55,6 +64,7 @@
   </section>
 
   <section id="content-quiz" hidden>
+    <div id="content-meta"></div>
     <p id="content-progress"></p>
     <p id="content-label"></p>
     <p id="content-prompt"></p>

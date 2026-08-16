@@ -95,11 +95,23 @@ var Quiz = (function () {
       return result;
     }
 
-    var candidates = uniqueFrom(categoryPool);
-    if (candidates.length < 3) {
-      candidates = candidates.concat(uniqueFrom(fullPool));
+    // Prefer candidates of the same kind (Sanskrit term / plain English word /
+    // multi-word phrase). Mixing kinds lets the answer be picked out by shape
+    // alone, without knowing the material.
+    function sameKindFirst(pool) {
+      var same = [];
+      var other = [];
+      shuffle(pool, rng).forEach(function (e) {
+        (e.kind === entry.kind ? same : other).push(e);
+      });
+      return same.concat(other);
     }
-    return shuffle(candidates, rng).slice(0, 3);
+
+    var candidates = sameKindFirst(uniqueFrom(categoryPool));
+    if (candidates.length < 3) {
+      candidates = candidates.concat(sameKindFirst(uniqueFrom(fullPool)));
+    }
+    return candidates.slice(0, 3);
   }
 
   // Exam-importance weighting (see scripts/build_importance.py). Terms that

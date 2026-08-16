@@ -10,7 +10,8 @@ window.VOCAB = [
     "synonyms": "Ajna Chakra",
     "page": "p.197",
     "descriptionEn": "The point between the eyebrows (the Ajna chakra), used in breath and body awareness meditations as the focal point where the breath is visualized to travel to and pause for a moment.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ABHINIVESHA",
@@ -23,7 +24,8 @@ window.VOCAB = [
     "synonyms": "Fear of death, Will to live",
     "page": "p.43",
     "descriptionEn": "The fifth and last klesha: clinging to life, an instinctive fear of death and of losing one's body, which persists even in the learned.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ABHYASA",
@@ -36,7 +38,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.29",
     "descriptionEn": "Consistent, sustained practice directed toward one's goal; along with vairagya (detachment), it is considered one of the most essential concepts to apply in a yogic lifestyle.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::abide",
@@ -49,7 +52,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.31",
     "descriptionEn": "To remain or rest in one's own true, independent nature; when Purusha and Prakriti abide in their own distinct natures, separate from each other, that state is Kaivalya (liberation).",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::abstaining",
@@ -62,7 +66,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.36",
     "descriptionEn": "Holding back or refraining from something; tapas (austerity) involves an attitude of abstaining from diversion and sticking to one's goal.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::abstinence",
@@ -75,7 +80,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.215",
     "descriptionEn": "One of the five yamas (Brahmacharya) in Patanjali's Yoga Sutras, meaning restraint from over-indulgence of the senses.",
-    "importance": "core"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::adept",
@@ -88,7 +94,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.58",
     "descriptionEn": "\"Siddha\" means an accomplished practitioner; Siddhasana, the \"adept's pose,\" is named for the perfected yogi and is described in Hatha Yoga Pradipika as the most important of all asanas.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::adherence",
@@ -101,7 +108,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.65",
     "descriptionEn": "Excessive attachment to fixed rules; listed in Hatha Yoga Pradipika as one of the six factors (badhaka tattva) that hinder progress in yoga practice, described as \"rigidity, too much adherence to rules.\"",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::advocated",
@@ -114,7 +122,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "To publicly support and promote a set of teachings, as when Swami Vivekananda advocated the four classical schools of yoga in the modern era.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::affirms",
@@ -127,7 +136,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.50",
     "descriptionEn": "To state something as true with confidence; the Yoga Institute Kaivalyadhama affirms that it found a version of Hatha Yoga Pradipika containing a fifth chapter on yoga therapy.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::afflictions",
@@ -140,7 +150,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.43",
     "descriptionEn": "Another term for the kleshas, described as the causes of suffering, pain, and pain-bearing obstructions in one's life.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::agitation",
@@ -153,7 +164,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "A disturbed, restless state of mind that results when rajas (the guna of activity and passion) becomes excessive and disruptive.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::AGNI",
@@ -166,7 +178,8 @@ window.VOCAB = [
     "synonyms": "Agni",
     "page": "p.69",
     "descriptionEn": "The fire element, linked to the Manipura (solar plexus) chakra and the bija mantra Ram; it represents energy and willpower in us, but is also associated with destruction.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::AHANKARA",
@@ -179,7 +192,8 @@ window.VOCAB = [
     "synonyms": "Ego, I-maker",
     "page": "p.32",
     "descriptionEn": "One of the three aspects of citta (mind-stuff): the ego, or sense of 'I,' which identifies experience as personally happening to oneself.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::AHIMSA",
@@ -192,7 +206,8 @@ window.VOCAB = [
     "synonyms": "Non-violence",
     "page": "p.34",
     "descriptionEn": "The first yama: non-violence, the absence of any intention to harm others through mind, speech, or action.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::AJNA",
@@ -205,7 +220,8 @@ window.VOCAB = [
     "synonyms": "Ajna, Third Eye Chakra",
     "page": "p.70",
     "descriptionEn": "The sixth chakra, located at the third eye between the eyebrows; it represents intuition, intellect, perception, and wisdom, and is best activated through meditation.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::AKASHA",
@@ -218,7 +234,8 @@ window.VOCAB = [
     "synonyms": "Akasha",
     "page": "p.69",
     "descriptionEn": "The space (ether) element, linked to the Vishuddhi (throat) chakra and the bija mantra Ham; it symbolises a world beyond the physical and the source of universal consciousness.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::AKLISHTA",
@@ -231,7 +248,8 @@ window.VOCAB = [
     "synonyms": "Unafflicted, Non-painful",
     "page": "p.42",
     "descriptionEn": "A quality a vritti can have: 'not painful,' meaning it is not associated with the kleshas and moves the practitioner toward the goal of yoga.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::alleviates",
@@ -244,7 +262,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.59",
     "descriptionEn": "To relieve or lessen; Hatha Yoga Pradipika states that Mayurasana (peacock pose) alleviates all diseases, including glandular and stomach disorders.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::ANAHATA",
@@ -257,7 +276,8 @@ window.VOCAB = [
     "synonyms": "Anahata, Heart Chakra",
     "page": "p.69",
     "descriptionEn": "The heart chakra, linked to the air element and the bija mantra Yam; air is described as the source of prana, keeping prana flowing and keeping us alive.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ANANDAMAYA KOSHA",
@@ -270,7 +290,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "The bliss sheath, the subtlest of the five koshas, experienced as deep peace in meditation or deep sleep, but still a subtle veil rather than the true Self.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ANANTA",
@@ -283,7 +304,8 @@ window.VOCAB = [
     "synonyms": "Infinite, Sesha",
     "page": "p.38",
     "descriptionEn": "The 'unlimited' or 'infinite,' cited as an object of meditation for mastering asana; sometimes read as the serpent Ananta associated with Kundalini.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::anecdotes",
@@ -296,7 +318,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.19",
     "descriptionEn": "Small illustrative stories used, along with symbolism and metaphor, in the dialogic style of the Upanishads to convey philosophical ideas.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::animates",
@@ -309,7 +332,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "To give life and function to something, as prana animates the physical body by governing physiological processes like respiration, digestion, and circulation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::ANNAMAYA KOSHA",
@@ -322,7 +346,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "The food/physical sheath, the outermost and least subtle of the five koshas, made from and sustained by food and subject to birth, growth, decay, and death.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::annular",
@@ -335,7 +360,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.75",
     "descriptionEn": "Kundalini is the feminine noun of the Sanskrit adjective kundala, meaning 'circular' or 'annular', reflecting the coiled-snake symbolism used for it.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::ANTAR KUMBHAKA",
@@ -348,7 +374,8 @@ window.VOCAB = [
     "synonyms": "internal breath retention",
     "page": "p.53",
     "descriptionEn": "Breath retention held after a full inhalation (internal retention); one of the two kumbhakas emphasized in modern pranayama practice, alongside bahir kumbhaka.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::APANA",
@@ -361,7 +388,8 @@ window.VOCAB = [
     "synonyms": "apana vayu",
     "page": "p.55",
     "descriptionEn": "The downward-flowing vital air governing elimination and the lower body; yogic practices such as Mula Bandha aim to reverse its flow upward so it unites with prana near the navel.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::APARIGRAHA",
@@ -374,7 +402,8 @@ window.VOCAB = [
     "synonyms": "Non-possessiveness, Non-greed",
     "page": "p.34",
     "descriptionEn": "The fifth yama: non-possessiveness, not hoarding or accumulating more than what is needed, which brings simplicity, gratitude, and inner freedom.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::apathy",
@@ -387,7 +416,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.23",
     "descriptionEn": "A lack of feeling, interest, or motivation, listed as one of the emotional states associated with tamas.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::APAURESHYA",
@@ -400,7 +430,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "A term meaning 'of non-human origin,' describing how the Vedas are considered authorless and were instead revealed to ancient sages during meditative absorption.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::apertures",
@@ -413,7 +444,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.67",
     "descriptionEn": "The body has nine apertures (eyes, ears, nostrils, mouth, anus, genitals), most of which connect to one of the ten most important nadis.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::aphorisms",
@@ -426,7 +458,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.30",
     "descriptionEn": "Short, concise statements of teaching; the Yoga Sutras are a collection of 196 such aphorisms (sutras) strung together like a thread.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::ARANYAKA",
@@ -439,7 +472,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "One of the four sections of each Veda, the 'forest texts' that mark the transition from ritual to meditation practice and philosophical reflection, traditionally studied in solitude.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::archaeological",
@@ -452,7 +486,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "Relating to physical evidence unearthed from the past, such as the Pashupati seal, used to trace yoga's existence to the pre-Vedic period.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::ASANA",
@@ -465,7 +500,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.11",
     "descriptionEn": "Physical posture; in traditional yoga it is only a means to prepare the body for subtler practices, not an end in itself, and is not equivalent to yoga itself.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ascetic",
@@ -478,7 +514,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.13",
     "descriptionEn": "Practicing severe self-discipline and renunciation of worldly comforts, as in the yogis whose ascetic practices impressed the Greeks who accompanied Alexander the Great to India.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::ASHTANGA YOGA",
@@ -491,7 +528,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "The eight-limbed framework set out in Patanjali's Yoga Sutras, comprising social ethics, personal discipline, posture, breath regulation, sense withdrawal, concentration, meditation, and absorption.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ASMITA",
@@ -504,7 +542,8 @@ window.VOCAB = [
     "synonyms": "Egoism, I-am-ness",
     "page": "p.43",
     "descriptionEn": "The second klesha: individuality or egoism, the false identification of Purusha (the seer) with Prakriti (the seen).",
-    "importance": "core"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ASTEYA",
@@ -517,7 +556,8 @@ window.VOCAB = [
     "synonyms": "Non-stealing",
     "page": "p.34",
     "descriptionEn": "The third yama: non-stealing, not taking by manipulation, deceit, or force anything - material or intangible, such as ideas, credit, time, or energy - that has not been freely given.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ASTHA CHAKRA",
@@ -530,7 +570,8 @@ window.VOCAB = [
     "synonyms": "Astha Chakra",
     "page": "p.71",
     "descriptionEn": "An eight-chakra system used in some traditions, formed by adding the bindu chakra (back of the head) or the lalana/talu chakra (root of the palate) to the standard seven chakras.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ASTIKA DARSHANA",
@@ -543,7 +584,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "The six orthodox schools of Indian philosophy that accept the authority of the Vedas, of which yoga (systematized by Patanjali) is one.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ATMAN",
@@ -556,7 +598,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "The unchanging true Self, which Jnana Yoga seeks to realize as identical with the ultimate Reality, Brahman.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::attain",
@@ -569,7 +612,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.51",
     "descriptionEn": "To reach or achieve; Hatha Yoga Pradipika describes a structured sequence of asana, shuddhi kriya, pranayama, mudra, and nadanusandhan through which the yogi attains samadhi.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::attributed",
@@ -582,7 +626,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.47",
     "descriptionEn": "To credit as the source or origin; the development of Hatha Yoga is attributed to Matsyendranath and his student Gorakshanath, rooted in Tantric traditions.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::attributes",
@@ -595,7 +640,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.70",
     "descriptionEn": "In psychological terms, each of the 7 chakras is said to represent a set of attributes, a modern layer added mainly for energy-healing use rather than traditional meditation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::authored",
@@ -608,7 +654,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "To have written a text, as with the many Hatha Yoga texts authored over the centuries, including the Hatha Yoga Pradipika and Gheranda Samhita.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::aversion",
@@ -621,7 +668,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.43",
     "descriptionEn": "A synonym used for dvesha, the fourth klesha: a feeling of dislike or repulsion that follows a painful experience.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::AVIDYA",
@@ -634,7 +682,8 @@ window.VOCAB = [
     "synonyms": "Ignorance",
     "page": "p.43",
     "descriptionEn": "The first and root klesha: ignorance, not understanding reality as it truly is, mistaking the impermanent, impure, or non-Self for the eternal, pure Self.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::AVYAKTA",
@@ -647,7 +696,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "The unmanifest state of Prakriti (matter/nature) that exists when the three gunas are in perfect equilibrium.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::AYAMA",
@@ -660,7 +710,8 @@ window.VOCAB = [
     "synonyms": "Extension, Expansion, Control",
     "page": "p.39",
     "descriptionEn": "The second part of the compound word 'pranayama,' meaning lengthening or expansion of the breath achieved through control.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BADHAKA TATTVA",
@@ -673,7 +724,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.29",
     "descriptionEn": "An obstructing factor to yoga practice according to Hatha texts, such as overeating.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::baggage",
@@ -686,7 +738,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.35",
     "descriptionEn": "Accumulated emotional burdens; aparigraha involves letting go of such emotional baggage, which only creates suffering.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::BAHIR KUMBHAKA",
@@ -699,7 +752,8 @@ window.VOCAB = [
     "synonyms": "external breath retention",
     "page": "p.53",
     "descriptionEn": "Breath retention held after a full exhalation (external retention); the counterpart to antar kumbhaka in modern pranayama practice, though not emphasized in traditional Hatha Yoga.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BANDHA",
@@ -712,7 +766,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "An energetic 'lock' used in Hatha Yoga, alongside asana, pranayama, and mudra, as part of the physical and energetic practices that prepare the body for kundalini awakening.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BHAKTI YOGA",
@@ -725,7 +780,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "The path of devotion, centered on love, surrender, and devotion to the Divine, deriving its name from the root 'bhaj' meaning 'to serve' or 'to take refuge'; its goal is union with the Divine through pure love.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BHAVANA YOGA",
@@ -738,7 +794,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "A category of yoga schools involving the conscious cultivation of feelings and attitudes, comprising Karma, Bhakti, and Jnana Yoga.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BHUTA",
@@ -751,7 +808,8 @@ window.VOCAB = [
     "synonyms": "Bhuta, Pancha Bhuta",
     "page": "p.69",
     "descriptionEn": "The five gross elements of nature (earth, water, fire, air, space) that form the material foundation of any being and are each linked to a chakra.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BIJA MANTRA",
@@ -764,7 +822,8 @@ window.VOCAB = [
     "synonyms": "Bija Mantra",
     "page": "p.68",
     "descriptionEn": "A one-syllable seed sound associated with each chakra and its element, such as Lam, Vam, Ram, Yam, Ham, and Om.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BINDU",
@@ -777,7 +836,8 @@ window.VOCAB = [
     "synonyms": "nectar point",
     "page": "p.59",
     "descriptionEn": "A subtle energy point associated with the moon and the palate, said to store the essence of vitality; Hatha Yoga asanas and mudras aim to preserve and balance it.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BINDU / LALANA(TALU) CHAKRA",
@@ -790,7 +850,8 @@ window.VOCAB = [
     "synonyms": "Bindu Chakra, Lalana Chakra, Talu Chakra",
     "page": "p.70",
     "descriptionEn": "Additional chakras sometimes added to the standard seven-chakra system, located at the back of the head (bindu) or the root of the palate (lalana/talu), forming an eight-chakra system.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::blacksmith",
@@ -803,7 +864,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "A metalworker whose forge bellows are used in Hatha Yoga Pradipika as a simile for the forceful, rapid breathing of Bhastrika pranayama.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::bliss",
@@ -816,7 +878,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "A state of complete joy; Hatha Yoga Pradipika defines mudra as \"that which gives joy or bliss,\" practiced until the ultimate state of consciousness (samadhi) is experienced.",
-    "importance": "core"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::BRAHMACHARI",
@@ -829,7 +892,8 @@ window.VOCAB = [
     "synonyms": "celibate practitioner",
     "page": "p.64",
     "descriptionEn": "A practitioner of celibacy and self-restraint; Hatha Yoga Pradipika states that a brahmachari who eats moderate, pure food and practices yoga regularly and with devotion becomes perfected within a year.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BRAHMACHARYA",
@@ -842,7 +906,8 @@ window.VOCAB = [
     "synonyms": "Celibacy, Continence",
     "page": "p.34",
     "descriptionEn": "The fourth yama: traditionally celibacy, more broadly the moderation and wise management of one's vital energy and desires, directing them toward higher spiritual goals rather than sensory indulgence.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BRAHMAN",
@@ -855,7 +920,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "The ultimate Reality that Jnana Yoga seeks to realize as identical with the true Self (Atman).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BRAHMANA",
@@ -868,7 +934,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "One of the four sections of each Veda, consisting of prose texts that explain the meaning and procedures of rituals and sacrifices.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::BUDDHI",
@@ -881,7 +948,8 @@ window.VOCAB = [
     "synonyms": "Intellect, Discernment",
     "page": "p.32",
     "descriptionEn": "One of the three aspects of citta: the intellect, which interprets the sensory input received by the mind (manas).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::calamity",
@@ -894,7 +962,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "A disaster or serious misfortune; Hatha Yoga Pradipika lists freedom from calamity among the benefits of practicing Seetkari pranayama.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::causal",
@@ -907,7 +976,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.25",
     "descriptionEn": "Relating to the cause or origin of something, as in the causal body (karana sharira), which stores the psychic impressions that give rise to the next life.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::cessation",
@@ -920,7 +990,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.16",
     "descriptionEn": "A stopping or ending, as in Patanjali's Yoga Sutras definition of yoga as 'the cessation of mental modifications.'",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "철학::CHAKRA",
@@ -933,7 +1004,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "An energy center of the subtle body, discussed in the Yoga Upanishads and used as a tool for meditation; the word literally means 'wheel' or 'disc.'",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::channelize",
@@ -946,7 +1018,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.67",
     "descriptionEn": "Mudra is the practice described as redirecting and channelling prana toward sushumna.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::CHATURANGA YOGA",
@@ -959,7 +1032,8 @@ window.VOCAB = [
     "synonyms": "four-limbed yoga",
     "page": "p.50",
     "descriptionEn": "The \"four-limbed yoga\" framework presented in Hatha Yoga Pradipika, consisting of asana, pranayama and shuddhi kriya, mudra and bandha, and nadanusandhan.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::CHIDAKASHA",
@@ -972,7 +1046,8 @@ window.VOCAB = [
     "synonyms": "Inner space; Mind space",
     "page": "p.207",
     "descriptionEn": "The 'inner space' visualized just in front of the closed eyes during Yoga Nidra's visualization stage, watched like a screen for colors, patterns, and images such as the golden egg.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::chronic",
@@ -985,7 +1060,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.55",
     "descriptionEn": "Persisting over a long time; shuddhi kriyas are said to reduce phlegm and help cure chronic cough among their modern-day benefits.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "철학::CITTA",
@@ -998,7 +1074,8 @@ window.VOCAB = [
     "synonyms": "Mind-stuff, Consciousness",
     "page": "p.32",
     "descriptionEn": "The entire mind-stuff, made up of manas (sensory mind), buddhi (intellect), and ahankara (ego); the inner medium through which the outside world is experienced.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::CITTA VRITTI NIRODHA",
@@ -1011,7 +1088,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "Patanjali's definition of yoga as the stilling of mental fluctuations, a concept emphasized in Raja Yoga.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::clinging",
@@ -1024,7 +1102,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.215",
     "descriptionEn": "Abhinivesha, one of the five kleshas (afflictions) in Patanjali's Yoga Sutras: the instinctive clinging to life and fear of death.",
-    "importance": "core"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::clutter",
@@ -1037,7 +1116,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.35",
     "descriptionEn": "Unnecessary accumulated possessions or concerns; aparigraha promotes minimalism to avoid clutter in both life and mind.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::cockerel",
@@ -1050,7 +1130,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.58",
     "descriptionEn": "A young male chicken; Kukkutasana, the \"cockerel pose,\" is performed by lifting the body off the ground from Padmasana with the arms threaded between the thighs and calves.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::codes of conduct",
@@ -1063,7 +1144,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.34",
     "descriptionEn": "Term used for the yamas (and niyamas), the ethical guidelines governing how a yogi interacts with the outside world (yamas) or with oneself (niyamas).",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "철학::come forth",
@@ -1076,7 +1158,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.241",
     "descriptionEn": "To step forward and take action, used in the manual's closing call for intelligent, capable young people to come forth and carry yoga's message to the world.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "철학::commentators",
@@ -1089,7 +1172,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.58",
     "descriptionEn": "Later writers who interpreted the original Hatha Yoga texts; the classification of asanas into cultural, meditative, and relaxative types was devised by such commentators, not found in Hatha Yoga Pradipika itself.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::compilation",
@@ -1102,7 +1186,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.50",
     "descriptionEn": "A work formed by gathering material from other sources; Hatha Yoga Pradipika is a compilation and synthesis of earlier texts such as Amritasiddhi, Goraksha Shataka, and Dattatreyayoga Shastra.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::comprehensive",
@@ -1115,7 +1200,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.16",
     "descriptionEn": "Covering a subject thoroughly, as Raja Yoga and Hatha Yoga have the most comprehensive texts among the paths of yoga.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::comprises",
@@ -1128,7 +1214,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "To be made up of, as Bhavana Yoga comprises Karma Yoga, Bhakti Yoga, and Jnana Yoga.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::compulsory",
@@ -1141,7 +1228,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.54",
     "descriptionEn": "Required, not optional; Hatha Yoga Pradipika states that nadishuddhi kriya (alternate nostril breathing) is compulsory before beginning pranayama practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::concealed",
@@ -1154,7 +1242,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.65",
     "descriptionEn": "Kept hidden or secret; Hatha Yoga Pradipika states that Hatha yoga is the greatest secret of yogis and is fruitful only when concealed, becoming ineffective if revealed.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::conceptual",
@@ -1167,7 +1256,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "Existing as an idea rather than a physical thing, as the koshas are conceptual tools for understanding human experience rather than separate physical layers.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::concise",
@@ -1180,7 +1270,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.30",
     "descriptionEn": "Describes the brief, compressed style of a sutra ('thread'), which strings together key teachings in short form.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::condensed",
@@ -1193,7 +1284,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.47",
     "descriptionEn": "Reduced from something complex into a simpler form; Hatha masters condensed the elaborate methods of earlier Tantra into clear, ritual-free practices forming a \"ladder to Raja Yoga.\"",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::confine",
@@ -1206,7 +1298,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.51",
     "descriptionEn": "To restrict within limits; the practice of nadanusandhan (inner-sound meditation) is used to confine the mind, bringing it to stillness in samadhi.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::conjunction",
@@ -1219,7 +1312,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "The state of being combined or used together; in Hatha Yoga, mudras are practiced in conjunction with pranayama and asana to stimulate the flow of prana.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::contemplation",
@@ -1232,7 +1326,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "Deep, sustained reflection; a core practice of Jnana Yoga, alongside self-inquiry and study of philosophical teachings.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::contentment",
@@ -1245,7 +1340,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.69",
     "descriptionEn": "One of the ways chakras are purified in modern energy-healing practice, alongside love, selfless service, meditation, deep breathing, and compassion.",
-    "importance": "core"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::culminates",
@@ -1258,7 +1354,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "To reach a final or highest point; every path or school of yoga is said to culminate in Raja Yoga, the mastery of the mind.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::cultivating",
@@ -1271,7 +1368,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "Deliberately developing or nurturing, as Bhakti Yoga involves cultivating an emotional connection with a personal form of God through prayer, chanting, and worship.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::decays",
@@ -1284,7 +1382,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.20",
     "descriptionEn": "To gradually deteriorate, as religion is said to decay over time, leaving only rules and rituals once its inner spirituality fades.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::deceit",
@@ -1297,7 +1396,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.35",
     "descriptionEn": "A dishonest means of taking; asteya (non-stealing) prohibits acquiring what has not been freely given through deceit, manipulation, or force.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::deity",
@@ -1310,7 +1410,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.36",
     "descriptionEn": "The object of devotion sought through svadhyaya; union with a desired deity is said to result from self-study, though it can also be read as union with a desired impulse of nature.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::delusion",
@@ -1323,7 +1424,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.23",
     "descriptionEn": "A false or confused belief about reality, listed among the mental states associated with tamas.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::depicting",
@@ -1336,7 +1438,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.25",
     "descriptionEn": "Representing or portraying, as the pancha kosha and three-bodies models both depict the layers of human existence, though from related but distinct frameworks.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::Detachment",
@@ -1349,7 +1452,8 @@ window.VOCAB = [
     "synonyms": "Vairagya",
     "page": "p.10",
     "descriptionEn": "Freedom from clinging to worldly objects, actions, or their results; one of the means, along with knowledge, practice, and devotion, of knowing 'who I am.'",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "철학::devoid",
@@ -1362,7 +1466,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.40",
     "descriptionEn": "Lacking or emptied of; in samadhi, the meditated object appears as if devoid of its own form and shines forth only in its essential nature.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::DHARANA",
@@ -1375,7 +1480,8 @@ window.VOCAB = [
     "synonyms": "Concentration",
     "page": "p.31",
     "descriptionEn": "The sixth limb of Ashtanga Yoga: concentration, holding the attention steadily on a single object without letting the mind wander.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::DHARMA",
@@ -1388,7 +1494,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "One's duty or proper conduct; Karma Yoga teaches that dharma should be skillfully performed rather than outwardly renounced.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::DHATU",
@@ -1401,7 +1508,8 @@ window.VOCAB = [
     "synonyms": "bodily tissue",
     "page": "p.52",
     "descriptionEn": "The basic bodily tissues of Ayurvedic physiology; yogic practices such as pranayama and a nourishing diet aim to purify and sustain them.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::DHYANA",
@@ -1414,7 +1522,8 @@ window.VOCAB = [
     "synonyms": "Meditation",
     "page": "p.31",
     "descriptionEn": "The seventh limb of Ashtanga Yoga: meditation, the uninterrupted, continuous flow of awareness toward a single object, which follows once dharana deepens.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::DHYANA YOGA",
@@ -1427,7 +1536,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "The path to self-realization through meditation, one of the four paths to self-realization described in the Bhagavad Gita.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::dilemma",
@@ -1440,7 +1550,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.19",
     "descriptionEn": "A situation requiring a difficult choice, as in Arjuna's moral and emotional dilemma about going to war with his own kin, described at the opening of the Bhagavad Gita.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::diluted",
@@ -1453,7 +1564,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.26",
     "descriptionEn": "Weakened or made less pure, as yoga has been repeatedly simplified and diluted from its original form as a philosophy, meditative discipline, and spiritual practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::diminished",
@@ -1466,7 +1578,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.68",
     "descriptionEn": "Energy is never created or diminished, only transformed; when it gets stuck spinning in place rather than flowing, it forms a chakra blockage.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::discernment",
@@ -1479,7 +1592,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "The ability to distinguish or judge clearly, developed in Jnana Yoga through inquiry into what is Self and what is not-Self.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::disciple",
@@ -1492,7 +1606,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "A student or follower of a teacher, as Gorakhnath was the disciple of Matsyendranath, founder of the Natha lineage.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::discourse",
@@ -1505,7 +1620,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.21",
     "descriptionEn": "Formal or extended discussion of a topic, which most yoga gurus avoid on religious matters in order to remain spiritual without becoming tied to religion.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::disillusionment",
@@ -1518,7 +1634,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.77",
     "descriptionEn": "A possible negative side effect of an unprepared kundalini awakening, alongside hallucination, psychic and mental disorders, depression, and even suicide.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::dismantle",
@@ -1531,7 +1648,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.66",
     "descriptionEn": "An analogy used to explain that prana, like radio waves inside a dismantled radio, cannot be located by taking apart the physical body, since it belongs to the subtle body.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::dispassion",
@@ -1544,7 +1662,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "Freedom from strong emotional bias or craving; along with discrimination (viveka), a quality developed in Jnana Yoga that is crucial to spiritual progress.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::dissolution",
@@ -1557,7 +1676,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "A dissolving or merging; the literal meaning of Laya, describing Laya Yoga's aim of dissolving the mind into pure consciousness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::dissolves",
@@ -1570,7 +1690,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.51",
     "descriptionEn": "To disappear or merge completely; in nadanusandhan practice, the mind dissolves into the inner sound (nada), leading toward samadhi.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::diversion",
@@ -1583,7 +1704,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.36",
     "descriptionEn": "Distraction from one's spiritual goal; tapas (austerity) involves abstaining from diversion and staying focused on one's path.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::divinity",
@@ -1596,7 +1718,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.21",
     "descriptionEn": "The quality of being divine; in yogic spirituality, one connects with one's own divinity from within rather than through external rites.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::doctrine",
@@ -1609,7 +1732,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.20",
     "descriptionEn": "A formal set of beliefs or teachings; one of the components, along with dogma, rules, and rituals, that combine with spirituality to form a religion.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::dogma",
@@ -1622,7 +1746,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.20",
     "descriptionEn": "A fixed, authoritative set of beliefs; the Buddha is said to have preached pure spirituality rather than dogma, with dogma only added later by his followers.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "철학::dualistic",
@@ -1635,7 +1760,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.31",
     "descriptionEn": "Describes the Samkhya/Yoga view of reality as composed of two completely distinct, primordial principles: Purusha (consciousness) and Prakriti (matter).",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::duality",
@@ -1648,7 +1774,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.46",
     "descriptionEn": "The state of having two opposing aspects; Hatha Yoga aims to balance the duality of the Ida and Pingala nadis (moon/sun, cool/hot energies), since one cannot experience samadhi while still living in duality.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::DVESHA",
@@ -1661,7 +1788,8 @@ window.VOCAB = [
     "synonyms": "Aversion, Repulsion",
     "page": "p.43",
     "descriptionEn": "The fourth klesha: repulsion or aversion, a feeling of dislike that follows and accompanies a painful experience.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::dynamism",
@@ -1674,7 +1802,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.214",
     "descriptionEn": "A quality attributed to Rajas guna, describing restless activity, movement, and driving energy.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::egoism",
@@ -1687,7 +1816,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.43",
     "descriptionEn": "A synonym used for asmita: the 'I-feeling,' self-identification with experience and possessions as belonging personally to oneself.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::elliptical",
@@ -1700,7 +1830,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.19",
     "descriptionEn": "Deliberately brief and indirect in expression, describing the style of the Upanishads, whose ideas are implied rather than fully spelled out.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::embodied",
@@ -1713,7 +1844,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "Having a physical form, as in the embodied beings with mind and senses that make up the material world evolving from Prakriti.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::encompass",
@@ -1726,7 +1858,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.208",
     "descriptionEn": "To include or bring together as one whole, used to describe how samyama encompasses the three stages of concentration, meditation, and absorption as a single continuous process.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::endure",
@@ -1739,7 +1872,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.72",
     "descriptionEn": "Part of the psychological meaning of the Manipura chakra: the willpower and capacity to endure challenging situations while pursuing one's goals.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::enduring",
@@ -1752,7 +1886,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.37",
     "descriptionEn": "An attitude of persevering through both the good and the difficult experiences on one's spiritual path; a key quality of tapas (austerity).",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::Enlightenment",
@@ -1765,7 +1900,8 @@ window.VOCAB = [
     "synonyms": "Self-Realization",
     "page": "p.10",
     "descriptionEn": "The state of spiritual awakening that yoga ultimately aims toward, described alongside self-realization and kaivalya.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "철학::entangled",
@@ -1778,7 +1914,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.68",
     "descriptionEn": "Chakras are described as nothing more than our own energy and mind entangled in the unresolved problems of life.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::Equanimity",
@@ -1791,7 +1928,8 @@ window.VOCAB = [
     "synonyms": "Samatvam",
     "page": "p.14",
     "descriptionEn": "Evenness and steadiness of mind maintained through both success and failure; a central goal emphasized in Karma Yoga.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "철학::equilibrium",
@@ -1804,7 +1942,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "A state of balance; when the three gunas are in equilibrium, Prakriti (matter) remains in its unmanifest state, avyakta.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::esoteric",
@@ -1817,7 +1956,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.19",
     "descriptionEn": "Understood only by a select few due to complex, hidden meaning, describing much of the symbolic and metaphorical content of the Upanishads.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::expels",
@@ -1830,7 +1970,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.54",
     "descriptionEn": "To forcefully push or throw out; in Gajakarani, the practitioner drinks water to fill the stomach and then voluntarily expels it, resembling an elephant drawing in and spraying out water.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::extremities",
@@ -1843,7 +1984,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.66",
     "descriptionEn": "Prana is said to flow most intensively in the body's extremities, such as the head and the soles of the feet and palms of the hands.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::facilitate",
@@ -1856,7 +1998,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.17",
     "descriptionEn": "To make something easier or possible, as Hatha Yoga practices facilitate prana entering the sushumna so that kundalini can rise to the crown center, sahasrara.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "철학::facilitates",
@@ -1869,7 +2012,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.59",
     "descriptionEn": "To make a process easier; Hatha Yoga Pradipika states that Simhasana (lion pose) facilitates the practice of the three bandhas.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::fatigue",
@@ -1882,7 +2026,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "A state of extreme tiredness; when fatigue arises during Bhastrika pranayama, the practitioner is instructed to inhale fully through the right nostril, hold the breath, then exhale through the left.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::fivefold",
@@ -1895,7 +2040,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.42",
     "descriptionEn": "Describes the five categories into which the vrittis (mental modifications) are classified: right knowledge, wrong knowledge, imagination, sleep, and memory.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::Focused Meditation",
@@ -1908,7 +2054,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.188",
     "descriptionEn": "The only style of meditation practiced in Yoga, in which the mind holds onto a single object until all thoughts fall away and only the object of focus remains.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "철학::foundational",
@@ -1921,7 +2068,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.47",
     "descriptionEn": "Serving as a basic starting point; modern Hatha Yoga, developed by T. Krishnamacharya, uses simple, foundational asanas held with breath awareness as an accessible entry point to practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::GRANTHI",
@@ -1934,7 +2082,8 @@ window.VOCAB = [
     "synonyms": "Granthi",
     "page": "p.71",
     "descriptionEn": "Psychic knots that block the flow of nada through sushumna; the three granthis are Brahma (at anahata), Vishnu (at vishuddhi), and Rudra (at the eyebrow centre).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::gratifying",
@@ -1947,7 +2096,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.78",
     "descriptionEn": "Energy work is described as not a game; it can be gratifying, but must be undertaken seriously, with sincerity, consistency, and detachment.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::grief",
@@ -1960,7 +2110,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.73",
     "descriptionEn": "Grief is listed among the psychological meanings of the Anahata (heart) chakra, alongside love, compassion, forgiveness, and the capacity to heal.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::gross",
@@ -1973,7 +2124,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "Coarse or physical, as opposed to subtle, describing the outermost layer of human existence, moving from the gross annamaya kosha inward to subtler layers.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::grossness",
@@ -1986,7 +2138,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.23",
     "descriptionEn": "Coarseness or heaviness; one of the qualities associated with tamas, the guna of darkness and inertia.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::grounded",
@@ -1999,7 +2152,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.44",
     "descriptionEn": "Firmly established; abhyasa (practice) becomes grounded through long, uninterrupted, reverent continuation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::gruel",
@@ -2012,7 +2166,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.64",
     "descriptionEn": "A thin, watery porridge; sour gruel is listed in Hatha Yoga Pradipika among the foods prohibited for a Hatha yogi.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::GUNA",
@@ -2025,7 +2180,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "One of the three fundamental qualities (sattva, rajas, tamas) that make up Prakriti (matter) in Samkhya philosophy, the term literally meaning 'quality' or 'attribute.'",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::HA",
@@ -2038,7 +2194,8 @@ window.VOCAB = [
     "synonyms": "Surya",
     "page": "p.46",
     "descriptionEn": "The Sanskrit syllable meaning \"sun,\" representing active, hot, masculine energy associated with the right nostril and the Pingala nadi; combined with \"Tha\" (moon) it forms the word \"Hatha.\"",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::HA-THA",
@@ -2051,7 +2208,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.16",
     "descriptionEn": "The two opposing forces within the body, 'ha' and 'tha,' whose balancing gives Hatha Yoga its name.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::hallucination",
@@ -2064,7 +2222,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.77",
     "descriptionEn": "A possible negative side effect of an unprepared kundalini awakening, alongside disillusionment and psychic or mental disorders.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::halting",
@@ -2077,7 +2236,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.45",
     "descriptionEn": "Describes 'lower' vairagya (apara vairagya): the practice of consciously restraining or halting oneself from cravings for sense objects, as opposed to the higher, effortless form of detachment.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::HASTA MUDRA",
@@ -2090,7 +2250,8 @@ window.VOCAB = [
     "synonyms": "hand mudra",
     "page": "p.62",
     "descriptionEn": "Hand gestures, distinct from the ten mudras of Hatha Yoga Pradipika, commonly used during pranayama and meditation to seal and redirect prana and to balance the five elements within the body.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::hierarchy",
@@ -2103,7 +2264,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.69",
     "descriptionEn": "Working through the chakras to resolve unfinished business one by one, in order, is compared to Maslow's hierarchy of needs.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::HIMSA",
@@ -2116,7 +2278,8 @@ window.VOCAB = [
     "synonyms": "Violence, Harm",
     "page": "p.35",
     "descriptionEn": "Violence or harm - physical, verbal, or mental - that disturbs equilibrium; the opposite of ahimsa, formed by adding the negating prefix 'a.'",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::hinder",
@@ -2129,7 +2292,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.65",
     "descriptionEn": "To create an obstacle to progress; Hatha Yoga Pradipika lists six factors (badhaka tattva), such as overeating, excessive effort, and talkativeness, that hinder yoga practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::holistic",
@@ -2142,7 +2306,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.11",
     "descriptionEn": "Addressing the whole person rather than one part; asana practice is described as holistic integration of body, mind, and spirit, unlike physical exercise, which develops the body alone.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "철학::homage",
@@ -2155,7 +2320,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.65",
     "descriptionEn": "An expression of respect or reverence; at the start of Hatha Yoga Pradipika, Swatmarama pays homage to the yogis Matsyendranath and Gorakhnath who inspired him to write the text.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::humble",
@@ -2168,7 +2334,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.26",
     "descriptionEn": "Simple and unassuming, describing yoga's original character as a philosophy, meditative practice, and spiritual discipline before it was progressively simplified.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::humility",
@@ -2181,7 +2348,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.241",
     "descriptionEn": "The spirit in which the manual is dedicated to the teachings of Swami Kuvalayananda, i.e. with modesty rather than pride.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::humors",
@@ -2194,7 +2362,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.59",
     "descriptionEn": "In traditional medicine, one of the bodily fluids or forces (vata, pitta, kapha) believed to govern health; Mayurasana is said to correct imbalances among the three humors.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::hurdle",
@@ -2207,7 +2376,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.208",
     "descriptionEn": "An obstacle to overcome, used to describe how the mind is the sole hurdle standing between the practitioner and the final goal of Yoga, which meditation helps transcend.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::hymns",
@@ -2220,7 +2390,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "Sacred songs of praise; the content of the Rig Veda, which praises gods and cosmic forces.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::IDA",
@@ -2233,7 +2404,8 @@ window.VOCAB = [
     "synonyms": "Chandra Nadi",
     "page": "p.46",
     "descriptionEn": "The left energy channel (nadi) associated with the moon, coolness, and calm feminine energy, corresponding to \"Tha\" and balanced against Pingala in Hatha Yoga practice.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::illumination",
@@ -2246,7 +2418,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.214",
     "descriptionEn": "A quality attributed to Sattva guna, describing clarity, brightness, and knowledge of the mind.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::illusion",
@@ -2259,7 +2432,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "A false appearance of reality (maya), from which Jnana Yoga seeks detachment through inquiry and discernment.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::illusive",
@@ -2272,7 +2446,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.31",
     "descriptionEn": "Describes the deceptive, seemingly real association between Purusha and Prakriti, which is said to bring about bondage and suffering even though the two are fundamentally distinct.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::indescribable",
@@ -2285,7 +2460,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "Too extraordinary to be put into words; Hatha Yoga Pradipika describes the blissful experience produced by Bhramari (humming bee breath) as indescribable.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::indifference",
@@ -2298,7 +2474,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.36",
     "descriptionEn": "A detached, non-obsessive attitude toward one's own body, and non-attachment toward others, said to arise from the practice of sauca (cleanliness).",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::INDRIYA",
@@ -2311,7 +2488,8 @@ window.VOCAB = [
     "synonyms": "Sense organs, Senses",
     "page": "p.40",
     "descriptionEn": "The five sense organs through which perception of the external world enters the citta (mind-stuff).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::indulgence",
@@ -2324,7 +2502,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.29",
     "descriptionEn": "Excessive gratification of desires; contrasted with yoga's ethic of practicing for oneself and detaching from material dependence, unlike the modern world's culture of indulgence and consumption.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::inertia",
@@ -2337,7 +2516,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.23",
     "descriptionEn": "A tendency toward inactivity and resistance to change; one of the defining qualities of tamas.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::inexpressible",
@@ -2350,7 +2530,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.21",
     "descriptionEn": "Unable to be put into words; how psychologist William James described mystical and spiritual experience because of its overwhelming intensity.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::inference",
@@ -2363,7 +2544,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.42",
     "descriptionEn": "One of the three sources of valid knowledge (pramana), alongside direct perception and testimony, by which correct conclusions are logically derived.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::infinitude",
@@ -2376,7 +2558,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.213",
     "descriptionEn": "In the Shanti Mantra (Om Purnamadah), the boundless, infinite quality of the whole: taking the infinitude of the infinite universe still leaves the infinite alone remaining.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::influential",
@@ -2389,7 +2572,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.50",
     "descriptionEn": "Having great effect or importance; Hatha Yoga Pradipika is described as the most influential Hatha yoga text, serving as the reference point for all others.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::ingest",
@@ -2402,7 +2586,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.29",
     "descriptionEn": "To take in, as food and drink are the only things ingested daily to nourish both body and mind, which mitahara (yogic diet) aims to regulate.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::inherent",
@@ -2415,7 +2600,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.33",
     "descriptionEn": "Describes the intrinsic, built-in distinction between Purusha and Prakriti that becomes apparent once the mind's fluctuations (vrittis) cease.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::institutionalized",
@@ -2428,7 +2614,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "Established as a formal, lasting system, as Gorakhnath institutionalized the Natha tradition by founding temples and monasteries across India.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::interplay",
@@ -2441,7 +2628,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "The dynamic interaction between elements, as the entire material world evolves from the interplay of the three gunas within Prakriti.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::intrinsic",
@@ -2454,7 +2642,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.20",
     "descriptionEn": "Belonging to something as an essential, inherent part, as in 'intrinsic knowledge,' one of the five criteria of spirituality described in the manual.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::ISHVARA",
@@ -2467,7 +2656,8 @@ window.VOCAB = [
     "synonyms": "God, Supreme Being, Universal Consciousness",
     "page": "p.37",
     "descriptionEn": "The Higher Consciousness or Supreme Reality, often translated as 'God,' to which one surrenders in the practice of ishvarapranidhana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ISHVARAPRANIDHANA",
@@ -2480,7 +2670,8 @@ window.VOCAB = [
     "synonyms": "Surrender to Ishvara, Devotion to God",
     "page": "p.37",
     "descriptionEn": "The fifth niyama: surrender and devotion to Ishvara (the Higher Consciousness), offering one's actions and sadhana toward self-realization.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::ISHWARA",
@@ -2493,7 +2684,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.21",
     "descriptionEn": "A 'special Purusha' that can be used as an object of meditation in yoga, though it is not regarded as the creator of the universe.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::JALA",
@@ -2506,7 +2698,8 @@ window.VOCAB = [
     "synonyms": "Jala",
     "page": "p.69",
     "descriptionEn": "The water element, linked to the Swadhistana (sacral) chakra and the bija mantra Vam; described as the essence of life, with healing properties.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::JAPA YOGA",
@@ -2519,7 +2712,8 @@ window.VOCAB = [
     "synonyms": "Mantra repetition",
     "page": "p.33",
     "descriptionEn": "The practice of repeatedly reciting a short mantra; considered an especially effective and subtle way to purify and calm the mind, even more powerful when done silently.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::JNANA YOGA",
@@ -2532,7 +2726,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "The path of knowledge, pursued through self-inquiry and discrimination between the Self and non-Self, aiming to realize the identity of Atman and Brahman.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KAIVALYA",
@@ -2545,7 +2740,8 @@ window.VOCAB = [
     "synonyms": "Moksha",
     "page": "p.10",
     "descriptionEn": "The state of complete liberation attained through Raja Yoga, in which consciousness (Purusha) is fully separated from matter (Prakriti); considered pure spirituality and the ultimate goal of yoga.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KAIVALYA PADA",
@@ -2558,7 +2754,8 @@ window.VOCAB = [
     "synonyms": "Chapter 4, Book on Liberation",
     "page": "p.31",
     "descriptionEn": "The fourth and final chapter of the Yoga Sutras, consisting of 34 aphorisms, dealing with self-realization and absolute liberation (kaivalya).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KANDA",
@@ -2571,7 +2768,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "An energetic node in the body, located near the navel/base of the spine, considered the origin point of all the nadis; it is stimulated, for example struck with the ankles, in practices such as Shakti Chalani mudra.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KAPALABHATI",
@@ -2584,7 +2782,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.25",
     "descriptionEn": "A purification breathing technique used, along with pranayama and nadi shodhan, to activate the pranamaya kosha (energy sheath).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KARANA SHARIRA",
@@ -2597,7 +2796,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.25",
     "descriptionEn": "The causal body, corresponding to the anandamaya kosha, which stores the psychic impressions (samskaras) that give rise to the subtle body in the next life.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KARMA",
@@ -2610,7 +2810,8 @@ window.VOCAB = [
     "synonyms": "Action, Deed",
     "page": "p.43",
     "descriptionEn": "Action driven by the kleshas, such as passionately pursuing what is liked and avoiding what is disliked, which in turn reinforces the kleshas and perpetuates the cycle of suffering.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KARMA YOGA",
@@ -2623,7 +2824,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "The path of selfless action, in which duty is performed skillfully and without attachment to results or ego, aiming at dissolving the ego and freedom from karmic bondage.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KEVALA KUMBHAKA",
@@ -2636,7 +2838,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.16",
     "descriptionEn": "An intentional, complete retention of the breath which, according to the Hatha Yoga Pradipika, can lead to the attainment of Raja Yoga.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KLESHA(S)",
@@ -2649,7 +2852,8 @@ window.VOCAB = [
     "synonyms": "Afflictions, Mental obstacles",
     "page": "p.33",
     "descriptionEn": "The root causes of suffering in one's life - pain and pain-bearing obstructions - that drive the mind's fluctuations (vrittis) and keep a person bound to suffering.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KLISHTA",
@@ -2662,7 +2866,8 @@ window.VOCAB = [
     "synonyms": "Afflicted, Painful",
     "page": "p.42",
     "descriptionEn": "A quality a vritti can have: 'painful,' meaning it is associated with the kleshas and moves the practitioner away from the goal of yoga.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KRIYA YOGA",
@@ -2675,7 +2880,8 @@ window.VOCAB = [
     "synonyms": "Yoga of Action",
     "page": "p.31",
     "descriptionEn": "A preliminary system of practice recommended for intermediate-level yogis (monastics) within Ashtanga Yoga, traditionally composed of austerity, self-study, and surrender to the divine.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KUMBHAKA",
@@ -2688,7 +2894,8 @@ window.VOCAB = [
     "synonyms": "Breath retention",
     "page": "p.39",
     "descriptionEn": "The breath-retention stage of pranayama, held either after inhalation (antar/internal) or after exhalation (bahir/external).",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::KUNDALINI",
@@ -2701,7 +2908,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "The dormant spiritual/vital energy described in the Yoga Upanishads, whose awakening through Hatha and Tantric practices allows prana to rise through the sushumna toward the crown center.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::latent",
@@ -2714,7 +2922,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.75",
     "descriptionEn": "Kundalini refers to the latent (dormant) spiritual life-force said to lie coiled at the base of the spine in every human being.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::LAYA YOGA",
@@ -2727,7 +2936,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "The path of dissolution, encompassing practices such as pranayama, visualization, and inner-sound (nada) meditation that dissolve the mind into pure consciousness.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::legacy",
@@ -2740,7 +2950,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.50",
     "descriptionEn": "A tradition handed down from predecessors; Hatha Yoga Pradipika opens its first chapter by acknowledging the legacy of yogis, including Matsyendranath and Gorakshanath, who inspired the author.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::legumes",
@@ -2753,7 +2964,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.23",
     "descriptionEn": "Beans, lentils, and pulses, given as an example of sattvic food that promotes clarity and spiritual growth.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::lethargic",
@@ -2766,7 +2978,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "Sluggish and lacking energy, describing a student whose dominant tamas leads to confusion and procrastination in the manual's example.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::liberation",
@@ -2779,7 +2992,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.10",
     "descriptionEn": "Total freedom from bondage and suffering, described as the highest state and ultimate destination of yoga's systematic program.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::lineage",
@@ -2792,7 +3006,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "A line of spiritual transmission from teacher to disciple, as in the Natha lineage founded by Matsyendranath.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::luminosity",
@@ -2805,7 +3020,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.41",
     "descriptionEn": "Inner radiance or inner light; one of the objects Patanjali suggests as a focus for dharana (concentration) practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::MAHA SIDDHAS",
@@ -2818,7 +3034,8 @@ window.VOCAB = [
     "synonyms": "great accomplished masters",
     "page": "p.65",
     "descriptionEn": "Great accomplished masters; Hatha Yoga Pradipika names 33 Maha Siddhas, including Buddha, who attained the ultimate goal of yoga, self-realization and liberation.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::MANAS",
@@ -2831,7 +3048,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "The mind, composed of thought, emotion, and sensory processing, which makes up the manomaya kosha (mental sheath).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::manifestation",
@@ -2844,7 +3062,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.66",
     "descriptionEn": "Breath is described as the physical manifestation of prana, which is itself a much subtler underlying force.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::MANIPURA",
@@ -2857,7 +3076,8 @@ window.VOCAB = [
     "synonyms": "Manipura, Solar Plexus Chakra",
     "page": "p.69",
     "descriptionEn": "The solar plexus chakra, located above the navel, linked to the fire element and the bija mantra Ram; associated with self-worth, ego, and willpower.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::MANOMAYA KOSHA",
@@ -2870,7 +3090,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "The mental sheath, made up of manas (mind) and its processing of thoughts, emotions, and sensations, which creates the experience of individual identity.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::MANTRA YOGA",
@@ -2883,7 +3104,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "The path of sacred sound, using the repetition of mantras to quiet the mind and raise energy toward higher states of consciousness.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::MATRA",
@@ -2896,7 +3118,8 @@ window.VOCAB = [
     "synonyms": "measure, unit, ratio",
     "page": "p.53",
     "descriptionEn": "The measure or ratio of time given to inhalation, retention, and exhalation in pranayama, ideally developed gradually toward a 1:4:2 proportion.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::MAYA",
@@ -2909,7 +3132,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "Illusion; the false appearance of reality that Jnana Yoga seeks to see through by means of inquiry and discernment.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::mechanisms",
@@ -2922,7 +3146,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.13",
     "descriptionEn": "The underlying processes by which something operates, as Yoga Research studies the effects and mechanisms of yoga practices on well-being using evidence-based methods.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::metaphoric",
@@ -2935,7 +3160,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.63",
     "descriptionEn": "Used as a figure of speech rather than literally; the \"sleeping snake\" blocking the entrance to Sushumna, awakened through Uddiyana Bandha, is a metaphoric reference to dormant Kundalini energy.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::metaphysics",
@@ -2948,7 +3174,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.31",
     "descriptionEn": "The philosophical framework concerning the fundamental nature of reality; Yoga adopts and builds upon the metaphysics of the Samkhya school, including its dualistic model of Purusha and Prakriti.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::methodical",
@@ -2961,7 +3188,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.16",
     "descriptionEn": "Following a systematic, step-by-step order, describing the eight-limbed (Ashtanga) framework of Patanjali's Yoga Sutras.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::Mindfulness (of thoughts)",
@@ -2974,7 +3202,8 @@ window.VOCAB = [
     "synonyms": "Mindfulness meditation",
     "page": "p.193",
     "descriptionEn": "Witnessing whatever thoughts arise in the present moment without analyzing or judging them, like watching scenes pass across a cinema screen.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "철학::misconception",
@@ -2987,7 +3216,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.42",
     "descriptionEn": "A mistaken or false understanding; viparyaya, one of the five vrittis, is invalid knowledge not based on the true form of its object.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::MITAHARA",
@@ -3000,7 +3230,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.29",
     "descriptionEn": "The yogic principle of moderate, wholesome eating, ensuring that only the 'right things' are ingested to bring about positive change in body and mind.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::MOKSA",
@@ -3013,7 +3244,8 @@ window.VOCAB = [
     "synonyms": "Moksa, Kaivalya",
     "page": "p.79",
     "descriptionEn": "Moksa (liberation) is equated with self-realisation, enlightenment, and kaivalya, all names for the permanent state reached through a true kundalini awakening.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::MOKSHA",
@@ -3026,7 +3258,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "Liberation; the shared ultimate goal of the four classical paths of yoga (Karma, Bhakti, Jnana, and Raja Yoga).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::monasteries",
@@ -3039,7 +3272,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "Religious residences for ascetics, such as those established by the Natha yogis across India to institutionalize their tradition.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::MOOLADHARA",
@@ -3052,7 +3286,8 @@ window.VOCAB = [
     "synonyms": "Mooladhara, Root Chakra",
     "page": "p.69",
     "descriptionEn": "The root chakra, located at the perineum, linked to the earth element and the bija mantra Lam; associated with survival, safety, trust, and grounding.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::MUDRA",
@@ -3065,7 +3300,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "A symbolic hand or body gesture used in Hatha Yoga, alongside bandha, asana, and pranayama, as part of the practices that help awaken kundalini and vital energy.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::multifaceted",
@@ -3078,7 +3314,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "Having many aspects or dimensions, describing the layered and multifaceted nature of human experience that the pancha kosha model addresses.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::mutually exclusive",
@@ -3091,7 +3328,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "Unable to coexist; the four classical paths of yoga are described as not mutually exclusive, since they all aim at the same ultimate goal.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "철학::mystical",
@@ -3104,7 +3342,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.21",
     "descriptionEn": "Relating to spiritual experience beyond ordinary understanding, as spirituality is described as a mystical, purely experiential phenomenon rather than something that can be explained scientifically.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::NADA",
@@ -3117,7 +3356,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "Inner sound, used as an object of meditation in Laya Yoga techniques aimed at dissolving the mind into pure consciousness.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::NADANUSANDHAN",
@@ -3130,7 +3370,8 @@ window.VOCAB = [
     "synonyms": "Nada Yoga",
     "page": "p.51",
     "descriptionEn": "The practice, described in Hatha Yoga Pradipika's fourth chapter, of listening to and merging the mind with the inner mystical sound (nada), leading through four stages toward samadhi.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::NADI",
@@ -3143,7 +3384,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.27",
     "descriptionEn": "A channel of the subtle body through which prana flows, comparable to the meridians of Traditional Chinese medicine that Yin Yoga's practices target.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::NADI SHODHAN",
@@ -3156,7 +3398,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.25",
     "descriptionEn": "Alternate-nostril breathing, used along with kapalabhati to activate the pranamaya kosha and purify the body's energy channels.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::negates",
@@ -3169,7 +3412,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "To deny or reject as untrue, as in the self-inquiry method of 'neti, neti,' where each kosha is examined and negated as not being the true Self.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::neglect",
@@ -3182,7 +3426,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.69",
     "descriptionEn": "Chronic illness is said to develop after years of neglecting energy blockages, as unresolved issues eventually manifest as physical or mental discomfort.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::negligent",
@@ -3195,7 +3440,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.23",
     "descriptionEn": "Careless or lacking effort, describing the behavior associated with dominant tamas.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::NETI (KRIYA)",
@@ -3208,7 +3454,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.28",
     "descriptionEn": "A nasal-cleansing purification practice, recommended along with pranayama and trataka as part of a complete yoga self-practice that goes beyond asana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::NETI NETI",
@@ -3221,7 +3468,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "The self-inquiry method of 'not this, not this,' in which each kosha is examined and negated as not the true Self until the Self (Atman) beyond all sheaths is realized.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::NIDRA",
@@ -3234,7 +3482,8 @@ window.VOCAB = [
     "synonyms": "Sleep, Dreamless sleep",
     "page": "p.42",
     "descriptionEn": "One of the five vrittis: sleep, the mental modification experienced as the absence of mental content rather than simply a lack of experience.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::NIRODHAH",
@@ -3247,7 +3496,8 @@ window.VOCAB = [
     "synonyms": "Cessation, Restraint",
     "page": "p.32",
     "descriptionEn": "The stopping or cessation of the mind's activity, when all mental modifications (vrittis) settle into stillness; central to Patanjali's core definition of yoga (yogah citta vritti nirodhah).",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::NIYAMA",
@@ -3260,7 +3510,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.29",
     "descriptionEn": "One of the psychological/ethical concepts of yoga, personal observances to be understood, remembered, and applied to daily life.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::nourishing",
@@ -3273,7 +3524,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.216",
     "descriptionEn": "A required quality of food under Mitahara, the moderate yogic diet, alongside being pleasing and suitable for the person eating it.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "철학::organically",
@@ -3286,7 +3538,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "Developing naturally, without deliberate design, as the four classical schools of yoga emerged organically from the Vedas and Upanishads before being later synthesized in the Bhagavad Gita.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::overwhelmed",
@@ -3299,7 +3552,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.55",
     "descriptionEn": "The sensation of being excessively burdened by stress or emotion; the fear control developed through shuddhi kriya practice is said to reduce the feeling of being overwhelmed.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::PANCHA KOSHA",
@@ -3312,7 +3566,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "A model from the Taittiriya Upanishad describing five layers of human existence and awareness that cover the true Self (Atman), used as a roadmap for spiritual evolution.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PASHUPATI SEAL",
@@ -3325,7 +3580,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "An artifact from the Indus-Saraswati civilization, used as archaeological evidence that yoga existed as early as the pre-Vedic period, around 3300 BC.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::penetrative",
@@ -3338,7 +3594,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.41",
     "descriptionEn": "Increasingly deep and incisive; describes how awareness in samadhi progressively becomes sharper, deeper, and more penetrative.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::per se",
@@ -3351,7 +3608,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.11",
     "descriptionEn": "In and of itself; asana is said not to be yoga per se, since it must be combined with other practices and the right intention to be considered yoga.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "철학::perseverance",
@@ -3364,7 +3622,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.65",
     "descriptionEn": "Steady persistence despite difficulty; Hatha Yoga Pradipika lists perseverance as one of the six qualities (sadhaka tattva) needed for successful yoga practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::phenomenal",
@@ -3377,7 +3636,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.21",
     "descriptionEn": "Relating to direct experience rather than concept or theory; spirituality is described as mystical and phenomenal, a pure experience rather than something analyzed.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::piercing",
@@ -3390,7 +3650,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "The literal meaning of \"vedha\" in Mahavedha, describing the mudra's action of driving prana through the body's energy centers by combining Padmasana, Mahabandha, and a gentle striking of the buttocks on the floor.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::PINGALA",
@@ -3403,7 +3664,8 @@ window.VOCAB = [
     "synonyms": "Surya Nadi",
     "page": "p.46",
     "descriptionEn": "The right energy channel (nadi) associated with the sun, heat, and active masculine energy, corresponding to \"Ha\" and balanced against Ida in Hatha Yoga practice.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::portal",
@@ -3416,7 +3678,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.68",
     "descriptionEn": "Chakras can be seen as a portal between the inner and outer world, linking the physical, astral, and causal bodies.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::PRADIPIKA",
@@ -3429,7 +3692,8 @@ window.VOCAB = [
     "synonyms": "light, illumination",
     "page": "p.50",
     "descriptionEn": "A Sanskrit word meaning \"light\" or \"illumination,\" used in the title Hatha Yoga Pradipika (\"Light on Hatha Yoga\").",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PRAKRITI",
@@ -3442,7 +3706,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "Matter or nature, one of the two fundamental principles in Samkhya philosophy, understood as the three gunas themselves in either equilibrium or interaction.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PRAMANA",
@@ -3455,7 +3720,8 @@ window.VOCAB = [
     "synonyms": "Valid cognition, Right knowledge",
     "page": "p.42",
     "descriptionEn": "One of the five vrittis: right or valid knowledge, obtained through direct perception, inference, or reliable testimony.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PRANA",
@@ -3468,7 +3734,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "Vital life-force energy that must flow freely through the body and mind, regulated through practices such as pranayama.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PRANA SAMYAMA YOGA",
@@ -3481,7 +3748,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.15",
     "descriptionEn": "A category of yoga schools, comprising Hatha, Mantra, Laya, and Raja Yoga, united by disciplined practices that regulate the vital life force (prana).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PRANAMAYA KOSHA",
@@ -3494,7 +3762,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "The vital-energy sheath, composed of prana, which governs physiological functions like respiration, digestion, and circulation and animates the physical body, while remaining subtler than the physical body itself.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PRANAYAMA",
@@ -3507,7 +3776,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.12",
     "descriptionEn": "Breath-control practice, one of the key disciplines of Hatha Yoga alongside asana, mudra, and shuddhikriya, also discussed in the Yoga Upanishads together with meditation, chakras, and kundalini.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PRANIC FLOW",
@@ -3520,7 +3790,8 @@ window.VOCAB = [
     "synonyms": "Energy flow",
     "page": "p.121",
     "descriptionEn": "The free, unobstructed movement of prana (life energy) through the body, achieved as a result of optimized alignment and joint function.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PRANIDHANA",
@@ -3533,7 +3804,8 @@ window.VOCAB = [
     "synonyms": "Surrender, Dedication",
     "page": "p.37",
     "descriptionEn": "The act of dedicating, devoting, and surrendering oneself - as well as worshipping - a higher power, particularly Ishvara, as part of ishvarapranidhana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PRATYAHARA",
@@ -3546,7 +3818,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.25",
     "descriptionEn": "Sensory withdrawal, one of the practices used to activate the manomaya kosha (mental sheath).",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::preached",
@@ -3559,7 +3832,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.20",
     "descriptionEn": "To publicly teach or advocate, as the Buddha preached pure spirituality rather than dogma, with religion only later formed by his followers.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::preliminary",
@@ -3572,7 +3846,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.58",
     "descriptionEn": "Coming before and preparing for something more advanced; asana is treated in Hatha Yoga Pradipika as only a preliminary practice preceding pranayama, mudra, and nadanusandhan.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::prerequisite",
@@ -3585,7 +3860,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.40",
     "descriptionEn": "A necessary precondition; pratyahara (withdrawal of the mind from the senses) is described as a prerequisite for successful meditation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::primordial",
@@ -3598,7 +3874,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "Existing from the very beginning; Purusha and Prakriti are described as the two primordial principles of Samkhya philosophy.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::principal",
@@ -3611,7 +3888,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.30",
     "descriptionEn": "Used to describe the Yoga Sutras (PYS) as the primary, foundational text of Yoga philosophy, authored by Patanjali.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::PRITHVI",
@@ -3624,7 +3902,8 @@ window.VOCAB = [
     "synonyms": "Prithvi, Bhumi",
     "page": "p.69",
     "descriptionEn": "The earth element, linked to the Mooladhara (root) chakra and the bija mantra Lam; represents grounding and one's core values.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::profound",
@@ -3637,7 +3916,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.21",
     "descriptionEn": "Deeply intense and meaningful, describing the powerful nature of spiritual experience that William James said could not be put into words.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::prolonged",
@@ -3650,7 +3930,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.39",
     "descriptionEn": "Describes an extended pranayama practice, the effects of which - a clearer mind and calmer decision-making - can be felt throughout the entire day.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::prominence",
@@ -3663,7 +3944,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.11",
     "descriptionEn": "The state of being well-known or important; the ancient traditions of yoga lost prominence over time, even in India, before being revived in the modern era.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::prose",
@@ -3676,7 +3958,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "Ordinary written or spoken language, as opposed to verse; the Brahmana texts are prose explanations of ritual, in contrast to the more poetic Upanishads.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::psychic",
@@ -3689,7 +3972,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.74",
     "descriptionEn": "Psychic ability and intuition are listed among the psychological meanings of the Ajna (third eye) chakra.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::pungent",
@@ -3702,7 +3986,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.64",
     "descriptionEn": "Having a sharp, strong taste or smell; pungent food is listed among the foods prohibited for a Hatha yogi in Hatha Yoga Pradipika.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::PURAKA",
@@ -3715,7 +4000,8 @@ window.VOCAB = [
     "synonyms": "Inhalation",
     "page": "p.39",
     "descriptionEn": "The first stage of pranayama: inhalation, the act of breathing in.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::PURUSHA (PURUSA)",
@@ -3728,7 +4014,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.21",
     "descriptionEn": "Pure consciousness, the higher conscious aspect of life; one of the two fundamental principles in Samkhya philosophy, belief in whose existence, rather than in a creator God, is what yogic spirituality requires.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::QI",
@@ -3741,7 +4028,8 @@ window.VOCAB = [
     "synonyms": "Prana",
     "page": "p.66",
     "descriptionEn": "The Chinese equivalent of prana, used in Traditional Chinese Medicine and practices such as acupuncture, qi-gong, and tai-chi.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "철학::RAGA",
@@ -3754,7 +4042,8 @@ window.VOCAB = [
     "synonyms": "Attachment, Craving",
     "page": "p.43",
     "descriptionEn": "The third klesha: attachment, a craving for more that follows a pleasurable experience.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::RAJA YOGA",
@@ -3767,7 +4056,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.13",
     "descriptionEn": "The 'royal path' of yoga, systematized in Patanjali's Yoga Sutras, focused on mastering the mind through the eight-limbed (Ashtanga) framework.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::RAJAS",
@@ -3780,7 +4070,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "The guna of movement and activity, which drives action, change, and competition but can distort awareness when in excess.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::RECHAKA",
@@ -3793,7 +4084,8 @@ window.VOCAB = [
     "synonyms": "Exhalation",
     "page": "p.39",
     "descriptionEn": "The second stage of pranayama: exhalation, the act of breathing out.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::rectifies",
@@ -3806,7 +4098,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.59",
     "descriptionEn": "To correct or set right; Mayurasana is said in Hatha Yoga Pradipika to rectify imbalances among the three bodily humors (vata, pitta, kapha).",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::refined",
@@ -3819,7 +4112,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "Made subtler or purer, describing the vijnanamaya kosha, which, though more refined than the other layers, is still a covering over the true Self.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::refrain",
@@ -3832,7 +4126,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.40",
     "descriptionEn": "To hold oneself back from engaging the senses; part of pratyahara's preparation for meditation, such as refraining from looking around or being distracted by sensory input.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::regurgitation",
@@ -3845,7 +4140,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.55",
     "descriptionEn": "The act of bringing swallowed food or liquid back up; Vaman Dhauti stimulates the regurgitation reflex to expel water drunk on an empty stomach.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::reinforce",
@@ -3858,7 +4154,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.43",
     "descriptionEn": "To strengthen; karma driven by the kleshas reinforces those same kleshas, perpetuating a self-sustaining cycle of suffering.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::rejuvenation",
@@ -3871,7 +4168,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.27",
     "descriptionEn": "Restoration of energy and vitality, the purpose of Restorative Yoga's gentle, therapeutic practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::relapse",
@@ -3884,7 +4182,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.77",
     "descriptionEn": "If a kundalini experience reaching samadhi is not properly maintained afterward, it will relapse, remaining only a temporary experience rather than a permanent awakening.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::renounce",
@@ -3897,7 +4196,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "To give up formally; Karma Yoga teaches that one should not outwardly renounce one's duty (dharma), but should perform it in a spirit of inner renunciation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::renounces",
@@ -3910,7 +4210,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.64",
     "descriptionEn": "To give up or let go of; Hatha Yoga Pradipika describes the successful practitioner as one who renounces attachment to sensual pleasure while eating moderate, pure food.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::renunciation",
@@ -3923,7 +4224,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.14",
     "descriptionEn": "The inner spirit of giving up attachment to results, which Karma Yoga asks practitioners to bring to the skillful performance of their duty.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::repulsion",
@@ -3936,7 +4238,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.43",
     "descriptionEn": "A feeling of aversion or dislike that follows a painful experience; the definition given for dvesha, the fourth klesha.",
-    "importance": "core"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::restraint",
@@ -3949,7 +4252,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.10",
     "descriptionEn": "Steady control over the senses, one of the traditional definitions of yoga, meaning that any action done with control can be considered yoga.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::retention",
@@ -3962,7 +4266,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.16",
     "descriptionEn": "The holding of the breath after inhalation or exhalation, as in kumbhaka, part of pranayama practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::reverence",
@@ -3975,7 +4280,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.44",
     "descriptionEn": "Deep respect or devotion; one of the qualities, alongside long duration and uninterrupted continuity, required for abhyasa (practice) to become firmly grounded.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "철학::revived",
@@ -3988,7 +4294,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.76",
     "descriptionEn": "Yogi Bhajan is credited with reviving interest in Kundalini Yoga in the West in the late 1960s through his organisation, 3HO.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::rigidity",
@@ -4001,7 +4308,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.65",
     "descriptionEn": "Excessive inflexibility; Hatha Yoga Pradipika lists rigidity, being too strictly bound to rules, as one of the six factors that obstruct yoga practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::rites",
@@ -4014,7 +4322,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.20",
     "descriptionEn": "Formal religious ceremonies or practices; yogic spirituality holds that no rites are needed to connect with one's own divinity, since that connection already exists within.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::sacrificial",
@@ -4027,7 +4336,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "Relating to ritual offerings, describing the ceremonial content of the Yajur Veda, which deals with sacrificial rites more akin to puja than to animal sacrifice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::SADHAKA TATTVA",
@@ -4040,7 +4350,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.65",
     "descriptionEn": "The six essential qualities for successful yoga practice named in Hatha Yoga Pradipika I:16: enthusiasm, courage, perseverance, correct understanding, determination, and avoiding public contact.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SADHANA",
@@ -4053,7 +4364,8 @@ window.VOCAB = [
     "synonyms": "Spiritual practice, Discipline",
     "page": "p.34",
     "descriptionEn": "One's spiritual practice or path toward self-realization, within which the yamas and niyamas provide guidelines for correctly dealing with others, situations, and oneself.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SADHANA PADA",
@@ -4066,7 +4378,8 @@ window.VOCAB = [
     "synonyms": "Chapter 2, Book on Practice",
     "page": "p.31",
     "descriptionEn": "The second chapter of the Yoga Sutras, consisting of 55 aphorisms, covering spiritual practices including yama, niyama, asana, and pranayama.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAHASRARA",
@@ -4079,7 +4392,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.17",
     "descriptionEn": "The crown energy center, the destination that kundalini rises toward through the sushumna nadi, marking the culmination of Hatha Yoga practice.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAHITA KUMBHAKA",
@@ -4092,7 +4406,8 @@ window.VOCAB = [
     "synonyms": "voluntary breath retention",
     "page": "p.53",
     "descriptionEn": "Deliberate breath retention performed intentionally after inhalation or exhalation, as opposed to Kevala Kumbhaka, which occurs spontaneously once sahita kumbhaka is mastered.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAMADHI",
@@ -4105,7 +4420,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.10",
     "descriptionEn": "Total absorption, the state reached when the mind transcends itself through meditation; one of the three traditional meanings of the word yoga (concentration).",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAMADHI PADA",
@@ -4118,7 +4434,8 @@ window.VOCAB = [
     "synonyms": "Chapter 1, Book on Contemplation",
     "page": "p.31",
     "descriptionEn": "The first chapter of the Yoga Sutras, consisting of 51 aphorisms, dealing with spiritual concentration and transcendent absorption (samadhi).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAMANA",
@@ -4131,7 +4448,8 @@ window.VOCAB = [
     "synonyms": "Samana Vayu",
     "page": "p.66",
     "descriptionEn": "One of the five main functional types of prana in the body, responsible for digestion and assimilation.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAMATVAM",
@@ -4144,7 +4462,8 @@ window.VOCAB = [
     "synonyms": "Equanimity",
     "page": "p.10",
     "descriptionEn": "Evenness of mind, the definition of yoga given in the Bhagavad Gita (BG 2.48: 'Samatvam yoga ucyate').",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAMHITA",
@@ -4157,7 +4476,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "One of the four sections of each Veda, a collection of hymns, prayers, and mantras arranged in poetic verse.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAMKHYA",
@@ -4170,7 +4490,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "The philosophical system that yoga follows, which originated the concept of the three gunas and the dualism between Purusha (consciousness) and Prakriti (matter).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAMSKARA",
@@ -4183,7 +4504,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.25",
     "descriptionEn": "A latent psychic impression or tendency, stored in the causal body, that gives rise to the subtle body in a future life.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAMYAMA",
@@ -4196,7 +4518,8 @@ window.VOCAB = [
     "synonyms": "Integrated concentration",
     "page": "p.40",
     "descriptionEn": "The combined application of dharana, dhyana, and samadhi to a single object; mastering samyama is said to give rise to the light of intuition.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SANTOSA",
@@ -4209,7 +4532,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.29",
     "descriptionEn": "Contentment, one of the niyamas recommended for daily practical application in a yogic lifestyle.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SATKARMA",
@@ -4222,7 +4546,8 @@ window.VOCAB = [
     "synonyms": "Shuddhikriya",
     "page": "p.15",
     "descriptionEn": "The purification practices used in Hatha Yoga, alongside asana, pranayama, mudra, and bandha, to cleanse and strengthen the body for awakening prana and kundalini.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SATTVA",
@@ -4235,7 +4560,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "The guna of purity, light, and clarity, which reveals awareness and promotes truth, compassion, and spiritual growth.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SATYA",
@@ -4248,7 +4574,8 @@ window.VOCAB = [
     "synonyms": "Truthfulness",
     "page": "p.34",
     "descriptionEn": "The second yama: truthfulness, a commitment to honesty in thought, word, and action, expressed in a way that is helpful and does not harm others.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SAUCA",
@@ -4261,7 +4588,8 @@ window.VOCAB = [
     "synonyms": "Cleanliness, Purity",
     "page": "p.36",
     "descriptionEn": "The first niyama: cleanliness, the purification of both body and mind, considered essential for self-realization.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::seal",
@@ -4274,7 +4602,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.63",
     "descriptionEn": "To close off or lock in; bandhas and mudras are used to seal and redirect the flow of prana within the body.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::secluded",
@@ -4287,7 +4616,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.31",
     "descriptionEn": "Describes the withdrawn, solitary lifestyle recommended for advanced yogis, who practice abhyasa, vairagya, and ishvarapranidhana.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::sedentary",
@@ -4300,7 +4630,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.57",
     "descriptionEn": "Characterized by little physical activity; cited research studied the effects of Kapalbhati and pranayama techniques on middle-aged sedentary women.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::SELF-REALIZATION",
@@ -4313,7 +4644,8 @@ window.VOCAB = [
     "synonyms": "Enlightenment, Kaivalya",
     "page": "p.10",
     "descriptionEn": "Direct realization of one's true nature as pure consciousness; described, along with enlightenment and kaivalya, as the ultimate goal of yoga.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::self-regulation",
@@ -4326,7 +4658,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.13",
     "descriptionEn": "The ability to manage one's own emotions and behavior, a goal promoted by yoga counselling alongside self-awareness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::severity",
@@ -4339,7 +4672,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.37",
     "descriptionEn": "Strictness or rigor of manner; used to describe the attitude of tapas (austerity).",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::SHAKTI",
@@ -4352,7 +4686,8 @@ window.VOCAB = [
     "synonyms": "Kundalini Shakti",
     "page": "p.46",
     "descriptionEn": "The individual kundalini energy within the body, which Hatha Yoga aims to awaken and merge with universal consciousness through the balance of Ha and Tha.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::sheath",
@@ -4365,7 +4700,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.24",
     "descriptionEn": "A covering or layer; the literal meaning of 'kosha,' describing each of the five layers of the pancha kosha model.",
-    "importance": "core"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::SHIVA",
@@ -4378,7 +4714,8 @@ window.VOCAB = [
     "synonyms": "Shiva",
     "page": "p.76",
     "descriptionEn": "The masculine principle of pure consciousness that governs prana; Shiva unites with Shakti (Kundalini) during a true kundalini awakening.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SHLOKA",
@@ -4391,7 +4728,8 @@ window.VOCAB = [
     "synonyms": "verse, couplet",
     "page": "p.49",
     "descriptionEn": "A traditional Sanskrit verse form used as the unit of composition in texts such as Hatha Yoga Pradipika (389 shlokas) and Shiv Samhita (642 shlokas).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SHUDDHI KRIYAS",
@@ -4404,7 +4742,8 @@ window.VOCAB = [
     "synonyms": "Cleansing techniques, Purification kriyas",
     "page": "p.36",
     "descriptionEn": "Physical cleansing techniques that purify the body, as distinct from meditation or japa yoga, which purify the mind.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SHUDDHIKRIYA",
@@ -4417,7 +4756,8 @@ window.VOCAB = [
     "synonyms": "Satkarma/Shatkarma",
     "page": "p.16",
     "descriptionEn": "Cleansing or purification actions, one of the key practices of classical Hatha Yoga alongside asana, pranayama, and bandha.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::SIDDHI",
@@ -4430,7 +4770,8 @@ window.VOCAB = [
     "synonyms": "spiritual attainment, supernatural power",
     "page": "p.49",
     "descriptionEn": "Spiritual perfection, accomplishment, or supernatural power attained through advanced yoga practice; Hatha Yoga Pradipika states that Hatha yoga is the secret path by which yogis wish to attain siddhi.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::sincerity",
@@ -4443,7 +4784,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.78",
     "descriptionEn": "Energy work must be approached with sincerity, consistency, and detachment, rather than treated as a casual pursuit.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::Single-pointed Concentration",
@@ -4456,7 +4798,8 @@ window.VOCAB = [
     "synonyms": "Ekagrata; Dharana",
     "page": "p.196",
     "descriptionEn": "Holding the mind steadily on one single object without wavering, described as the underlying principle behind every Yoga meditation technique taught.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "철학::sloth",
@@ -4469,7 +4812,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.55",
     "descriptionEn": "Laziness or sluggishness; Hatha Yoga Pradipika states that Trataka (candle gazing) cures eye diseases and removes sloth.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::SMRITI",
@@ -4482,7 +4826,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "Sacred texts of human origin, considered 'remembered' rather than directly revealed, in contrast to the divinely revealed sruti (such as the Vedas).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::solitude",
@@ -4495,7 +4840,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "The state of being alone; the meditative reflections of the Aranyaka ('forest text') section of the Vedas could be undertaken in solitude, unlike public ritual.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::SRUTI",
@@ -4508,7 +4854,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.18",
     "descriptionEn": "Sacred texts, such as the Vedas, considered to have been directly and divinely revealed ('what is heard'), as opposed to the humanly authored smriti texts.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::stagnation",
@@ -4521,7 +4868,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.23",
     "descriptionEn": "A state of standstill or lack of progress, one of the results of dominant tamas, alongside delusion and decline.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::stale",
@@ -4534,7 +4882,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.64",
     "descriptionEn": "No longer fresh; Hatha Yoga Pradipika advises avoiding stale food along with reheated, dry, overly salty, or acidic food as unwholesome.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::stamina",
@@ -4547,7 +4896,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.27",
     "descriptionEn": "Physical endurance; building stamina is one of the aims of Power Yoga's fast-paced, high-cardio practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::sternness",
@@ -4560,7 +4910,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.37",
     "descriptionEn": "Firmness or strictness of manner or attitude, used to describe tapas (austerity) as sticking to one's goal despite hardship.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::STHIRA / SUKHA",
@@ -4573,7 +4924,8 @@ window.VOCAB = [
     "synonyms": "Stability and ease",
     "page": "p.125",
     "descriptionEn": "The complementary qualities of stability (sthira) and ease (sukha) that a class should be tailored to reinforce based on students' experience level and physical abilities.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::STHULA SHARIRA",
@@ -4586,7 +4938,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.25",
     "descriptionEn": "The gross body, one of the three bodies in the Vedanta system, corresponding to the annamaya kosha (physical sheath).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "철학::strenuous",
@@ -4599,7 +4952,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.28",
     "descriptionEn": "Requiring great physical effort, describing activities such as heavy lifting or fast running in which prana can become depleted or stuck in the body.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "철학::subdued",
@@ -4612,7 +4966,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.22",
     "descriptionEn": "Suppressed or made less dominant, describing how the two non-dominant gunas remain present but subdued when one guna prevails.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::Abdominal breathing",
@@ -4625,7 +4980,8 @@ window.VOCAB = [
     "synonyms": "Belly breathing",
     "page": "p.212",
     "descriptionEn": "The first stage of sectional breathing, in which one breathes deeply using only the stomach/abdomen.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "기법::advisable",
@@ -4638,7 +4994,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.189",
     "descriptionEn": "Recommended or wise to do, used to explain why understanding meditation conceptually before attempting to practice it is strongly recommended.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::ANULOM VILOM",
@@ -4651,7 +5008,8 @@ window.VOCAB = [
     "synonyms": "Nadishuddhi Kriya, alternate nostril breathing",
     "page": "p.54",
     "descriptionEn": "Alternate nostril breathing, used in the manual as another name for Nadishuddhi Kriya, the nadi-purifying practice performed before pranayama.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::ANULOM VILOM / NADISHODHAN",
@@ -4664,7 +5022,8 @@ window.VOCAB = [
     "synonyms": "Alternate Nostril Breathing; Nadi Shodhana",
     "page": "p.212",
     "descriptionEn": "An alternate-nostril breathing technique (Nadi Shodhana) where one round is a return journey: an outbound cycle of inhaling left, holding, and exhaling right, followed by an inbound cycle of inhaling right, holding, and exhaling left, used to purify the nadis.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::auspicious",
@@ -4677,7 +5036,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.194",
     "descriptionEn": "Favorable or fortunate, used to explain the meaning of the name of swastikasana, one of the three traditional meditation postures.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::BASTI",
@@ -4690,7 +5050,8 @@ window.VOCAB = [
     "synonyms": "yogic enema",
     "page": "p.54",
     "descriptionEn": "A yogic cleansing technique, one of the six shuddhi kriyas, in which a tube is inserted into the rectum to rinse the colon with water; Hatha Yoga Pradipika says it cures spleen and other gland disorders.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::BHASTRIKA",
@@ -4703,7 +5064,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "\"Bellows breath,\" a pranayama of forceful, rapid inhalation and exhalation through the nose resembling a blacksmith's bellows; Hatha Yoga Pradipika calls it a destroyer of disease that increases gastric heat.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::BHRAMARI",
@@ -4716,7 +5078,8 @@ window.VOCAB = [
     "synonyms": "humming bee breath",
     "page": "p.52",
     "descriptionEn": "\"Humming bee breath,\" a pranayama performed with a buzzing sound on inhalation and exhalation and a breath hold between, said in Hatha Yoga Pradipika to produce an indescribable blissful experience.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::Body Scanning",
@@ -4729,7 +5092,8 @@ window.VOCAB = [
     "synonyms": "Rotation of Consciousness",
     "page": "p.192",
     "descriptionEn": "Moving awareness point by point through the body (such as the big toe, wrist, or ankle) to build bodily awareness; a useful warm-up before concentration or meditation but not itself meditative, since attention doesn't rest on any single point long enough.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "기법::Clavicular breathing",
@@ -4742,7 +5106,8 @@ window.VOCAB = [
     "synonyms": "Upper chest breathing",
     "page": "p.212",
     "descriptionEn": "The final stage of sectional breathing, in which the collarbones rise and only the upper chest is used to breathe.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "기법::compensating",
@@ -4755,7 +5120,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.194",
     "descriptionEn": "Taking on extra load to make up for a deficiency, used to explain how the lower back absorbs the strain of unsupported knees in a seated meditation posture, causing pain.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::conquer",
@@ -4768,7 +5134,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.195",
     "descriptionEn": "To overcome through effort, used to describe how the mind must be trained to conquer the successive stages on the path to meditation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::crucial",
@@ -4781,7 +5148,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.194",
     "descriptionEn": "Essential or critically important, used to emphasize that preparation is crucial for getting results from meditation practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::cultivate",
@@ -4794,7 +5162,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.192",
     "descriptionEn": "To deliberately develop or nurture, used to describe how the mind should cultivate the peace that savasana brings to the body, making it a baseline for meditation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::DHAUTI",
@@ -4807,7 +5176,8 @@ window.VOCAB = [
     "synonyms": "cleansing technique",
     "page": "p.54",
     "descriptionEn": "A stomach-cleansing shuddhi kriya; Hatha Yoga Pradipika describes the cloth-swallowing method (Vastra Dhauti), said to cure cough, disease, spleen, asthma, and phlegm-related conditions.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::diffuses",
@@ -4820,7 +5190,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.203",
     "descriptionEn": "Spreads outward, used to describe how the sound energy of a chanted mantra is felt diffusing out from its chakra point into the surrounding area.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::dissolve",
@@ -4833,7 +5204,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.200",
     "descriptionEn": "To make something disappear gradually, used in a visualization where distracting thoughts, written on paper and placed into a candle flame, are watched dissolving into thin air.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::emerges",
@@ -4846,7 +5218,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.201",
     "descriptionEn": "Comes into view or arises, used to describe how a growing circle of golden light is visualized emerging with each chant of Om.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::flicker",
@@ -4859,7 +5232,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.200",
     "descriptionEn": "To move or waver unsteadily, used to describe how a visualized candle flame may flicker or give off a bit of smoke during a candle-flame meditation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::GAJAKARANI",
@@ -4872,7 +5246,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.54",
     "descriptionEn": "A cleansing technique in which the practitioner drinks water to fill the stomach and then voluntarily expels it, resembling an elephant drawing in and spraying out water.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::GLOTTIS",
@@ -4885,7 +5260,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.212",
     "descriptionEn": "The gap at the back of the throat between the vocal cords, gently contracted during Ujjayi breathing to produce its characteristic wave-like sound.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::Golden Egg Visualization",
@@ -4898,7 +5274,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.207",
     "descriptionEn": "A Yoga Nidra visualization technique in which the practitioner pictures a golden egg surrounded by flame-like light inside the chidakasha (or the head).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "기법::inducing",
@@ -4911,7 +5288,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.188",
     "descriptionEn": "Bringing about or triggering, used to describe how the constant stream of stimuli throughout the day induces thoughts in the mind.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::JALA NETI",
@@ -4924,7 +5302,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.54",
     "descriptionEn": "A nasal-cleansing technique using a neti pot to pour salt water through one nostril so it flows out the other, practiced in the 200-hour YTT as a variant of Hatha Yoga Pradipika's thread-based Sutra Neti.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::JALANDHARA BANDHA",
@@ -4937,7 +5316,8 @@ window.VOCAB = [
     "synonyms": "chin lock, throat lock",
     "page": "p.52",
     "descriptionEn": "The \"throat lock,\" formed by drawing the chin toward the chest, applied during breath retention in pranayama to direct the naturally upward-flowing prana downward.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::KAPALBHATI",
@@ -4950,7 +5330,8 @@ window.VOCAB = [
     "synonyms": "skull shining breath",
     "page": "p.54",
     "descriptionEn": "\"Forehead-cleansing breath,\" a shuddhi kriya of sharp, forceful diaphragmatic exhalations through the nostrils with passive inhalation, said to cure phlegm; not found in Hatha Yoga Pradipika or Gheranda Samhita but practiced by tradition.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::KHECHARI",
@@ -4963,7 +5344,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "A mudra in which the tongue is rolled back and inserted into the nasopharyngeal cavity to seal prana and prevent the leaking of nectar from the bindu.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::MAHABANDHA",
@@ -4976,7 +5358,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "The \"great lock,\" combining Mula Bandha, Uddiyana Bandha, and Jalandhara Bandha simultaneously in one mudra.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::MAHAMUDRA",
@@ -4989,7 +5372,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "The \"great mudra,\" combining a one-legged seated forward fold with breath retention, Shambhavi Mudra (eyebrow-center gaze), and Mahabandha.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::MAHAVEDHA",
@@ -5002,7 +5386,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "The \"great piercing mudra,\" performed in Padmasana combined with Mahabandha while gently striking the buttocks on the floor to intensify the flow of energy.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::Manifestation of Opposites",
@@ -5015,7 +5400,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.206",
     "descriptionEn": "The fifth of Swami Satyananda's eight Yoga Nidra stages, usually reserved for more advanced classes, in which the practitioner visualizes and feels opposite sensory pairs such as heaviness/lightness, cold/heat, and pain/pleasure.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "기법::MASTAKABHRANTI",
@@ -5028,7 +5414,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.49",
     "descriptionEn": "A head-related purification technique listed among the chakra-cleansing practices of the Hatharatnavali text.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::METTA BHAVANA",
@@ -5041,7 +5428,8 @@ window.VOCAB = [
     "synonyms": "Loving-kindness meditation",
     "page": "p.209",
     "descriptionEn": "One of the three main Buddhist meditation techniques, in which the practitioner expands their capacity for unconditional love and compassion toward both themselves and others.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::MOLASHODAN",
@@ -5054,7 +5442,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.49",
     "descriptionEn": "A root/base-area purification technique listed among the chakra-cleansing practices of the Hatharatnavali text.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::MONA (SILENCE)",
@@ -5067,7 +5456,8 @@ window.VOCAB = [
     "synonyms": "Silence practice",
     "page": "p.193",
     "descriptionEn": "Maintaining silence, described as a simple requisite for every relaxation and concentration technique, though silence alone is not enough since the mind still needs something to focus on.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::MOOLA BANDHA",
@@ -5080,7 +5470,8 @@ window.VOCAB = [
     "synonyms": "Moola Bandha, Root Lock",
     "page": "p.78",
     "descriptionEn": "One of the three bandhas required for kundalini awakening; it pushes apana upward so it unites with prana at the navel, near the entrance to sushumna.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::MULA BANDHA",
@@ -5093,7 +5484,8 @@ window.VOCAB = [
     "synonyms": "root lock",
     "page": "p.62",
     "descriptionEn": "The \"root lock,\" a contraction of the perineum used to draw the downward-flowing apana upward so it can unite with prana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::MURCCHA",
@@ -5106,7 +5498,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "\"Fainting breath,\" a pranayama of full inhalation followed by Jalandhara Bandha and slow exhalation to the point of near-fainting, producing loss of awareness and pleasure.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::NADI SHUDDHI / SHUDDHI KRIYA",
@@ -5119,7 +5512,8 @@ window.VOCAB = [
     "synonyms": "Nadi Shuddhi, Shuddhi Kriya",
     "page": "p.67",
     "descriptionEn": "Practices used to purify the nadis, the subtle energy channels through which prana flows.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::NADISHUDDHI KRIYA",
@@ -5132,7 +5526,8 @@ window.VOCAB = [
     "synonyms": "Anulom Vilom",
     "page": "p.54",
     "descriptionEn": "Alternate nostril breathing practiced to purify the nadis before pranayama, described in Hatha Yoga Pradipika as compulsory preparation for pranayama practice.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::NAULI",
@@ -5145,7 +5540,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.55",
     "descriptionEn": "An abdominal-cleansing technique performed from Uddiyana Bandha by contracting and rotating the abdominal muscles; Hatha Yoga Pradipika says it cures all disorders and it is considered the best of the shuddhi kriyas.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::navigate",
@@ -5158,7 +5554,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.209",
     "descriptionEn": "To make one's way through difficulty, used to describe how the mental sharpness and emotional resilience cultivated by Buddhist meditation help practitioners navigate life's challenges.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::neural",
@@ -5171,7 +5568,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.188",
     "descriptionEn": "Relating to the nervous system, used to describe how repeatedly bringing the mind back to its object during meditation strengthens neural pathways and deepens concentration.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::observance",
@@ -5184,7 +5582,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.211",
     "descriptionEn": "The practice of closely watching one's own feelings, described as an aspect of Buddhist meditation that aids emotional control by letting practitioners observe their feelings change in front of them.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "기법::onset",
@@ -5197,7 +5596,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.211",
     "descriptionEn": "The beginning point, used to describe how pranayama should be seen as the onset of meditation and can help greatly before stressful situations like meetings or interviews.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::PLAVINI",
@@ -5210,7 +5610,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "\"Floating breath,\" a pranayama in which air is swallowed in bursts to fill the stomach, said in Hatha Yoga Pradipika to allow the practitioner to float on water like a leaf.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::rehabilitating",
@@ -5223,7 +5624,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.206",
     "descriptionEn": "Restoring someone to health or normal function, used to describe how Yoga Nidra has been applied as a rehabilitating method for US soldiers suffering from PTSD.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::requisite",
@@ -5236,7 +5638,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.193",
     "descriptionEn": "A necessary precondition, used to describe silence (mona) as a simple requisite that underlies every relaxation and concentration technique.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::resilience",
@@ -5249,7 +5652,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.209",
     "descriptionEn": "The capacity to recover from difficulty, described as one of the qualities, along with mental sharpness and wisdom, that Buddhist meditation cultivates.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::resonating",
@@ -5262,7 +5666,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.202",
     "descriptionEn": "Continuing to sound or vibrate, used to describe how the sound of a chanted Om can still be heard resonating in the head even after the chanting has gone silent.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::SAMATHA",
@@ -5275,7 +5680,8 @@ window.VOCAB = [
     "synonyms": "Concentration meditation",
     "page": "p.209",
     "descriptionEn": "One of the three main Buddhist meditation techniques, a concentration practice similar to Yoga's dharana that focuses on the breath, an object, or a mantra.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SANKALPA",
@@ -5288,7 +5694,8 @@ window.VOCAB = [
     "synonyms": "Intention",
     "page": "p.116",
     "descriptionEn": "Setting a clear intention or theme, such as an anatomical, breath-based, or sensory focus, to guide the direction of a class.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SARASVATI-CHALANA",
@@ -5301,7 +5708,8 @@ window.VOCAB = [
     "synonyms": "Sarasvati-Chalana",
     "page": "p.76",
     "descriptionEn": "A practice named in the Yoga-Kundalini Upanishad, said to be necessary, together with the restraint of prana, to straighten the coiled kundalini.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::scattered",
@@ -5314,7 +5722,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.195",
     "descriptionEn": "Unfocused or dispersed, used to describe how meditation cannot work if the mind is too scattered to hold attention on its object for more than a few seconds.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::Sectional Breathing",
@@ -5327,7 +5736,8 @@ window.VOCAB = [
     "synonyms": "Three-part breathing",
     "page": "p.198",
     "descriptionEn": "A pranayama technique used to warm up for body awareness meditation, in which breathing is isolated into separate sections of the torso, such as abdominal breathing (stomach only) and thoracic breathing (chest only).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "기법::SEETKARI",
@@ -5340,7 +5750,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "\"Hissing breath,\" a cooling pranayama performed by inhaling through clenched teeth with the mouth slightly open and exhaling through the nose.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SHAKTI CHALANI",
@@ -5353,7 +5764,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "A mudra performed in Siddhasana combining striking of the kanda with the ankles and Bhastrika breathing, used to awaken kundalini shakti.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SHAKTI YOGA",
@@ -5366,7 +5778,8 @@ window.VOCAB = [
     "synonyms": "Shakti Yoga",
     "page": "p.77",
     "descriptionEn": "The expression of power and energy through free movement, one of the traditions blended together in modern Kundalini Yoga.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SHAKTI-CHALA",
@@ -5379,7 +5792,8 @@ window.VOCAB = [
     "synonyms": "Shakti-Chala",
     "page": "p.76",
     "descriptionEn": "A practice described in the Yoga-Kundalini Upanishad in which the practitioner raises Shakti (Kundalini) from the navel up to the middle of the eyebrows.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SHAMBHAVI (MUDRA)",
@@ -5392,7 +5806,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "A gaze technique in which the eyes are kept open while attention is focused on the eyebrow center, used within Mahamudra to concentrate the mind.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SHATKARMA",
@@ -5405,7 +5820,8 @@ window.VOCAB = [
     "synonyms": "Shatkarma, Kriya",
     "page": "p.77",
     "descriptionEn": "Purification practices used, alongside pranayama, to purify all the nadis (not only ida and pingala) as a step in Hatha/Kundalini Yoga.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SHAVAYATRA",
@@ -5418,7 +5834,8 @@ window.VOCAB = [
     "synonyms": "Inner pilgrimage body scan",
     "page": "p.206",
     "descriptionEn": "Swami Rama's Yoga Nidra exercise, an 'inner pilgrimage' consisting of body scanning while lying in savasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SHEETALI",
@@ -5431,7 +5848,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "\"Cooling breath,\" a pranayama in which air is inhaled through a rolled tongue and exhaled through the nostrils, producing a cooling effect on the body and mind.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SHITHALI KARANA",
@@ -5444,7 +5862,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.206",
     "descriptionEn": "A Yoga Nidra technique developed by Swami Rama that uses an exhalation traveling from the crown of the head down through different points of the body.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::stigma",
@@ -5457,7 +5876,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.210",
     "descriptionEn": "Social disapproval or shame attached to something, used to describe how mental health and its associated practices still carry a stigma that keeps them less common than physical health practices.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::stillness",
@@ -5470,7 +5890,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.210",
     "descriptionEn": "A state of calm and quiet, described as something even a very short, three-minute mini-meditation can bring to the mind, producing great results.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::stimuli",
@@ -5483,7 +5904,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.188",
     "descriptionEn": "Inputs from the environment that provoke a response, used to describe the wide range of stimuli the mind deals with every second of the day, which keeps inducing thoughts.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::successor",
@@ -5496,7 +5918,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.206",
     "descriptionEn": "The person who follows another in a role, used to describe Swami Niranjananda, whom Swami Satyananda trained in Yoga Nidra from childhood and who later became his successor at BSY (Bihar School of Yoga).",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::SURYA BENDHA",
@@ -5509,7 +5932,8 @@ window.VOCAB = [
     "synonyms": "Surya Bhedana",
     "page": "p.212",
     "descriptionEn": "A pranayama technique (Surya Bhedana) of closing the left nostril, inhaling through the right, holding the breath, then closing the right nostril and exhaling through the left.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SURYA BHEDAN",
@@ -5522,7 +5946,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "\"Sun-piercing breath,\" a pranayama of inhaling through the right nostril, retaining the breath, and exhaling through the left, said to purify the frontal sinuses and destroy diseases from an imbalance of vata.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::SUTRA NETI",
@@ -5535,7 +5960,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.54",
     "descriptionEn": "A thread-based nasal-cleansing technique described in Hatha Yoga Pradipika, in which a soft thread is passed through one nostril and drawn out through the mouth.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::Thoracic breathing",
@@ -5548,7 +5974,8 @@ window.VOCAB = [
     "synonyms": "Chest breathing",
     "page": "p.212",
     "descriptionEn": "The second stage of sectional breathing, in which one breathes by expanding and contracting only the chest/ribs.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "기법::Transcendental Meditation (TM)",
@@ -5561,7 +5988,8 @@ window.VOCAB = [
     "synonyms": "TM",
     "page": "p.209",
     "descriptionEn": "A modern meditation technique listed alongside Dynamic meditation, Walking/Movement meditation, and Kundalini/Chakra meditation as distinct from traditional Yoga meditation.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "기법::tremendous",
@@ -5574,7 +6002,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.210",
     "descriptionEn": "Very great in degree, used to describe the tremendous positive results meditation has in controlling stress and anxiety.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::TRUL KHOR (YANTRA YOGA)",
@@ -5587,7 +6016,8 @@ window.VOCAB = [
     "synonyms": "Trul Khor, Yantra Yoga",
     "page": "p.66",
     "descriptionEn": "A Tibetan system, also called Yantra Yoga, that uses prana as its key life principle, developed independently of the Indian and Chinese traditions.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::UDDIYANA BANDHA",
@@ -5600,7 +6030,8 @@ window.VOCAB = [
     "synonyms": "abdominal lock, stomach lock",
     "page": "p.55",
     "descriptionEn": "The \"abdominal lock,\" formed by drawing the abdomen up and back, applied sharply just before exhalation to help drive prana into the Sushumna nadi.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::UJJAYI",
@@ -5613,7 +6044,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.52",
     "descriptionEn": "\"Victorious breath,\" a pranayama of slow inhalation through both nostrils with a contracted throat producing an audible sound, followed by breath retention.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::unconditional",
@@ -5626,7 +6058,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.209",
     "descriptionEn": "Not limited by conditions, used to describe the unconditional love and compassion that Metta Bhavana meditation aims to cultivate toward oneself and others.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::unsustainable",
@@ -5639,7 +6072,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.194",
     "descriptionEn": "Not able to be maintained over time, used to describe how the easy/free pose (muktasana) puts pressure on the feet that makes it unsustainable for extended meditation practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::VAJROLI",
@@ -5652,7 +6086,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "A mudra traditionally performed by drawing air through a tube inserted into the urethra, practiced to control ejaculation and preserve vital energy.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::VAMAN DHAUTI",
@@ -5665,7 +6100,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.54",
     "descriptionEn": "A stomach-cleansing technique of drinking salted water and inducing vomiting to expel it, practiced in the 200-hour YTT in place of Hatha Yoga Pradipika's cloth-based Vastra Dhauti.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::VASTRA DHAUTI",
@@ -5678,7 +6114,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.54",
     "descriptionEn": "A cloth-based stomach-cleansing technique from Hatha Yoga Pradipika in which a long wet cloth is slowly swallowed and then pulled back out to cleanse the stomach.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::VIPARITAKARANI",
@@ -5691,7 +6128,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.62",
     "descriptionEn": "The \"inverted action\" mudra/pose that reverses the polarity of the moon (palate) and sun (navel) energies to preserve the nectar of life.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::VIPASSANA",
@@ -5704,7 +6142,8 @@ window.VOCAB = [
     "synonyms": "Insight meditation",
     "page": "p.209",
     "descriptionEn": "One of the three main Buddhist meditation techniques, an insight practice of observing yourself, your body, thoughts, and feelings, and noticing what arises and passes away.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::vividly",
@@ -5717,7 +6156,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.201",
     "descriptionEn": "In a clear, detailed way, used as an instruction to visualize oneself in a meditation pose as vividly as possible during a visualization meditation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::wakefulness",
@@ -5730,7 +6170,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.206",
     "descriptionEn": "The state of being awake, used to describe how the modern practice of Yoga Nidra brings the practitioner to a state between wakefulness and sleep.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "기법::YOGA NIDRA",
@@ -5743,7 +6184,8 @@ window.VOCAB = [
     "synonyms": "Yogic sleep",
     "page": "p.192",
     "descriptionEn": "A structured, guided relaxation meditation practiced lying in savasana that moves the mind through stages such as intention setting, sound awareness, body scanning, breath awareness, and visualization.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "기법::Yogic Breathing",
@@ -5756,7 +6198,8 @@ window.VOCAB = [
     "synonyms": "Full Yogic Breath; Complete breath",
     "page": "p.193",
     "descriptionEn": "A slow, calming style of breathing, recommended along with relaxative pranayama practices like bhramari and ujjayi before meditation to activate the parasympathetic nervous system.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "아사나::ADHO",
@@ -5769,7 +6212,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit prefix meaning \"downward,\" used in asana names to show that a body part or the whole body faces down (e.g., Adho Mukha Svanasana, downward-facing dog).",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::ARDHA",
@@ -5782,7 +6226,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit prefix meaning \"half,\" used to name the half or reduced-range version of a pose (e.g., Ardha Chandrasana, half moon), as opposed to the full (Purna) version.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::commonplace",
@@ -5795,7 +6240,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.137",
     "descriptionEn": "Adjective meaning ordinary or widespread; the manual notes Surya Namaskara was already \"commonplace\" in the Marathi tradition before its first documented description in 1928.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "아사나::Cultural asanas",
@@ -5808,7 +6254,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.133",
     "descriptionEn": "One of the manual's \"level of activity\" classifications of asanas: active poses in which muscles are stretched or contracted, as distinct from meditative or relaxative poses.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "아사나::EKA",
@@ -5821,7 +6268,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit prefix meaning \"one,\" used in asana names for poses performed with a single limb (e.g., Eka Pada, one-legged).",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::HASTA",
@@ -5834,7 +6282,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"hand(s),\" used as a prefix in asana names that involve the hands (e.g., Hasta Uttanasana, Padahastasana).",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::Inversion (asanas)",
@@ -5847,7 +6296,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.133",
     "descriptionEn": "One of the manual's \"types of poses\" classifications: asanas in which the body is turned upside down relative to standing, such as headstand or shoulder stand.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "아사나::KONA",
@@ -5860,7 +6310,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"angle,\" used as a prefix for poses that create an angle at the hips or legs, typically through side bending or spreading the legs apart.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::MUKHA",
@@ -5873,7 +6324,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"face,\" used as a prefix in asana names to indicate the direction the face points (e.g., Adho Mukha Svanasana, face-down dog pose).",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::PADA",
@@ -5886,7 +6338,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"foot/feet,\" used as a prefix in asana names that reference the legs or feet (e.g., Eka Pada, one leg).",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::PARIVRTTA",
@@ -5899,7 +6352,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"revolved\" or \"twisted,\" used as a prefix to denote a rotated or twisting variation of a pose.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::PARSVA",
@@ -5912,7 +6366,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"side,\" used as a prefix for poses performed sideways or oriented toward the side of the body.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::Prone (asanas)",
@@ -5925,7 +6380,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.133",
     "descriptionEn": "One of the manual's \"body posture\" classifications: asanas performed lying face-down on the mat.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "아사나::PURNA",
@@ -5938,7 +6394,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"full\" or \"complete,\" used as a prefix to denote the full version of a pose, contrasted with the half (Ardha) version.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::Relaxative asanas",
@@ -5951,7 +6408,8 @@ window.VOCAB = [
     "synonyms": "Relaxation asanas",
     "page": "p.133",
     "descriptionEn": "One of the manual's \"level of activity\" classifications: poses used mainly for relaxation, such as Savasana, Makarasana, and Balasana.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "아사나::SHIRSH",
@@ -5964,7 +6422,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"head,\" used as a prefix in asana names involving the head (e.g., Sirsasana, headstand).",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::SKANDHA",
@@ -5977,7 +6436,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"shoulders / upper back,\" used as a prefix in asana names referencing that region of the body.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::Supine (asanas)",
@@ -5990,7 +6450,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.133",
     "descriptionEn": "One of the manual's \"body posture\" classifications: asanas performed lying face-up on the back.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "아사나::SUPTA",
@@ -6003,7 +6464,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"lying down / supine,\" used as a prefix to denote a pose performed while reclining (e.g., Supta Matsyendrasana).",
-    "importance": "core"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::SURYA NAMASKAR",
@@ -6016,7 +6478,8 @@ window.VOCAB = [
     "synonyms": "Sun Salutation",
     "page": "p.124",
     "descriptionEn": "The traditional Sun Salutation sequence, performed for a few rounds (2 or 4) to transition between the warm-up and the pose-holding portion of a Hatha Yoga class.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::UPAVISTHA",
@@ -6029,7 +6492,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"seated,\" used as a prefix to denote a seated pose.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::URDHVA",
@@ -6042,7 +6506,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"upward / up,\" used as a prefix in asana names to show a body part or the body facing or extending upward.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::UTTANA",
@@ -6055,7 +6520,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"intense stretch / extension,\" used as a prefix for poses involving a strong stretch or upright extension (e.g., Hasta Uttanasana, Parsvottanasana).",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::UTTHITA",
@@ -6068,7 +6534,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"extended / stretched,\" used as a prefix for poses in which the limbs are actively extended out.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "아사나::VAKRA",
@@ -6081,7 +6548,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.134",
     "descriptionEn": "Sanskrit word meaning \"bent / twisted,\" used as a prefix for twisting poses (e.g., Vakrasana, seated spinal twist).",
-    "importance": "important"
+    "importance": "core",
+    "kind": "sanskrit"
   },
   {
     "id": "해부생리::Abduction",
@@ -6094,7 +6562,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "A joint movement that moves a body part away from the midline of the body, such as moving the legs apart.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Abductors",
@@ -6107,7 +6576,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.149",
     "descriptionEn": "Muscles that move a limb away from the body's midline; listed among the muscles contracted in Natarajasana (Dancer pose) to help lift and stabilize the raised leg.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Absorption",
@@ -6120,7 +6590,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.82",
     "descriptionEn": "The process by which digested nutrients such as glucose, amino acids, fats, minerals, and vitamins pass through the small intestine lining into the bloodstream.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::accessible",
@@ -6133,7 +6604,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.170",
     "descriptionEn": "Adjective meaning easy to perform or approach; the manual describes Ashtanga Namaskar as an \"accessible push-up pattern\" that builds arm-and-shoulder strength.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Achilles tendon",
@@ -6146,7 +6618,8 @@ window.VOCAB = [
     "synonyms": "calcaneal tendon",
     "page": "p.99",
     "descriptionEn": "The tendon linking the calf muscles (gastrocnemius and soleus) to the heel bone.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::adaptability",
@@ -6159,7 +6632,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.110",
     "descriptionEn": "The capacity of fascia to change and remodel in response to habitual movement, injury, and stress.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Adduction",
@@ -6172,7 +6646,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "A joint movement that brings a body part toward the midline of the body, such as bringing the legs together.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Adductors",
@@ -6185,7 +6660,8 @@ window.VOCAB = [
     "synonyms": "inner thigh muscles",
     "page": "p.99",
     "descriptionEn": "A group of five muscles on the inner thigh that draw the leg toward the body's midline.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Adrenal glands",
@@ -6198,7 +6674,8 @@ window.VOCAB = [
     "synonyms": "Suprarenal glands",
     "page": "p.81",
     "descriptionEn": "Endocrine glands, part of the body's hormone-producing system, that help regulate internal functions such as metabolism and the stress response.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Adrenaline",
@@ -6211,7 +6688,8 @@ window.VOCAB = [
     "synonyms": "epinephrine",
     "page": "p.104",
     "descriptionEn": "An adrenal gland hormone released as part of the stress response that also affects blood pressure.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::aggravates",
@@ -6224,7 +6702,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.161",
     "descriptionEn": "Verb meaning to make a condition worse; used to note that head-down positions like Downward Dog aggravate glaucoma or elevated eye-pressure conditions.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Agonist",
@@ -6237,7 +6716,8 @@ window.VOCAB = [
     "synonyms": "prime mover",
     "page": "p.98",
     "descriptionEn": "The muscle that contracts to produce a given movement.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Agonist / Antagonist (muscle groups)",
@@ -6250,7 +6730,8 @@ window.VOCAB = [
     "synonyms": "Agonist/antagonist muscles",
     "page": "p.125",
     "descriptionEn": "Paired opposing muscle groups whose balanced activation, in a general class sequence, supports overall physical and energetic harmony.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::ailments",
@@ -6263,7 +6744,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.164",
     "descriptionEn": "Noun meaning illnesses or health conditions; used in Camel pose's contraindications to refer to nervous-system ailments such as epilepsy.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Aldosterone",
@@ -6276,7 +6758,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "An adrenal gland hormone grouped with adrenaline and cortisol as part of the body's stress response and blood pressure regulation.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Alveoli",
@@ -6289,7 +6772,8 @@ window.VOCAB = [
     "synonyms": "Alveolus (singular)",
     "page": "p.81",
     "descriptionEn": "Microscopic air sacs in the lungs where gas exchange with the blood occurs, expanding during inhalation to take in oxygen and shrinking during exhalation to expel carbon dioxide.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Amygdala",
@@ -6302,7 +6786,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "A limbic system structure that serves as the brain's pain and fear center and processes emotion.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Amylase",
@@ -6315,7 +6800,8 @@ window.VOCAB = [
     "synonyms": "Ptyalin",
     "page": "p.82",
     "descriptionEn": "An enzyme contained in saliva that begins the digestion of carbohydrates in the mouth.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Anabolism",
@@ -6328,7 +6814,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.80",
     "descriptionEn": "The metabolic process of forming new cells by combining smaller substances together, the formation counterpart to catabolism.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Anatomy Trains",
@@ -6341,7 +6828,8 @@ window.VOCAB = [
     "synonyms": "myofascial meridians",
     "page": "p.110",
     "descriptionEn": "Thomas Myers' model identifying myofascial meridians that connect distant regions of the body along continuous fascial pathways.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::ANJALI MUDRA",
@@ -6354,7 +6842,8 @@ window.VOCAB = [
     "synonyms": "prayer hands",
     "page": "p.148",
     "descriptionEn": "A hand gesture (mudra) of pressing the palms together at the center of the chest, used in poses such as Tree pose and Prayer pose (e.g., \"join palms in heart center, Anjali mudra\").",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "해부생리::Antagonist",
@@ -6367,7 +6856,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "The muscle that stretches, opposite the agonist, as part of a single movement.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::arousal",
@@ -6380,7 +6870,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.91",
     "descriptionEn": "A state of alertness linked to brain regions such as the pons and cerebellum, whose activity decreases during meditation.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Assimilation",
@@ -6393,7 +6884,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.82",
     "descriptionEn": "The biological process by which the body uses absorbed nutrients inside cells for energy production, tissue building, or creating new molecules such as enzymes and hormones.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::asymmetries",
@@ -6406,7 +6898,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.175",
     "descriptionEn": "Noun meaning imbalances or unevenness between the two sides of the body; Cow Face pose is said to help balance left-right asymmetries in the hips and shoulders.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Atrium",
@@ -6419,7 +6912,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.90",
     "descriptionEn": "One of the heart's two upper chambers, which dilate while the ventricles contract, and vice versa.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Autonomic nervous system (ANS)",
@@ -6432,7 +6926,8 @@ window.VOCAB = [
     "synonyms": "ANS",
     "page": "p.106",
     "descriptionEn": "The involuntary branch of the peripheral nervous system that controls glands and body functions outside conscious control, split into sympathetic and parasympathetic divisions.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::autonomous",
@@ -6445,7 +6940,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "A level of brain control, such as the hypothalamus, that operates involuntarily and cannot be consciously directed, e.g. body temperature and breathing.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Axial alignment",
@@ -6458,7 +6954,8 @@ window.VOCAB = [
     "synonyms": "central axis alignment",
     "page": "p.185",
     "descriptionEn": "The vertical alignment of the body's central axis, with the spine stacked over the shoulders and pelvis; Shoulder stand is said to build this through shoulder-core integration.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Axon",
@@ -6471,7 +6968,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "The part of a neuron that carries its electrical signal onward to the next cell.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Ball and socket joint",
@@ -6484,7 +6982,8 @@ window.VOCAB = [
     "synonyms": "Spheroidal joint",
     "page": "p.94",
     "descriptionEn": "A joint type, such as the hip or shoulder, that allows movement in all directions.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Basal ganglia",
@@ -6497,7 +6996,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "A brain structure responsible for motor control, emotion, cognition, and learning.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Biceps brachii",
@@ -6510,7 +7010,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The muscle on the front of the upper arm, in the middle.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Biceps femoris",
@@ -6523,7 +7024,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The largest of the three hamstring muscles, on the back of the thigh.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Bile",
@@ -6536,7 +7038,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.82",
     "descriptionEn": "A digestive fluid produced by the liver and stored in the gallbladder that breaks down fats.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Bone marrow",
@@ -6549,7 +7052,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "Tissue inside the bone cavity that produces blood cells.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Brachialis",
@@ -6562,7 +7066,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "A deep muscle of the upper arm that lies underneath the biceps.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Brain plasticity",
@@ -6575,7 +7080,8 @@ window.VOCAB = [
     "synonyms": "neuroplasticity",
     "page": "p.106",
     "descriptionEn": "The brain's capacity to strengthen neural pathways and reorganize intercortical connections, developed through practices such as meditation.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Brain stem",
@@ -6588,7 +7094,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "The part of the brain, including the midbrain, pons, and medulla, that controls breathing, heart rate, and temperature.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::bridge",
@@ -6601,7 +7108,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.111",
     "descriptionEn": "Fascia's role in linking distant regions of the body into continuous chains, providing an anatomical basis for the yogic concept of interconnectedness.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Bronchial tree",
@@ -6614,7 +7122,8 @@ window.VOCAB = [
     "synonyms": "Bronchi",
     "page": "p.81",
     "descriptionEn": "The branching network of airways formed by the main bronchi dividing into secondary and tertiary bronchi and then into bronchioles, carrying air toward the alveoli.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Bronchioles",
@@ -6627,7 +7136,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.86",
     "descriptionEn": "The small tubes that the tertiary bronchi branch into, forming the finest branches of the bronchial tree within the lungs.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Capillary",
@@ -6640,7 +7150,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.81",
     "descriptionEn": "The smallest type of blood vessel, where the exchange of gases, nutrients, and waste takes place between blood and tissue.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Carbohydrase",
@@ -6653,7 +7164,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.83",
     "descriptionEn": "An enzyme, secreted in pancreatic juice, that breaks down carbohydrates.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Cardiac cycle",
@@ -6666,7 +7178,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.91",
     "descriptionEn": "One complete heartbeat, made up of four systoles (contractions) and four diastoles (relaxations) as each heart chamber contracts and dilates.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Carpal tunnel syndrome",
@@ -6679,7 +7192,8 @@ window.VOCAB = [
     "synonyms": "CTS",
     "page": "p.160",
     "descriptionEn": "A condition involving compression of the median nerve at the wrist that causes pain or numbness; listed as a contraindication for weight-bearing poses such as Plank.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Cartilage",
@@ -6692,7 +7206,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "A strong, flexible connective tissue that cushions joints, provides structure, and forms a smooth, low-friction surface between bones.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Catabolism",
@@ -6705,7 +7220,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.80",
     "descriptionEn": "The metabolic process of breaking down cells or complex substances, the destruction counterpart to anabolism.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Central nervous system (CNS)",
@@ -6718,7 +7234,8 @@ window.VOCAB = [
     "synonyms": "CNS",
     "page": "p.106",
     "descriptionEn": "The brain and spinal cord, which together process information for the rest of the nervous system.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Cerebellum",
@@ -6731,7 +7248,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.91",
     "descriptionEn": "A brain region associated with arousal whose activity decreases during meditation.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Cerebrum",
@@ -6744,7 +7262,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "The cortex of the brain, responsible for intellect, cognition, and learning.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Cervical",
@@ -6757,7 +7276,8 @@ window.VOCAB = [
     "synonyms": "C-spine",
     "page": "p.95",
     "descriptionEn": "The upper section of the spine, made up of 7 vertebrae in the neck.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Cervical spondylitis",
@@ -6770,7 +7290,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.154",
     "descriptionEn": "A degenerative condition of the neck vertebrae; listed as a contraindication for Trikonasana (Triangle pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Circumduction",
@@ -6783,7 +7304,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.113",
     "descriptionEn": "A circular motion of a joint, such as the shoulder or hip, combining flexion, extension, abduction, and adduction.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Clavicle",
@@ -6796,7 +7318,8 @@ window.VOCAB = [
     "synonyms": "Collarbone",
     "page": "p.95",
     "descriptionEn": "The collarbone, a bone of the upper extremity near the rib cage.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Coccyx",
@@ -6809,7 +7332,8 @@ window.VOCAB = [
     "synonyms": "Tailbone",
     "page": "p.95",
     "descriptionEn": "The tailbone, formed of 4 immovable vertebrae at the very base of the spine.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Collagen",
@@ -6822,7 +7346,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "A structural protein secreted by fibroblasts that gives fascia its tensile strength.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Colon",
@@ -6835,7 +7360,8 @@ window.VOCAB = [
     "synonyms": "Large intestine",
     "page": "p.82",
     "descriptionEn": "The large intestine, which absorbs water and minerals and compacts the remaining waste into stool.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::compact",
@@ -6848,7 +7374,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.82",
     "descriptionEn": "To press and pack together, as the large intestine compacts remaining waste into stool.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::compensatory",
@@ -6861,7 +7388,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.111",
     "descriptionEn": "Describing patterns where tightness or restriction in one myofascial line, such as the Spiral Line, produces effects elsewhere in the body, such as at the knees.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Condyloid joint",
@@ -6874,7 +7402,8 @@ window.VOCAB = [
     "synonyms": "Ellipsoid joint",
     "page": "p.94",
     "descriptionEn": "A joint type, such as the wrist, that allows movement in two planes but no rotation.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Coracobrachialis",
@@ -6887,7 +7416,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "A deep muscle under the biceps that connects the arm to the scapula.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Coronal plane",
@@ -6900,7 +7430,8 @@ window.VOCAB = [
     "synonyms": "frontal plane",
     "page": "p.113",
     "descriptionEn": "The plane dividing the body into front and back halves, in which side-to-side movements such as Trikonasana occur.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Cortico-cerebellar pathway",
@@ -6913,7 +7444,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "The motor-coordination pathway linking the cerebral cortex and cerebellum, which regular asana practice is said to improve.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Cortisol",
@@ -6926,7 +7458,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "An adrenal gland hormone involved in the stress response and blood pressure regulation.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Costal breathing",
@@ -6939,7 +7472,8 @@ window.VOCAB = [
     "synonyms": "Chest breathing, Rib breathing",
     "page": "p.87",
     "descriptionEn": "Breathing that uses the intercostal muscles to expand the rib cage, as distinct from diaphragmatic breathing.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Crown",
@@ -6952,7 +7486,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.148",
     "descriptionEn": "The top of the head; used as a directional cue to lengthen the spine upward, e.g. \"reach long through crown\" in Tree pose.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::cushion",
@@ -6965,7 +7500,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "To absorb shock and protect, as cartilage cushions the joint between two bones.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Cytoplasm",
@@ -6978,7 +7514,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.80",
     "descriptionEn": "The substance surrounding the nucleus inside a cell, involved in protein synthesis, cellular digestion, and energy production.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::decompresses",
@@ -6991,7 +7528,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.153",
     "descriptionEn": "Verb meaning to relieve pressure or compression; Standing Forward Fold is described as decompressing the spine, which increases spinal flexibility.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Deep Front Line (DFL)",
@@ -7004,7 +7542,8 @@ window.VOCAB = [
     "synonyms": "DFL",
     "page": "p.110",
     "descriptionEn": "A myofascial line running from the inner arch of the foot through the inner thigh, pelvic floor, psoas, and diaphragm to the anterior neck and tongue, activated in Plank pose.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Deep rotators",
@@ -7017,7 +7556,8 @@ window.VOCAB = [
     "synonyms": "hip external rotators",
     "page": "p.148",
     "descriptionEn": "Deep hip muscles that externally rotate the thigh; listed among the muscles contracted in Tree pose to stabilize the bent-knee leg.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::degeneration",
@@ -7030,7 +7570,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.91",
     "descriptionEn": "A gradual decline in function, such as the decline of the myocardium that meditation and pranayama help delay.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Deltoids",
@@ -7043,7 +7584,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "The muscle group forming the shoulder.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::deterioration",
@@ -7056,7 +7598,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "Structural weakening, as in osteoporosis, where bones lose mass and deteriorate.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::diagonal",
@@ -7069,7 +7612,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.111",
     "descriptionEn": "Running at an angle across the body, as the Spiral Line wraps diagonally around it.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Diaphragm",
@@ -7082,7 +7626,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.86",
     "descriptionEn": "An umbrella-shaped muscle attached to the sternum, lower ribs, and lumbar vertebrae that assists in inhaling and exhaling.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Diaphragmatic breathing",
@@ -7095,7 +7640,8 @@ window.VOCAB = [
     "synonyms": "belly breathing",
     "page": "p.173",
     "descriptionEn": "Deep breathing that engages the diaphragm and expands the belly; Frog pose is said to encourage this type of breathing, which helps calm the nervous system.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Diastole",
@@ -7108,7 +7654,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.91",
     "descriptionEn": "The relaxation and dilation phase of the heart during the cardiac cycle.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Diffusion",
@@ -7121,7 +7668,8 @@ window.VOCAB = [
     "synonyms": "Gas exchange",
     "page": "p.86",
     "descriptionEn": "The passive process by which oxygen moves from the alveoli into the blood and carbon dioxide moves from the blood into the alveoli.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Disc herniation",
@@ -7134,7 +7682,8 @@ window.VOCAB = [
     "synonyms": "herniated disc",
     "page": "p.177",
     "descriptionEn": "A spinal condition in which a disc's inner material pushes out or ruptures; listed as an acute contraindication for twisting poses such as Vakrasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::disturbance",
@@ -7147,7 +7696,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "A disruption, as when emotional disturbance is linked to hormonal imbalance through the limbic system.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::diverse",
@@ -7160,7 +7710,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "Varied, as in the range of movements from marathon running to sprinting enabled by the different proportions of muscle fiber types.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::dormant",
@@ -7173,7 +7724,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.87",
     "descriptionEn": "Inactive or unused, as in the dormant part of the upper lungs that deep yogic breathing helps activate.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Dorsiflexors",
@@ -7186,7 +7738,8 @@ window.VOCAB = [
     "synonyms": "tibialis anterior",
     "page": "p.162",
     "descriptionEn": "Muscles at the front of the shin that flex the ankle upward toward the shin; stretched in Vajrasana (Thunderbolt pose) when the toes are tucked down.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::down-regulates",
@@ -7199,7 +7752,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.163",
     "descriptionEn": "Verb meaning to calm or reduce the activity of; Child's pose is described as down-regulating the nervous system and relieving back and shoulder tension.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::drive",
@@ -7212,7 +7766,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "A motivational function, alongside instinct, mood, and emotion, regulated by the limbic system.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::DṚṢṬI (gazing point)",
@@ -7225,7 +7780,8 @@ window.VOCAB = [
     "synonyms": "gazing point",
     "page": "p.148",
     "descriptionEn": "A fixed point of visual focus used to aid balance and concentration during a pose, e.g. \"find a steady drishti\" in Tree pose.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "해부생리::elasticity",
@@ -7238,7 +7794,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.154",
     "descriptionEn": "Noun meaning the capacity to stretch and return to shape; Triangle pose's deep stretch of the intercostal muscles is said to increase the elasticity of the diaphragm.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Elastin",
@@ -7251,7 +7808,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "A structural protein secreted by fibroblasts that gives fascia its elasticity.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::elongates",
@@ -7264,7 +7822,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.161",
     "descriptionEn": "Verb meaning to lengthen; Downward Dog is described as elongating the posterior muscle chain and spine.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Epiglottis",
@@ -7277,7 +7836,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.86",
     "descriptionEn": "A cartilage flap that covers the trachea during swallowing to keep food from entering the airway.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Erector spinae",
@@ -7290,7 +7850,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The muscle running along both sides of the spine from the hips to the scapula.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Esophagus",
@@ -7303,7 +7864,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.81",
     "descriptionEn": "The muscular tube that uses peristalsis to push food from the pharynx down to the stomach.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::essentially",
@@ -7316,7 +7878,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.82",
     "descriptionEn": "Basically or in essence, used to state the core of a process in simple terms.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Estrogen",
@@ -7329,7 +7892,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "A gonadal hormone, produced mainly by the ovaries, involved in reproduction and the onset of puberty.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Exocrine",
@@ -7342,7 +7906,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "A gland system that releases secretions through a duct to a specific local target, in contrast to the blood-borne, whole-body action of endocrine glands.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::expel",
@@ -7355,7 +7920,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.87",
     "descriptionEn": "To force out, as kapalbhati expels reserved and residual air lingering in the lungs.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Expiratory reserve volume",
@@ -7368,7 +7934,8 @@ window.VOCAB = [
     "synonyms": "ERV",
     "page": "p.87",
     "descriptionEn": "The additional volume of air, about 1200ml, that can be forcefully exhaled beyond a normal breath.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Extension",
@@ -7381,7 +7948,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "A joint movement that widens the joint angle, the opposite of flexion.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::extensive",
@@ -7394,7 +7962,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.169",
     "descriptionEn": "Adjective meaning large in extent or degree; used in the pregnancy caution for Low Lunge, which advises avoiding core activation and extensive (excessive) belly stretching.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::External oblique",
@@ -7407,7 +7976,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The abdominal muscle running along the side of the rectus abdominis.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::External rotation",
@@ -7420,7 +7990,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.151",
     "descriptionEn": "Rotating a limb, here the arms/shoulders, outward and away from the body's midline; cued in Warrior II as the arms open to shoulder height.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Fallopian tubes",
@@ -7433,7 +8004,8 @@ window.VOCAB = [
     "synonyms": "Oviduct, Uterine tubes",
     "page": "p.81",
     "descriptionEn": "Tubes in the female reproductive system that connect the ovaries to the uterus.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Fascia",
@@ -7446,7 +8018,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "A continuous connective tissue network that surrounds and interpenetrates every structure in the body, providing support, communication, and proprioception.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Fascicle",
@@ -7459,7 +8032,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "A bundle of myofibrils within a muscle fiber.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Femur",
@@ -7472,7 +8046,8 @@ window.VOCAB = [
     "synonyms": "Thigh bone",
     "page": "p.81",
     "descriptionEn": "The thigh bone, part of the lower extremity of the skeletal system.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Fibroblasts",
@@ -7485,7 +8060,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "The key cells within fascia, which secrete collagen and elastin and reorganize fascial structure in response to load, stretch, or compression.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Fibula",
@@ -7498,7 +8074,8 @@ window.VOCAB = [
     "synonyms": "Calf bone",
     "page": "p.81",
     "descriptionEn": "One of the two lower leg bones, part of the lower extremity of the skeletal system.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Flexion",
@@ -7511,7 +8088,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "A joint movement that reduces the joint angle, such as bending the elbow.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Frontal cortex",
@@ -7524,7 +8102,8 @@ window.VOCAB = [
     "synonyms": "prefrontal cortex",
     "page": "p.106",
     "descriptionEn": "The brain region responsible for decision-making, problem-solving, and reasoning, which communicates with the hypothalamus and amygdala.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Galea aponeurotica",
@@ -7537,7 +8116,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "The connective tissue covering the scalp, forming the endpoint of the Superficial Back Line.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Gallbladder",
@@ -7550,7 +8130,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.82",
     "descriptionEn": "The organ that stores and concentrates bile from the liver until it is needed by the small intestine.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Ganglion",
@@ -7563,7 +8144,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.81",
     "descriptionEn": "A cluster of nerve cell bodies located outside the central nervous system.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Gastric juice",
@@ -7576,7 +8158,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.83",
     "descriptionEn": "The digestive fluid secreted in the stomach, containing protease, that helps break down protein.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Gastrocnemius",
@@ -7589,7 +8172,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The main calf muscle, connected to the heel via the Achilles tendon.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Glaucoma",
@@ -7602,7 +8186,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.161",
     "descriptionEn": "An eye disease involving elevated internal eye pressure; listed as a contraindication for head-down inversions such as Downward Dog.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Glucagon",
@@ -7615,7 +8200,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "A pancreatic hormone that raises blood sugar levels.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Glutes",
@@ -7628,7 +8214,8 @@ window.VOCAB = [
     "synonyms": "gluteal muscles",
     "page": "p.148",
     "descriptionEn": "The buttock muscles; listed among the muscles contracted in poses such as Tree pose for hip and leg stability.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Gluteus maximus",
@@ -7641,7 +8228,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.99",
     "descriptionEn": "The largest muscle in the body, part of the gluteal muscle group.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Glycemic index",
@@ -7654,7 +8242,8 @@ window.VOCAB = [
     "synonyms": "GI",
     "page": "p.82",
     "descriptionEn": "A scale from 1 to 100 that ranks foods by how quickly they raise blood glucose, with higher values requiring the pancreas to secrete more insulin.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Gonads",
@@ -7667,7 +8256,8 @@ window.VOCAB = [
     "synonyms": "Sex glands",
     "page": "p.81",
     "descriptionEn": "Reproductive glands, such as the testes and ovaries, that produce reproductive cells and sex hormones.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Grey matter",
@@ -7680,7 +8270,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "Brain tissue made up of nerve cell bodies, responsible for cognition and motor commands.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Groin",
@@ -7693,7 +8284,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.148",
     "descriptionEn": "The area where the thigh meets the pelvis; referenced in Tree pose's instructions as where the lifted foot is placed against the inner thigh.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::hallmark",
@@ -7706,7 +8298,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.185",
     "descriptionEn": "Noun/adjective meaning a defining, characteristic feature; Shoulder stand is described as \"a hallmark inversion\" of the Iyengar and Ashtanga Vinyasa traditions.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Hamstrings",
@@ -7719,7 +8312,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.99",
     "descriptionEn": "A group of three muscles on the back of the thigh.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Hernia",
@@ -7732,7 +8326,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.153",
     "descriptionEn": "A condition in which an organ pushes through a weak spot in the abdominal wall; listed as a contraindication for forward folds such as Padahastasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Herniated disc",
@@ -7745,7 +8340,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.155",
     "descriptionEn": "A spinal disc condition in which the inner disc material bulges or ruptures; the manual states this and other spinal disorders can be corrected by practicing Tadasana (Mountain pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Hinge joint",
@@ -7758,7 +8354,8 @@ window.VOCAB = [
     "synonyms": "Ginglymus",
     "page": "p.94",
     "descriptionEn": "A joint type, such as the knee or elbow, that allows movement in a single plane.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Hip flexors",
@@ -7771,7 +8368,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.149",
     "descriptionEn": "Muscles at the front of the hip that flex the thigh toward the torso; opened and stretched in poses such as Natarajasana (Dancer pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::hollow",
@@ -7784,7 +8382,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.86",
     "descriptionEn": "Empty or air-filled, as in the hollow spaces of the sinuses that lighten the skull and improve voice resonance.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Humerus",
@@ -7797,7 +8396,8 @@ window.VOCAB = [
     "synonyms": "Upper arm bone",
     "page": "p.81",
     "descriptionEn": "The upper arm bone, part of the upper extremity of the skeletal system.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Hyaluronic acid",
@@ -7810,7 +8410,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "A substance that retains water within fascia, essential for fascial glide and health.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Hyperextension",
@@ -7823,7 +8424,8 @@ window.VOCAB = [
     "synonyms": "Overextension",
     "page": "p.123",
     "descriptionEn": "The excessive straightening of a joint beyond its normal range of motion, a particular concern for the knees in standing postures.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Hypertension",
@@ -7836,7 +8438,8 @@ window.VOCAB = [
     "synonyms": "HTN",
     "page": "p.90",
     "descriptionEn": "High blood pressure, occurring when blood is forcefully pushed against artery walls, often due to increased peripheral resistance.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Hypothalamus",
@@ -7849,7 +8452,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "The master regulator of the pituitary gland and of body metabolism and homeostasis, and the link between the endocrine and nervous systems.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Iliopsoas",
@@ -7862,7 +8466,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.99",
     "descriptionEn": "The primary hip flexor, made up of the iliacus and psoas major muscles.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Ilium",
@@ -7875,7 +8480,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.95",
     "descriptionEn": "The upper, wing-shaped part of the pelvis (hip bone).",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::imbalance",
@@ -7888,7 +8494,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "A disruption in hormone levels, linked in the text to emotional disturbance via the limbic system.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Impingement",
@@ -7901,7 +8508,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.150",
     "descriptionEn": "A condition in which shoulder tendons or soft tissue become pinched; listed as a contraindication for Garudasana (Eagle pose)'s arm bind.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::incarnation",
@@ -7914,7 +8522,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.151",
     "descriptionEn": "Noun meaning an embodiment of a deity in physical form; the Warrior poses (Virabhadrasana) are named after Virabhadra, an incarnation of the god Shiva.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::induce",
@@ -7927,7 +8536,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.105",
     "descriptionEn": "To bring about, as when yoga practice induces calmness by reducing stress and regulating the limbic system.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Infraspinatus",
@@ -7940,7 +8550,8 @@ window.VOCAB = [
     "synonyms": "rotator cuff muscle",
     "page": "p.175",
     "descriptionEn": "A rotator-cuff muscle on the back of the shoulder blade; listed among the muscles stretched during the arm-binding action of Gomukhasana (Cow Face pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Inspiratory reserve volume",
@@ -7953,7 +8564,8 @@ window.VOCAB = [
     "synonyms": "IRV",
     "page": "p.87",
     "descriptionEn": "The additional volume of air, up to about 3000ml, that can be inhaled beyond a normal breath.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::instinct",
@@ -7966,7 +8578,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "One of the functions regulated by the limbic system, the brain's emotional center.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Insulin",
@@ -7979,7 +8592,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "A pancreatic hormone that lowers blood sugar levels.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::integrate",
@@ -7992,7 +8606,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.110",
     "descriptionEn": "Myofascia's role in binding the body into a coordinated, functional whole.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::interchangeably",
@@ -8005,7 +8620,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.90",
     "descriptionEn": "Used to mean the same thing, as \"cardiovascular\" and \"circulatory\" are often used interchangeably even though circulatory is the broader term.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::interconnected",
@@ -8018,7 +8634,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.81",
     "descriptionEn": "Linked and dependent on one another, describing how the body's systems are not truly separate but affect each other.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::interconnectedness",
@@ -8031,7 +8648,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.111",
     "descriptionEn": "The yogic and anatomical principle that regions of the body are linked through fascial chains, so that a change in one area affects the whole.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Intercostal muscles",
@@ -8044,7 +8662,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.86",
     "descriptionEn": "Muscles located between the ribs that assist in expanding the rib cage during breathing.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::interfere",
@@ -8057,7 +8676,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "The way endocrine glands interfere with and influence one another's function.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::intermittent",
@@ -8070,7 +8690,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.83",
     "descriptionEn": "Occurring at intervals, as in intermittent fasting, an eating plan that regulates the length of the eating period rather than skipping meals.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Internal oblique",
@@ -8083,7 +8704,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The abdominal muscle lying underneath the external oblique.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Internal rotation",
@@ -8096,7 +8718,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.156",
     "descriptionEn": "Rotating a limb, here the shoulders, inward toward the body's midline; cued in Parsvottanasana (Pyramid pose) when the shoulders internally rotate to bring the palms together behind the back.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::interpenetrate",
@@ -8109,7 +8732,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.110",
     "descriptionEn": "The way fascia surrounds and runs through every structure in the body.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::intertwined",
@@ -8122,7 +8746,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "Woven together, as myofibrils are made up of many intertwined muscle cells (sarcomeres).",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::involuntary",
@@ -8135,7 +8760,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "Not under conscious control, as with smooth muscle movement in internal organs.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Ischium",
@@ -8148,7 +8774,8 @@ window.VOCAB = [
     "synonyms": "Sit bone",
     "page": "p.95",
     "descriptionEn": "The lower, posterior part of the pelvis (hip bone), commonly known as the sit bone.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::isolation",
@@ -8161,7 +8788,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.111",
     "descriptionEn": "The idea that no body part moves independently, since fascial connections mean movement is never confined to a single muscle.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Isometric",
@@ -8174,7 +8802,8 @@ window.VOCAB = [
     "synonyms": "static contraction",
     "page": "p.98",
     "descriptionEn": "A muscle contraction in which the muscle holds tension without changing length or moving the joint, as in holding an asana.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Isotonic",
@@ -8187,7 +8816,8 @@ window.VOCAB = [
     "synonyms": "dynamic contraction",
     "page": "p.98",
     "descriptionEn": "A muscle contraction in which the muscle changes length as it produces movement, as in dynamic yoga practices like Vinyasa.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::IT band",
@@ -8200,7 +8830,8 @@ window.VOCAB = [
     "synonyms": "iliotibial band, IT band",
     "page": "p.110",
     "descriptionEn": "The iliotibial band, a fascial band running down the outer thigh, forming part of the Lateral Line.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Joint stacking",
@@ -8213,7 +8844,8 @@ window.VOCAB = [
     "synonyms": "joint alignment",
     "page": "p.113",
     "descriptionEn": "Aligning the joints vertically so that body weight and gravitational force are transferred efficiently.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::junction",
@@ -8226,7 +8858,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "A point of connection, as a synapse is the junction between two neurons.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Kyphosis",
@@ -8239,7 +8872,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.155",
     "descriptionEn": "Excessive outward, rounded curvature of the upper spine; the manual states this and other spinal disorders can be corrected by practicing Tadasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Kyphotic posture",
@@ -8252,7 +8886,8 @@ window.VOCAB = [
     "synonyms": "hyperkyphosis",
     "page": "p.164",
     "descriptionEn": "A rounded, hunched-forward posture of the upper back often caused by prolonged sitting; Ustrasana (Camel pose), a backbend, is said to counter it.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Larynx",
@@ -8265,7 +8900,8 @@ window.VOCAB = [
     "synonyms": "Voice box",
     "page": "p.81",
     "descriptionEn": "The voice box, located between the pharynx and trachea, where the vocal cords are found.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Lateral Line (LL)",
@@ -8278,7 +8914,8 @@ window.VOCAB = [
     "synonyms": "LL",
     "page": "p.110",
     "descriptionEn": "A myofascial line running from the outer foot and fibula through the outer leg, IT band, obliques, and intercostals to the neck, stretched in Trikonasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Latissimus dorsi",
@@ -8291,7 +8928,8 @@ window.VOCAB = [
     "synonyms": "lats",
     "page": "p.98",
     "descriptionEn": "The large, inverted-triangle-shaped back muscle running from the middle back to the hips.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Latissimus dorsi / erector spinae",
@@ -8304,7 +8942,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.153",
     "descriptionEn": "Back muscles, the broad lat muscle and the spine-lengthening erector muscles, listed among the muscles stretched in Padahastasana (Standing Forward Fold).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Levator scapulae",
@@ -8317,7 +8956,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The muscle connecting the scapula to the neck.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Ligament",
@@ -8330,7 +8970,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "Flexible connective tissue that links bone to bone.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Limbic system",
@@ -8343,7 +8984,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "The brain's emotional center, made up of the amygdala, septal nuclei, and related nerve networks, which governs instincts, mood, emotion, motivation, and drives.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::lingering",
@@ -8356,7 +8998,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.87",
     "descriptionEn": "Remaining or staying in place, as in residual air lingering in the lungs.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Lipase",
@@ -8369,7 +9012,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.83",
     "descriptionEn": "An enzyme, mainly secreted by the pancreas, that breaks down fats.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::liquify",
@@ -8382,7 +9026,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.87",
     "descriptionEn": "To turn into liquid, as vaman dhauti helps liquify phlegm so it can drain from the airway.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::lubricate",
@@ -8395,7 +9040,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.95",
     "descriptionEn": "To reduce friction, as transitioning between asanas helps lubricate the joints and keep them mobile.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Lumbar vertebrae",
@@ -8408,7 +9054,8 @@ window.VOCAB = [
     "synonyms": "Lumbar spine, L-spine",
     "page": "p.86",
     "descriptionEn": "The 5 vertebrae of the lower spine, to which the diaphragm is attached.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Lumbopelvic stability",
@@ -8421,7 +9068,8 @@ window.VOCAB = [
     "synonyms": "core-pelvis stability",
     "page": "p.179",
     "descriptionEn": "Coordinated control and stability of the lower spine (lumbar) and pelvis together; Navasana (Boat pose) is said to train this through core and hip-flexor engagement.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Lymph node",
@@ -8434,7 +9082,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.90",
     "descriptionEn": "A holding and filtering station along the lymphatic vessels that traps toxins and can enlarge when full.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Lymphatic capillaries",
@@ -8447,7 +9096,8 @@ window.VOCAB = [
     "synonyms": "Lymphatic capillary",
     "page": "p.90",
     "descriptionEn": "Tiny vessels that collect lymphatic fluid that has leaked from blood plasma into the body's tissues.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Lymphatic system",
@@ -8460,7 +9110,8 @@ window.VOCAB = [
     "synonyms": "Lymph system",
     "page": "p.90",
     "descriptionEn": "Part of the circulatory system, running parallel to the veins, that collects and filters lymph fluid for immunity before returning it to the bloodstream.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Mechanosensitive",
@@ -8473,7 +9124,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "Describing fibroblasts' ability to respond to mechanical stimuli, such as load, stretch, or compression, by remodeling fascia.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Melatonin",
@@ -8486,7 +9138,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "A hormone secreted by the pineal gland that regulates the sleep-wake cycle.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Meniscus",
@@ -8499,7 +9152,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.95",
     "descriptionEn": "A C-shaped piece of cartilage between the femur and tibia that absorbs pressure and stabilizes the knee joint.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::meridian",
@@ -8512,7 +9166,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.110",
     "descriptionEn": "A continuous fascial pathway connecting distant regions of the body, as mapped in Thomas Myers' Anatomy Trains.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Metabolism",
@@ -8525,7 +9180,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.80",
     "descriptionEn": "The overall chemical activity occurring inside cells, encompassing both anabolism and catabolism, and influenced by hormones.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Midbrain",
@@ -8538,7 +9194,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "Part of the brain stem that controls vision, hearing, and motor control.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Midline",
@@ -8551,7 +9208,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.148",
     "descriptionEn": "The vertical central axis of the body, used as an alignment reference; cued for example as \"press foot and inner leg together to activate midline\" in Tree pose.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::misalignment",
@@ -8564,7 +9222,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.111",
     "descriptionEn": "A problem in body alignment, such as of the neck, that can result from tension carried along a myofascial line.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::mobilizer",
@@ -8577,7 +9236,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.165",
     "descriptionEn": "Noun for something that increases joint movement or range of motion; Cat-Cow (Marjariasana/Bitilasana) is used in modern practice as a warm-up mobilizer for the spine.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::moderate",
@@ -8590,7 +9250,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.83",
     "descriptionEn": "Balanced or measured, as in mitahara, the yogic principle of eating a moderate, healthy diet.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Muscle fiber types (Type I/IIa/IIx)",
@@ -8603,7 +9264,8 @@ window.VOCAB = [
     "synonyms": "slow-twitch/fast-twitch fibers",
     "page": "p.98",
     "descriptionEn": "The three types of skeletal muscle fiber: Type I (slow oxidative, for endurance), Type IIa (fast oxidative-glycolytic, for power and speed), and Type IIx (fast glycolytic, for explosive power).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Muscle spasm",
@@ -8616,7 +9278,8 @@ window.VOCAB = [
     "synonyms": "cramp",
     "page": "p.98",
     "descriptionEn": "An involuntary, forceful, and uncontrollable muscle contraction.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Muscle strain",
@@ -8629,7 +9292,8 @@ window.VOCAB = [
     "synonyms": "muscle tear, pulled muscle",
     "page": "p.98",
     "descriptionEn": "An injury in which muscle fibers are overstretched or damaged from overuse.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Myocardium",
@@ -8642,7 +9306,8 @@ window.VOCAB = [
     "synonyms": "Cardiac muscle",
     "page": "p.91",
     "descriptionEn": "The muscular tissue of the heart, whose efficiency meditation and pranayama help improve and whose degeneration they help delay.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Myofascia",
@@ -8655,7 +9320,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "The fascia surrounding muscles, which forms functional movement lines that transmit force, maintain structural integrity, and integrate the body into a coordinated whole.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Myofibrils",
@@ -8668,7 +9334,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "The thread-like contractile fibers, made up of sarcomeres, that bundle together to form a muscle fascicle.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Neuroglia",
@@ -8681,7 +9348,8 @@ window.VOCAB = [
     "synonyms": "glia cells",
     "page": "p.106",
     "descriptionEn": "Non-neuronal cells that protect and support nerve cells.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Neuron",
@@ -8694,7 +9362,8 @@ window.VOCAB = [
     "synonyms": "nerve cell",
     "page": "p.106",
     "descriptionEn": "The basic unit of communication in the nervous system.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::neutralize",
@@ -8707,7 +9376,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.82",
     "descriptionEn": "To cancel out or counteract, as the pancreas releases bicarbonate to neutralize stomach acid.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Nociceptors",
@@ -8720,7 +9390,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "Sensory receptors within fascia that detect pain.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Obliques",
@@ -8733,7 +9404,8 @@ window.VOCAB = [
     "synonyms": "internal/external obliques",
     "page": "p.177",
     "descriptionEn": "Abdominal side muscles that rotate the trunk; contracted during the twisting action of Vakrasana (seated spinal twist).",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Obliques / QL",
@@ -8746,7 +9418,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.154",
     "descriptionEn": "The oblique abdominal muscles and the quadratus lumborum, a deep low-back muscle; contracted for stability in Trikonasana (Triangle pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Occipital lobe",
@@ -8759,7 +9432,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "The rear lobe of the cerebrum, responsible for vision and color perception.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Osteoarthritis",
@@ -8772,7 +9446,8 @@ window.VOCAB = [
     "synonyms": "OA, Degenerative joint disease",
     "page": "p.94",
     "descriptionEn": "A degenerative joint condition where bones rub against each other because the cartilage between them has worn down.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Osteoplasticity",
@@ -8785,7 +9460,8 @@ window.VOCAB = [
     "synonyms": "Bone plasticity, Bone remodeling",
     "page": "p.94",
     "descriptionEn": "The bone's ability to create new bone cells for the restoration of bone tissue.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Osteoporosis",
@@ -8798,7 +9474,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "A condition in which bones become weak due to low bone mass and structural deterioration.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Pancreatic juice",
@@ -8811,7 +9488,8 @@ window.VOCAB = [
     "synonyms": "Pancreatic secretion",
     "page": "p.83",
     "descriptionEn": "The digestive fluid secreted by the pancreas into the small intestine, containing carbohydrase, protease, and lipase.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Paranasal sinuses",
@@ -8824,7 +9502,8 @@ window.VOCAB = [
     "synonyms": "Sinuses",
     "page": "p.86",
     "descriptionEn": "Four pairs of air-filled cavities in the skull around the nasal cavity that humidify and filter air, regulate temperature, and lighten the skull.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Paraspinals",
@@ -8837,7 +9516,8 @@ window.VOCAB = [
     "synonyms": "paraspinal muscles",
     "page": "p.174",
     "descriptionEn": "Muscles running alongside the spine; passively released together with the low-back fascia in Makarasana (Crocodile pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Parasympathetic nervous system",
@@ -8850,7 +9530,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.127",
     "descriptionEn": "The branch of the nervous system responsible for rest-and-digest responses, which longer, prop-supported postures help activate.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Parathyroid",
@@ -8863,7 +9544,8 @@ window.VOCAB = [
     "synonyms": "Parathyroid gland",
     "page": "p.81",
     "descriptionEn": "An endocrine gland that helps regulate calcium levels in the body.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Parathyroid hormone (PTH)",
@@ -8876,7 +9558,8 @@ window.VOCAB = [
     "synonyms": "PTH",
     "page": "p.104",
     "descriptionEn": "A hormone secreted by the parathyroid gland that regulates blood calcium levels.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Parietal lobe",
@@ -8889,7 +9572,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "The top lobe of the cerebrum, responsible for language and touch.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Patella",
@@ -8902,7 +9586,8 @@ window.VOCAB = [
     "synonyms": "Kneecap",
     "page": "p.81",
     "descriptionEn": "The kneecap, part of the lower extremity of the skeletal system.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::pathology",
@@ -8915,7 +9600,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.173",
     "descriptionEn": "Noun meaning a disease or abnormal condition; used in Frog pose's contraindications to refer to painful knee conditions such as meniscus or ligament flare-ups.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Pectoralis",
@@ -8928,7 +9614,8 @@ window.VOCAB = [
     "synonyms": "pecs",
     "page": "p.98",
     "descriptionEn": "The chest muscle group, made up of the pectoralis major and minor.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Pelvic floor",
@@ -8941,7 +9628,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.157",
     "descriptionEn": "The muscular base of the pelvis; listed among the muscles contracted in Hasta Uttanasana (Raised Arms pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Pelvic tilt",
@@ -8954,7 +9642,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.113",
     "descriptionEn": "A movement of the pelvis into an anterior, posterior, or neutral position, such as the posterior tilt cued in Setu Bandhasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Peripheral nervous system (PNS)",
@@ -8967,7 +9656,8 @@ window.VOCAB = [
     "synonyms": "PNS",
     "page": "p.106",
     "descriptionEn": "The network of nerves branching out from the central nervous system that sends and receives sensory and motor signals to and from the body.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Peripheral resistance",
@@ -8980,7 +9670,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.90",
     "descriptionEn": "The resistance to blood flow created by the elasticity and diameter of the arteries and the viscosity of the blood, which the heart must overcome.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Peristalsis",
@@ -8993,7 +9684,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.82",
     "descriptionEn": "The wave-like muscle contractions that push food through the esophagus and digestive tract.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Pharynx",
@@ -9006,7 +9698,8 @@ window.VOCAB = [
     "synonyms": "Throat",
     "page": "p.81",
     "descriptionEn": "The throat, a passage connecting the nose and mouth to the esophagus and larynx.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Pineal gland",
@@ -9019,7 +9712,8 @@ window.VOCAB = [
     "synonyms": "pineal body",
     "page": "p.104",
     "descriptionEn": "An endocrine gland that secretes melatonin to regulate the sleep-wake cycle.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Pituitary",
@@ -9032,7 +9726,8 @@ window.VOCAB = [
     "synonyms": "Pituitary gland",
     "page": "p.81",
     "descriptionEn": "An endocrine gland that helps regulate internal body functions such as metabolism, growth, and the stress response.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Pivot joint",
@@ -9045,7 +9740,8 @@ window.VOCAB = [
     "synonyms": "Trochoid joint",
     "page": "p.94",
     "descriptionEn": "A joint type, such as between the first and second vertebrae, that allows a single rotational movement.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Plane joint",
@@ -9058,7 +9754,8 @@ window.VOCAB = [
     "synonyms": "Gliding joint",
     "page": "p.94",
     "descriptionEn": "A joint type, such as at the base of the foot, that allows multiple sliding or gliding movements.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Plantar fascia",
@@ -9071,7 +9768,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "The connective tissue on the sole of the foot that forms the starting point of the Superficial Back Line.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Plantar flexors",
@@ -9084,7 +9782,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.151",
     "descriptionEn": "Calf and ankle muscles that point the toes downward; stretched in the back leg of Warrior II (Virabhadrasana II).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Plasma",
@@ -9097,7 +9796,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.90",
     "descriptionEn": "The colorless, mostly water component of blood, making up about 55% of its volume, that carries hormones, nutrients, enzymes, and waste.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Pons",
@@ -9110,7 +9810,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.91",
     "descriptionEn": "A part of the brainstem associated with arousal, whose activity decreases during meditation.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Posterior chain",
@@ -9123,7 +9824,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.149",
     "descriptionEn": "The group of muscles along the back of the body, including hamstrings, glutes, and erector spinae, that work together; strengthened in poses such as Natarajasana (Dancer pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Prefrontal cortex",
@@ -9136,7 +9838,8 @@ window.VOCAB = [
     "synonyms": "PFC",
     "page": "p.91",
     "descriptionEn": "A brain region responsible for attention and higher-order cognitive functions, whose activity increases during meditation.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::prioritize",
@@ -9149,7 +9852,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.153",
     "descriptionEn": "Verb meaning to treat as most important; a tip for Standing Forward Fold instructs practitioners to prioritize the hip hinge and an extended spine before deepening the pose.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Proprioception",
@@ -9162,7 +9866,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "The sense of the body's position and movement, supported by receptors within fascia.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Protease",
@@ -9175,7 +9880,8 @@ window.VOCAB = [
     "synonyms": "Proteinase",
     "page": "p.82",
     "descriptionEn": "An enzyme secreted in gastric juice (and pancreatic juice) that breaks down protein.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Protraction (shoulder blades)",
@@ -9188,7 +9894,8 @@ window.VOCAB = [
     "synonyms": "scapular abduction",
     "page": "p.160",
     "descriptionEn": "The action of spreading the shoulder blades apart, away from the spine; cued in Plank pose as \"press the floor, protract shoulder blades.\"",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Psoas",
@@ -9201,7 +9908,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.157",
     "descriptionEn": "A deep hip-flexor muscle connecting the spine to the femur; listed among the muscles contracted in Hasta Uttanasana (Raised Arms pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Psoas major",
@@ -9214,7 +9922,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "One of the two muscles making up the iliopsoas, running from the lumbar spine to the femur.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Pubis",
@@ -9227,7 +9936,8 @@ window.VOCAB = [
     "synonyms": "Pubic bone",
     "page": "p.95",
     "descriptionEn": "The front part of the pelvis (hip bone).",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Pulmonary artery",
@@ -9240,7 +9950,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.90",
     "descriptionEn": "The blood vessel that carries deoxygenated blood from the heart's right ventricle to the lungs.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Pulmonary circulation",
@@ -9253,7 +9964,8 @@ window.VOCAB = [
     "synonyms": "Lesser circulation",
     "page": "p.90",
     "descriptionEn": "The circuit of blood flow between the heart and the lungs.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Pulmonary veins",
@@ -9266,7 +9978,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.90",
     "descriptionEn": "The blood vessels that carry oxygenated blood from the lungs to the heart's left atrium.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Quadratus lumborum",
@@ -9279,7 +9992,8 @@ window.VOCAB = [
     "synonyms": "QL",
     "page": "p.100",
     "descriptionEn": "A pair of rectangular muscles running from the top of the hips to the lowest ribs.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Quadriceps",
@@ -9292,7 +10006,8 @@ window.VOCAB = [
     "synonyms": "quads",
     "page": "p.99",
     "descriptionEn": "A group of four muscles at the front of the thigh.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::realignment",
@@ -9305,7 +10020,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.95",
     "descriptionEn": "The process of bringing bones back into proper position, an effect asana practice has on the skeleton, particularly the spine.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::recap",
@@ -9318,7 +10034,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.87",
     "descriptionEn": "To briefly summarize, as in reviewing the lung capacity figures already given.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::recoil",
@@ -9331,7 +10048,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.110",
     "descriptionEn": "Fascia's ability to stretch and spring back, contributing to fluid, elastic movement.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::reconditioning",
@@ -9344,7 +10062,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.107",
     "descriptionEn": "The process by which yogic practice modifies the anatomy and physiology of the nervous system to retrain brain function.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Rectus abdominis",
@@ -9357,7 +10076,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The central abdominal muscle, commonly known as the 'six pack.'",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Rectus femoris",
@@ -9370,7 +10090,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The central, largest muscle of the quadriceps group.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::refines",
@@ -9383,7 +10104,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.153",
     "descriptionEn": "Verb meaning to improve or make more precise; Standing Forward Fold is described as refining safe hip-hinge mechanics.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::reinforcing",
@@ -9396,7 +10118,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.107",
     "descriptionEn": "Strengthening, as when meditation reinforces the brain's attentional areas, such as the prefrontal cortex.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::relay",
@@ -9409,7 +10132,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.107",
     "descriptionEn": "To pass signals along, as ganglia relay nerve signals between the brain and nearby organs.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::relieve",
@@ -9422,7 +10146,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.83",
     "descriptionEn": "To ease or reduce, as certain asanas relieve defecation difficulty by increasing heat and stimulating the pelvic region.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::remodel",
@@ -9435,7 +10160,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.110",
     "descriptionEn": "Fascia's tendency to change shape and structure under sustained stress.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::reorganize",
@@ -9448,7 +10174,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.110",
     "descriptionEn": "The way fibroblasts restructure the fascial network in response to mechanical stimuli such as load or stretch.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Residual volume",
@@ -9461,7 +10188,8 @@ window.VOCAB = [
     "synonyms": "RV",
     "page": "p.87",
     "descriptionEn": "The volume of air, about 1200ml, that always remains in the lungs even after maximal exhalation.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::resonance",
@@ -9474,7 +10202,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.86",
     "descriptionEn": "The amplification or quality of sound, which the hollow spaces of the sinuses help improve for the voice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::restoration",
@@ -9487,7 +10216,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "The rebuilding of bone tissue, made possible by the bone's osteoplasticity.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::restorative",
@@ -9500,7 +10230,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.163",
     "descriptionEn": "Adjective describing a pose meant to rest and recover the body and nervous system; Balasana (Child's pose) is classified as a restorative pose.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Retraction (shoulder blades)",
@@ -9513,7 +10244,8 @@ window.VOCAB = [
     "synonyms": "scapular adduction",
     "page": "p.165",
     "descriptionEn": "The action of drawing the shoulder blades together toward the spine; cued during the Cow portion of Cat-Cow as \"shoulder blades retract.\"",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Rhomboid",
@@ -9526,7 +10258,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The rhomboid minor and major muscles, located between the shoulder blades.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Rhomboids",
@@ -9539,7 +10272,8 @@ window.VOCAB = [
     "synonyms": "rhomboid major/minor",
     "page": "p.180",
     "descriptionEn": "Upper-back muscles between the shoulder blades; contracted to draw the shoulder blades together in Matsyasana (Fish pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::rhythmic",
@@ -9552,7 +10286,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.99",
     "descriptionEn": "Regular and repeating, as in the diaphragm movements of pranayama that stimulate the heart and lungs.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Rotator cuff",
@@ -9565,7 +10300,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.150",
     "descriptionEn": "The group of muscles and tendons that stabilize the shoulder joint; activated in Garudasana (Eagle pose) during the arm wrap.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Sacral",
@@ -9578,7 +10314,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.95",
     "descriptionEn": "The section of the spine made up of 5 fused, immovable vertebrae between the lumbar spine and coccyx.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Sacral ganglion",
@@ -9591,7 +10328,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.83",
     "descriptionEn": "A cluster of nerve cell bodies in the sacral region of the spine, whose blood supply and tone back-bending asanas help restore.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Sacroiliac (SI)",
@@ -9604,7 +10342,8 @@ window.VOCAB = [
     "synonyms": "SI joint",
     "page": "p.171",
     "descriptionEn": "The joint connecting the sacrum and pelvis; pain in this joint is listed as a contraindication for backbends such as Bhujangasana (Cobra pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Sacrotuberous ligament",
@@ -9617,7 +10356,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.109",
     "descriptionEn": "A ligament connecting the sacrum and sit bone, part of the Superficial Back Line linking the hamstrings and erector spinae.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Sacrum",
@@ -9630,7 +10370,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.95",
     "descriptionEn": "The fused sacral vertebrae that form the base of the spine and part of the pelvis.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Saddle joint",
@@ -9643,7 +10384,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "A joint type, such as at the base of the thumb, that allows motion in two planes but no rotation.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Sagittal plane",
@@ -9656,7 +10398,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.113",
     "descriptionEn": "The plane dividing the body into left and right halves, in which forward and backward movements such as Uttanasana occur.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Sarcomere",
@@ -9669,7 +10412,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "The contractile unit within a myofibril; sarcomeres draw together when a muscle contracts and separate when it stretches.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Scapula",
@@ -9682,7 +10426,8 @@ window.VOCAB = [
     "synonyms": "Shoulder blade",
     "page": "p.81",
     "descriptionEn": "The shoulder blade, part of the upper extremity of the skeletal system.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Scapular stabilizers",
@@ -9695,7 +10440,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.154",
     "descriptionEn": "Muscles that stabilize the shoulder blade against the ribcage, including the deltoids; contracted in Trikonasana (Triangle pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Sciatica",
@@ -9708,7 +10454,8 @@ window.VOCAB = [
     "synonyms": "sciatic nerve pain",
     "page": "p.172",
     "descriptionEn": "Pain radiating along the sciatic nerve, typically from the low back down the leg; listed as a serious contraindication for deep backbends such as Dhanurasana (Bow pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Scoliosis",
@@ -9721,7 +10468,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.95",
     "descriptionEn": "A condition in which the spine curves to one side.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Semimembranosus",
@@ -9734,7 +10482,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "One of the three hamstring muscles, on the back of the thigh.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Semitendinosus",
@@ -9747,7 +10496,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "One of the three hamstring muscles, on the back of the thigh.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Septal nuclei",
@@ -9760,7 +10510,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "The pleasure center within the limbic system.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Serratus / lower traps",
@@ -9773,7 +10524,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.152",
     "descriptionEn": "Shoulder-blade stabilizing muscles, the serratus anterior and lower trapezius; contracted in Virabhadrasana I (Warrior I) to support the lifted arms.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Serratus anterior",
@@ -9786,7 +10538,8 @@ window.VOCAB = [
     "synonyms": "boxer's muscle",
     "page": "p.100",
     "descriptionEn": "The muscle covering both sides of the ribcage, sometimes called the 'boxer's muscle.'",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::SI joint",
@@ -9799,7 +10552,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.159",
     "descriptionEn": "The sacroiliac joint connecting the sacrum and pelvis; pain here is a contraindication for the backward bend in Ashwa Sanchalanasana (Equestrian pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Soleus",
@@ -9812,7 +10566,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "A calf muscle beneath the gastrocnemius that supports it.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Somatic nervous system (SNS)",
@@ -9825,7 +10580,8 @@ window.VOCAB = [
     "synonyms": "SNS",
     "page": "p.106",
     "descriptionEn": "The voluntary branch of the peripheral nervous system, responsible for conscious movement and sensation.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::soothes",
@@ -9838,7 +10594,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.174",
     "descriptionEn": "Verb meaning to calm or relieve; Makarasana (Crocodile pose) is described as soothing back fatigue.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Spermatic cord",
@@ -9851,7 +10608,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.81",
     "descriptionEn": "The structure that encases the vas deferens, blood vessels, and nerves in the male reproductive system.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Spinal extensors",
@@ -9864,7 +10622,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.152",
     "descriptionEn": "Muscles along the back that extend and straighten the spine; contracted in Virabhadrasana I (Warrior I) to lift the chest.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Spinal segmentation",
@@ -9877,7 +10636,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.113",
     "descriptionEn": "The ability to move individual vertebrae of the spine sequentially, as in Cat-Cow.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Spiral Line (SL)",
@@ -9890,7 +10650,8 @@ window.VOCAB = [
     "synonyms": "SL",
     "page": "p.110",
     "descriptionEn": "A myofascial line that wraps diagonally around the body, including the rhomboids, obliques, and outer thighs, engaged in Parivrtta Trikonasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::splaying",
@@ -9903,7 +10664,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.182",
     "descriptionEn": "Verb meaning to spread outward in an uncontrolled way; a Bridge pose tip cautions against letting the knees splay outward.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Spondylolisthesis",
@@ -9916,7 +10678,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.170",
     "descriptionEn": "A condition in which a vertebra slips forward over the one below it; listed as a contraindication for extension-heavy poses such as Ashtanga Namaskar.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Sternum",
@@ -9929,7 +10692,8 @@ window.VOCAB = [
     "synonyms": "Breastbone",
     "page": "p.86",
     "descriptionEn": "The breastbone, part of the rib cage to which the diaphragm and ribs are attached.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::strain",
@@ -9942,7 +10706,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.82",
     "descriptionEn": "Excess burden placed on the body, such as the extra strain on the pancreas from frequently eating high-glycemic foods.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Superficial Back Line (SBL)",
@@ -9955,7 +10720,8 @@ window.VOCAB = [
     "synonyms": "SBL",
     "page": "p.109",
     "descriptionEn": "A myofascial line running from the sole of the foot through the calves, hamstrings, sacrotuberous ligament, and erector spinae to the scalp, stretched in Uttanasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Superficial Front Line (SFL)",
@@ -9968,7 +10734,8 @@ window.VOCAB = [
     "synonyms": "SFL",
     "page": "p.110",
     "descriptionEn": "A myofascial line running from the top of the toes through the shin, quadriceps, rectus abdominis, and sternum to the neck and scalp, activated in Setu Bandhasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::susceptible",
@@ -9981,7 +10748,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.95",
     "descriptionEn": "Prone or vulnerable to something, as ageing knees with reduced synovial fluid become more susceptible to injury.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Sympathetic nervous system",
@@ -9994,7 +10762,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.127",
     "descriptionEn": "The branch of the nervous system responsible for the fight-or-flight stress response, contrasted with the parasympathetic system that restorative practice and props help activate.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Synapse",
@@ -10007,7 +10776,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "The junction between two neurons where signals pass from one to the next.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Synovial cavity",
@@ -10020,7 +10790,8 @@ window.VOCAB = [
     "synonyms": "Joint cavity",
     "page": "p.94",
     "descriptionEn": "The fluid-filled space within a synovial joint where the cartilage-covered ends of two bones meet without touching.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Synovial fluid",
@@ -10033,7 +10804,8 @@ window.VOCAB = [
     "synonyms": "Joint fluid",
     "page": "p.94",
     "descriptionEn": "The liquid that fills the synovial cavity and lubricates the joint.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Synovial joint",
@@ -10046,7 +10818,8 @@ window.VOCAB = [
     "synonyms": "Diarthrosis",
     "page": "p.94",
     "descriptionEn": "A joint made up of a synovial membrane and synovial cavity at the articulating part of a bone.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Systemic circulation",
@@ -10059,7 +10832,8 @@ window.VOCAB = [
     "synonyms": "Greater circulation",
     "page": "p.90",
     "descriptionEn": "The circuit of blood flow between the heart and the cells of the rest of the body.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Systole",
@@ -10072,7 +10846,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.91",
     "descriptionEn": "The contraction phase of the heart during the cardiac cycle.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Temporal lobe",
@@ -10085,7 +10860,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "The side lobe of the cerebrum, responsible for hearing, learning, and feeling, and containing the amygdala.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Tendinopathy",
@@ -10098,7 +10874,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.156",
     "descriptionEn": "Degeneration or injury of a tendon; hamstring tendinopathy is listed as a contraindication for Parsvottanasana (Pyramid pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Tendon",
@@ -10111,7 +10888,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.94",
     "descriptionEn": "Inflexible connective tissue that links muscle to bone.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Tensor fascia lata",
@@ -10124,7 +10902,8 @@ window.VOCAB = [
     "synonyms": "TFL",
     "page": "p.100",
     "descriptionEn": "A muscle on the outer side of the thigh that acts as part of the hip abductor group.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Testosterone",
@@ -10137,7 +10916,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "A gonadal hormone, produced mainly by the testes, involved in reproduction and the onset of puberty.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::TFL",
@@ -10150,7 +10930,8 @@ window.VOCAB = [
     "synonyms": "tensor fasciae latae",
     "page": "p.168",
     "descriptionEn": "The tensor fasciae latae, a hip muscle on the outer thigh that flexes and rotates the hip; stretched together with the hip flexors and rectus femoris in Kapotasana (Pigeon pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "해부생리::Thoracic cage",
@@ -10163,7 +10944,8 @@ window.VOCAB = [
     "synonyms": "Rib cage",
     "page": "p.86",
     "descriptionEn": "The rib cage, the bony structure that protects the chest organs and expands to allow breathing.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Thoracolumbar fascia",
@@ -10176,7 +10958,8 @@ window.VOCAB = [
     "synonyms": "lumbodorsal fascia",
     "page": "p.163",
     "descriptionEn": "A broad band of connective tissue spanning the low back and pelvis; stretched together with the posterior hip line in Balasana (Child's pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Thymosin",
@@ -10189,7 +10972,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.104",
     "descriptionEn": "A hormone secreted by the thymus that supports immune function and slows in production after age 20.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Thymus",
@@ -10202,7 +10986,8 @@ window.VOCAB = [
     "synonyms": "Thymus gland",
     "page": "p.81",
     "descriptionEn": "An endocrine gland involved in activating immune function.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Thyroid",
@@ -10215,7 +11000,8 @@ window.VOCAB = [
     "synonyms": "Thyroid gland",
     "page": "p.81",
     "descriptionEn": "An endocrine gland that helps regulate the body's internal functions, such as metabolism.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Thyroxin",
@@ -10228,7 +11014,8 @@ window.VOCAB = [
     "synonyms": "T4",
     "page": "p.104",
     "descriptionEn": "A thyroid hormone that regulates metabolic balance, cell creation, tissue repair, and gland activation.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Tibia",
@@ -10241,7 +11028,8 @@ window.VOCAB = [
     "synonyms": "Shin bone",
     "page": "p.81",
     "descriptionEn": "The shin bone, part of the lower extremity of the skeletal system.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::Tibialis anterior",
@@ -10254,7 +11042,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The muscle covering the front of the shin bone (tibia).",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Tidal volume",
@@ -10267,7 +11056,8 @@ window.VOCAB = [
     "synonyms": "TV",
     "page": "p.87",
     "descriptionEn": "The volume of air, about 500ml, that is inhaled and exhaled during each normal breath.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::torque",
@@ -10280,7 +11070,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.168",
     "descriptionEn": "Noun meaning a twisting or rotational force; a Pigeon pose tip cautions against knee torque, i.e. twisting strain on the front knee.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Total lung capacity",
@@ -10293,7 +11084,8 @@ window.VOCAB = [
     "synonyms": "TLC",
     "page": "p.87",
     "descriptionEn": "The maximum volume of air the lungs can hold, about 6000ml (6 liters) on average in adult males.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Trachea",
@@ -10306,7 +11098,8 @@ window.VOCAB = [
     "synonyms": "Windpipe",
     "page": "p.81",
     "descriptionEn": "The windpipe, the airway connecting the larynx to the bronchi.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Transverse abdominis",
@@ -10319,7 +11112,8 @@ window.VOCAB = [
     "synonyms": "transversus abdominis",
     "page": "p.177",
     "descriptionEn": "The deepest layer of abdominal muscle; contracted together with the obliques to stabilize the core during the twist in Vakrasana.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Transverse plane",
@@ -10332,7 +11126,8 @@ window.VOCAB = [
     "synonyms": "horizontal plane",
     "page": "p.113",
     "descriptionEn": "The plane dividing the body into upper and lower halves, in which rotational movements such as Parivrtta Trikonasana occur.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Transversus abdominis",
@@ -10345,7 +11140,8 @@ window.VOCAB = [
     "synonyms": "TVA",
     "page": "p.100",
     "descriptionEn": "The deepest layer of abdominal muscle, lying beneath the rectus abdominis, that stabilizes the core.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Trapezius",
@@ -10358,7 +11154,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "The diamond-shaped back muscle linking the shoulders and neck to the middle back.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Triceps brachii",
@@ -10371,7 +11168,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The muscle on the back of the upper arm.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Ulna",
@@ -10384,7 +11182,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.81",
     "descriptionEn": "One of the two forearm bones, part of the upper extremity of the skeletal system.",
-    "importance": "core"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::undergone",
@@ -10397,7 +11196,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.181",
     "descriptionEn": "Verb (past participle of \"undergo\") meaning to have experienced or been through something, such as surgery; used in Savasana's contraindications for those who have recently undergone abdominal surgery.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::unloads",
@@ -10410,7 +11210,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.174",
     "descriptionEn": "Verb meaning to remove weight or pressure from; Makarasana (Crocodile pose) is described as unloading (relieving pressure on) the lumbar spine.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Ureter",
@@ -10423,7 +11224,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.81",
     "descriptionEn": "The tube that carries urine from the kidney to the bladder.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Urethra",
@@ -10436,7 +11238,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.81",
     "descriptionEn": "The tube through which urine exits the body from the bladder.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Vagus nerve",
@@ -10449,7 +11252,8 @@ window.VOCAB = [
     "synonyms": "CN X (Cranial nerve X)",
     "page": "p.83",
     "descriptionEn": "The main nerve of the parasympathetic nervous system, which regulates functions such as digestion and mucus secretion in the airway.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Vas deferens",
@@ -10462,7 +11266,8 @@ window.VOCAB = [
     "synonyms": "Ductus deferens",
     "page": "p.81",
     "descriptionEn": "The duct that carries sperm from the testes, part of the male reproductive system.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Vastus (medialis/lateralis/intermedius)",
@@ -10475,7 +11280,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.100",
     "descriptionEn": "The three quadriceps muscles, aside from the rectus femoris, forming its medial, lateral, and intermediate portions.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Venous/lymph return",
@@ -10488,7 +11294,8 @@ window.VOCAB = [
     "synonyms": "lymphatic drainage",
     "page": "p.185",
     "descriptionEn": "The flow of venous blood and lymph fluid back toward the heart; aided in Sarvangasana (Shoulder stand) because the legs are raised above heart level.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Ventricle",
@@ -10501,7 +11308,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.90",
     "descriptionEn": "One of the heart's two lower chambers; when the ventricles contract, the atria dilate, and vice versa.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::Vertebral column",
@@ -10514,7 +11322,8 @@ window.VOCAB = [
     "synonyms": "Spine, Spinal column",
     "page": "p.81",
     "descriptionEn": "The spine, made up of 33 vertebrae, forming part of the skeletal system.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::Vertigo",
@@ -10527,7 +11336,8 @@ window.VOCAB = [
     "synonyms": "dizziness",
     "page": "p.161",
     "descriptionEn": "A sensation of dizziness or spinning; listed as a caution against holding inversions such as Downward Dog for a long duration.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "english"
   },
   {
     "id": "해부생리::visceral",
@@ -10540,7 +11350,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.173",
     "descriptionEn": "Adjective relating to the internal organs; Frog pose is said to give the internal organs a gentle \"visceral massage\" that supports digestion.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "해부생리::Visceral massage",
@@ -10553,7 +11364,8 @@ window.VOCAB = [
     "synonyms": "organ massage",
     "page": "p.173",
     "descriptionEn": "The gentle compression effect on the internal organs produced by certain poses, such as Frog pose, which is said to support digestion and relieve gas and bloating.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "해부생리::viscosity",
@@ -10566,7 +11378,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.90",
     "descriptionEn": "The thickness of the blood, which contributes to the peripheral resistance against blood flow.",
-    "importance": "reference"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::vital",
@@ -10579,7 +11392,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.167",
     "descriptionEn": "Adjective meaning essential for life; Sirsasana (Headstand) is said to bring the best blood circulation throughout the body, especially to the vital organs.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::voluntary",
@@ -10592,7 +11406,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.98",
     "descriptionEn": "Under conscious control, as with skeletal muscle movement, coordinated by the cerebellum.",
-    "importance": "core"
+    "importance": "core",
+    "kind": "english"
   },
   {
     "id": "해부생리::White matter",
@@ -10605,7 +11420,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.106",
     "descriptionEn": "Brain tissue made up of bundles of axons that helps the body process and transmit nerve signals.",
-    "importance": "important"
+    "importance": "core",
+    "kind": "phrase"
   },
   {
     "id": "큐::\"push the floor away\"",
@@ -10618,7 +11434,8 @@ window.VOCAB = [
     "synonyms": "Push the mat away",
     "page": "p.160",
     "descriptionEn": "A cue instructing practitioners to actively press the hands into the floor in Plank pose, which engages the shoulders and keeps the ribs from sagging.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::broaden collarbones (cue)",
@@ -10631,7 +11448,8 @@ window.VOCAB = [
     "synonyms": "open the chest (cue)",
     "page": "p.172",
     "descriptionEn": "A cue instructing practitioners to widen and open the collarbones and chest; used in Dhanurasana (Bow pose) while kicking the feet up and lifting the chest into the backbend.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::hip hinge (cue)",
@@ -10644,7 +11462,8 @@ window.VOCAB = [
     "synonyms": "hip fold",
     "page": "p.176",
     "descriptionEn": "A cue/movement pattern of folding forward from the hip joints while keeping the spine long; prioritized in Paschimottanasana (Seated Forward Bend).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::hip hinge / hinge (큐 동사)",
@@ -10657,7 +11476,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.153",
     "descriptionEn": "A cue verb describing the action of folding the torso forward by bending at the hip joints while keeping the spine extended, e.g. \"hinge from hips\" in Standing Forward Fold.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::lengthen (큐 동사)",
@@ -10670,7 +11490,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.149",
     "descriptionEn": "A cue verb instructing a body part to be actively stretched or extended, e.g. \"lengthen tail\" while balancing in the final pose of Natarajasana (Dancer pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::posterior pelvic tilt",
@@ -10683,7 +11504,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.159",
     "descriptionEn": "A cue describing tucking the tailbone under, rotating the pelvis backward; used in Ashwa Sanchalanasana (Equestrian pose) to protect the low back.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::reach (큐 동사)",
@@ -10696,7 +11518,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.148",
     "descriptionEn": "A cue verb instructing a body part to extend outward or upward with intention, e.g. \"reach long through crown\" in Tree pose.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::root (큐 동사)",
@@ -10709,7 +11532,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.151",
     "descriptionEn": "A cue verb instructing a body part to press firmly and stably into the mat or floor, e.g. rooting the back heel in Warrior II.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::square (큐 동사)",
@@ -10722,7 +11546,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.152",
     "descriptionEn": "A cue verb instructing the hips or pelvis to be aligned evenly toward one direction, e.g. \"square your hips to close pelvis\" in Warrior I.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::stack (큐 동사)",
@@ -10735,7 +11560,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.155",
     "descriptionEn": "A cue verb instructing body segments to be aligned vertically on top of one another, e.g. \"ribs stacked over pelvis\" in Tadasana (Mountain pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::track (큐 동사)",
@@ -10748,7 +11574,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.151",
     "descriptionEn": "A cue verb instructing a joint, here the knee, to stay aligned toward a reference point, e.g. \"track 2nd toe\" in Warrior II.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::tuck (큐 동사)",
@@ -10761,7 +11588,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.148",
     "descriptionEn": "A cue verb instructing a body part, typically the tailbone, to be drawn inward or downward, e.g. \"tailbone tucked in\" for pelvic alignment in Tree pose.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "큐::walk shoulders under (cue)",
@@ -10774,7 +11602,8 @@ window.VOCAB = [
     "synonyms": "shoulders under your chest",
     "page": "p.182",
     "descriptionEn": "A cue instructing practitioners to roll and walk the shoulders underneath the body to clear space for clasped hands, used in Setu Bandha Sarvangasana (Bridge pose).",
-    "importance": "important"
+    "importance": "important",
+    "kind": "phrase"
   },
   {
     "id": "티칭::abstract",
@@ -10787,7 +11616,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.118",
     "descriptionEn": "Conceptual or non-specific rather than concrete, describing a type of vague language cited as a common mistake in verbal cueing.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::accommodating",
@@ -10800,7 +11630,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.125",
     "descriptionEn": "Adjusting a class to fit the varied needs and abilities of different students, as in a general class designed to accommodate a mixed-level group.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::accountability",
@@ -10813,7 +11644,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.129",
     "descriptionEn": "Taking responsibility for one's actions and conduct as a teacher, reinforced through self-reflection and clear policies for reporting misconduct.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::acoustics",
@@ -10826,7 +11658,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.117",
     "descriptionEn": "The sound qualities of a room, which a teacher should account for when adjusting vocal volume and projection.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Active vs. Passive Language",
@@ -10839,7 +11672,8 @@ window.VOCAB = [
     "synonyms": "Direct/indirect language",
     "page": "p.118",
     "descriptionEn": "A verbal cueing principle contrasting direct, action-oriented phrasing with indirect, passive phrasing to make instructions clearer and more empowering.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::aesthetics",
@@ -10852,7 +11686,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.120",
     "descriptionEn": "The external visual appearance of a pose, which should be treated as secondary to functional alignment, joint integrity, and breath.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Alignment Cues",
@@ -10865,7 +11700,8 @@ window.VOCAB = [
     "synonyms": "Alignment cue",
     "page": "p.118",
     "descriptionEn": "A type of verbal cue that promotes safe positioning of the joints.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::Alignment Refinement",
@@ -10878,7 +11714,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.119",
     "descriptionEn": "A type of physical adjustment consisting of gentle, hands-on corrections that improve a student's form.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::anchor",
@@ -10891,7 +11728,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.125",
     "descriptionEn": "To settle and stabilize the mind's awareness, as through closing pranayama and meditation that anchor awareness and settle the nervous system at the end of class.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Anchor (cue verb)",
@@ -10904,7 +11742,8 @@ window.VOCAB = [
     "synonyms": "Centering, Grounding",
     "page": "p.125",
     "descriptionEn": "To close a class with pranayama and meditation that stabilizes the student's awareness and calms the nervous system.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::autonomy",
@@ -10917,7 +11756,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.123",
     "descriptionEn": "A student's capacity for self-trust and independent body awareness, which teachers should foster rather than pushing students toward perfection.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::BHAVA",
@@ -10930,7 +11770,8 @@ window.VOCAB = [
     "synonyms": "Tone, Emotional inflection",
     "page": "p.117",
     "descriptionEn": "The tone and emotional quality of a teacher's voice, adjusted in pitch and vocal energy to match the dynamics of the practice.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "티칭::compassionate",
@@ -10943,7 +11784,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.120",
     "descriptionEn": "Showing empathy and care, the quality a teacher brings when observing students as a neutral, compassionate witness rather than a judge.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::compelling",
@@ -10956,7 +11798,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.117",
     "descriptionEn": "Engaging and effective, describing the quality that instructions should have even while staying concise and free of unnecessary wordiness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Consent-Based Adjustments",
@@ -10969,7 +11812,8 @@ window.VOCAB = [
     "synonyms": "Consent touch",
     "page": "p.119",
     "descriptionEn": "The principle that hands-on physical adjustments should be given only after obtaining a student's permission.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::Contraindications",
@@ -10982,7 +11826,8 @@ window.VOCAB = [
     "synonyms": "Precautions",
     "page": "p.122",
     "descriptionEn": "Health conditions or physical limitations, such as back issues, pregnancy, or high blood pressure, that require certain poses to be modified or avoided to prevent injury.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Counterposes",
@@ -10995,7 +11840,8 @@ window.VOCAB = [
     "synonyms": "Balancing pose",
     "page": "p.122",
     "descriptionEn": "Complementary poses used to rebalance the body after strong postures, such as pairing backbends with forward bends to prevent muscular fatigue and joint compression.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::customary",
@@ -11008,7 +11854,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.124",
     "descriptionEn": "Following established convention, as in the customary practice of linking warm-up to pose-holding with a few rounds of traditional sun salutations.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::dictate",
@@ -11021,7 +11868,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.121",
     "descriptionEn": "To command or impose rigidly, an approach teachers should avoid in favor of guiding students through alignment principles rather than fixed rules.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::differentiate",
@@ -11034,7 +11882,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.122",
     "descriptionEn": "To help students tell apart a healthy, productive challenge from harmful strain, in order to prevent injury.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Directional Adjustments",
@@ -11047,7 +11896,8 @@ window.VOCAB = [
     "synonyms": "Directional adjustment",
     "page": "p.119",
     "descriptionEn": "A type of physical adjustment that indicates the direction a movement should go.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::discern",
@@ -11060,7 +11910,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.121",
     "descriptionEn": "To distinguish, as in teaching students to discern between uncomfortable sensation and beneficial sensation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Do This / So That (cue)",
@@ -11073,7 +11924,8 @@ window.VOCAB = [
     "synonyms": "Purpose cue",
     "page": "p.118",
     "descriptionEn": "A cueing structure that pairs an instruction with its purpose, such as 'reach the chest forward to distribute the backbend equally along the entire spine.'",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::Efficacy",
@@ -11086,7 +11938,8 @@ window.VOCAB = [
     "synonyms": "Effectiveness",
     "page": "p.130",
     "descriptionEn": "Teaching with clarity, purpose, and impact so that classes help students develop strength, flexibility, balance, and self-awareness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::entanglements",
@@ -11099,7 +11952,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.128",
     "descriptionEn": "Overly involved personal or professional relationships with students that create conflicts of interest and should be avoided to maintain professional boundaries.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::essence",
@@ -11112,7 +11966,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.130",
     "descriptionEn": "The core, defining nature of a practice, such as Hatha Yoga, which should be respected and kept central even when incorporating outside knowledge.",
-    "importance": "core"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::etiquette",
@@ -11125,7 +11980,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.128",
     "descriptionEn": "Proper conduct expected of a student, including punctuality, cleanliness, and respect for the shared practice space.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::evoke",
@@ -11138,7 +11994,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.123",
     "descriptionEn": "To bring forth or trigger, as certain poses may evoke strong emotional responses that a teacher should recognize without acting as a therapist.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::experiential",
@@ -11151,7 +12008,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.120",
     "descriptionEn": "Relating to direct, felt experience rather than external form, one of the two dimensions, along with structural, that make up alignment.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::exploit",
@@ -11164,7 +12022,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.129",
     "descriptionEn": "To take unfair advantage of one's position, such as a teacher exploiting authority through romantic or financial involvement with a student, which is an ethical violation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::favoritism",
@@ -11177,7 +12036,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.129",
     "descriptionEn": "Showing unequal preference toward certain students, which teachers must prevent by treating all students with equal respect and attention.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::forceful",
@@ -11190,7 +12050,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.122",
     "descriptionEn": "Using excessive physical force in a hands-on adjustment, which should be avoided in favor of guiding students with verbal cues first.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::fostering",
@@ -11203,7 +12064,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.130",
     "descriptionEn": "Actively nurturing and encouraging, as in fostering curiosity and joy to keep students motivated and inspired.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Ground yourself",
@@ -11216,7 +12078,8 @@ window.VOCAB = [
     "synonyms": "Centering, Grounding",
     "page": "p.116",
     "descriptionEn": "To take a few moments to feel and breathe before class begins, since the teacher's own energy influences the atmosphere of the room.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::habitual",
@@ -11229,7 +12092,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.121",
     "descriptionEn": "Relating to an ingrained, unconscious pattern, such as a student habitually relying on stronger or more flexible body areas instead of the muscles or joints a pose intends to engage.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::harmonious",
@@ -11242,7 +12106,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.121",
     "descriptionEn": "Working together in balance, describing the well-coordinated relationship among bones, muscles, and fascia that results from optimized alignment.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Holding space",
@@ -11255,7 +12120,8 @@ window.VOCAB = [
     "synonyms": "Container holding, Sacred space",
     "page": "p.116",
     "descriptionEn": "The teacher's role of creating and protecting a steady, sacred environment where students can cultivate awareness, discipline, and inner stillness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::hypnotic",
@@ -11268,7 +12134,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.117",
     "descriptionEn": "Sounding trance-like or overly lulling, a vocal quality teachers should avoid in favor of a natural, engaging tone.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Idealization",
@@ -11281,7 +12148,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.129",
     "descriptionEn": "The tendency of students to project authority, wisdom, or healing power onto their teacher, a dynamic teachers should recognize without reinforcing it.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::If / Then (cue)",
@@ -11294,7 +12162,8 @@ window.VOCAB = [
     "synonyms": "Conditional cue",
     "page": "p.118",
     "descriptionEn": "A cueing structure that helps students understand cause and effect by linking a condition to a response, such as 'if your breath gets shallow, then place your hand on a block to create more space.'",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::imitation",
@@ -11307,7 +12176,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.130",
     "descriptionEn": "Copying the style of one's own teachers, a natural early-stage learning tool on the path to developing a personal teaching style.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::imposing",
@@ -11320,7 +12190,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.121",
     "descriptionEn": "Forcing something upon a student, such as imposing corrections rather than guiding them to explore alignment through their own self-awareness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::inclusivity",
@@ -11333,7 +12204,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.116",
     "descriptionEn": "Using language that respects and welcomes students of all levels and body types.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Inquiry-based cues",
@@ -11346,7 +12218,8 @@ window.VOCAB = [
     "synonyms": "Inquiry cue",
     "page": "p.121",
     "descriptionEn": "Cues framed as questions or prompts for self-exploration rather than direct commands, inviting students to investigate their own experience.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::inquisitive",
@@ -11359,7 +12232,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.120",
     "descriptionEn": "Curious and eager to explore, the attitude a teacher should bring to observing the body as a neutral, compassionate witness rather than aiming for a fixed ideal.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::integral",
@@ -11372,7 +12246,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.131",
     "descriptionEn": "Essential or fundamental, describing how joy and devotion (bhakti) are integral aspects of traditional practice alongside discipline and mindfulness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::integrity",
@@ -11385,7 +12260,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.120",
     "descriptionEn": "The soundness and proper functioning of a structure, such as joint integrity, which should be prioritized over external appearance.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::intonation",
@@ -11398,7 +12274,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.117",
     "descriptionEn": "The rise and fall of pitch in the voice, adjusted along with vocal energy to match the dynamics of the practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::introspection",
@@ -11411,7 +12288,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.124",
     "descriptionEn": "Inward reflection and self-examination, which seated poses encourage in preparation for deeper breathwork and meditation.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::intuitively",
@@ -11424,7 +12302,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.120",
     "descriptionEn": "Guided by instinct and inner sense rather than analysis, describing how students should be encouraged to explore movement and refine their own awareness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::LAYA",
@@ -11437,7 +12316,8 @@ window.VOCAB = [
     "synonyms": "Cadence, Rhythm",
     "page": "p.117",
     "descriptionEn": "The cadence and rhythm of a teacher's voice, kept steady and natural rather than rushed, sing-songy, or monotone.",
-    "importance": "important"
+    "importance": "important",
+    "kind": "sanskrit"
   },
   {
     "id": "티칭::Left-brain vs. Right-brain instruction",
@@ -11450,7 +12330,8 @@ window.VOCAB = [
     "synonyms": "Analytical/experiential cueing",
     "page": "p.119",
     "descriptionEn": "A distinction between logical, technical instruction, useful for learning new concepts, and sensory, experiential instruction, more effective during deep practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::leveraging",
@@ -11463,7 +12344,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.129",
     "descriptionEn": "Drawing on one's own experience to teach universal principles, as opposed to imposing one's personal path on students.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::mastery",
@@ -11476,7 +12358,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.131",
     "descriptionEn": "A high level of skill and command developed through consistent, repeated practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Mirroring",
@@ -11489,7 +12372,8 @@ window.VOCAB = [
     "synonyms": "Mirror demonstration",
     "page": "p.119",
     "descriptionEn": "Demonstrating a pose with reversed left-right orientation so students can follow along as if looking in a mirror.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::monotone",
@@ -11502,7 +12386,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.117",
     "descriptionEn": "Speaking in a flat, unvarying pitch, a vocal quality teachers should avoid in favor of a natural, steady flow.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::neglecting",
@@ -11515,7 +12400,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.122",
     "descriptionEn": "Failing to include something necessary, such as neglecting the counterposes needed to rebalance the body after strong postures.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::over-reliance",
@@ -11528,7 +12414,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.127",
     "descriptionEn": "Excessive dependence on props, which can reduce a student's proprioception, or body awareness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::overshadows",
@@ -11541,7 +12428,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.130",
     "descriptionEn": "To dominate or diminish something else's prominence, as when outside expertise overshadows the core practice of yoga rather than enhancing it.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Power imbalances",
@@ -11554,7 +12442,8 @@ window.VOCAB = [
     "synonyms": "Power dynamics",
     "page": "p.129",
     "descriptionEn": "Unequal power dynamics between teacher and student, which understanding transference, projection, and unconscious bias helps prevent.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::precision",
@@ -11567,7 +12456,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.126",
     "descriptionEn": "Exactness and accuracy in a pose's execution, which props can help facilitate, especially for advanced students holding poses for longer.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::punctual",
@@ -11580,7 +12470,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.128",
     "descriptionEn": "Arriving on time, part of the mindfulness and etiquette expected of a student.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::refinement",
@@ -11593,7 +12484,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.119",
     "descriptionEn": "Subtle, careful improvement rather than forceful correction, the principle guiding how hands-on adjustments should be given.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Release valves",
@@ -11606,7 +12498,8 @@ window.VOCAB = [
     "synonyms": "Compensation pattern",
     "page": "p.121",
     "descriptionEn": "Body areas a student unconsciously relies on instead of the muscles or joints a pose intends to engage, serving as an escape from proper effort.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::resonates",
@@ -11619,7 +12512,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.130",
     "descriptionEn": "To feel personally meaningful or aligned with oneself, describing the teachings a teacher chooses to integrate into their own evolving style.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::rigid",
@@ -11632,7 +12526,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.121",
     "descriptionEn": "Fixed and inflexible, describing the rigid standards that alignment principles should assist exploration with rather than impose.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::self-sufficiency",
@@ -11645,7 +12540,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.126",
     "descriptionEn": "The ability to practice independently without external support, a value traditional Hatha Yoga prioritizes even as props can aid alignment, balance, and injury prevention.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Sensory Cues",
@@ -11658,7 +12554,8 @@ window.VOCAB = [
     "synonyms": "Sensory cue",
     "page": "p.118",
     "descriptionEn": "A type of verbal cue that encourages internal awareness and proprioception.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::Space-Holding Touch",
@@ -11671,7 +12568,8 @@ window.VOCAB = [
     "synonyms": "Energy touch",
     "page": "p.119",
     "descriptionEn": "A type of physical adjustment that uses light touch to encourage a student's awareness without changing their position.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::Stability Adjustments",
@@ -11684,7 +12582,8 @@ window.VOCAB = [
     "synonyms": "Balance support",
     "page": "p.119",
     "descriptionEn": "A type of physical adjustment that supports students in balancing postures.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "phrase"
   },
   {
     "id": "티칭::striving",
@@ -11697,7 +12596,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.123",
     "descriptionEn": "Making a strenuous effort toward a goal, as in striving for perfection, which teachers should discourage in favor of self-trust and body awareness.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::subtle",
@@ -11710,7 +12610,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.119",
     "descriptionEn": "Delicate and understated rather than forceful, the quality hands-on adjustments should have.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::sustainable",
@@ -11723,7 +12624,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.131",
     "descriptionEn": "Able to be maintained over the long term, describing a class balance between structure and playfulness that avoids being too rigid or too loose.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::sustained",
@@ -11736,7 +12638,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.124",
     "descriptionEn": "Maintained continuously over time, as in the sustained awareness that thoughtful class sequencing helps promote throughout a practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::thematic",
@@ -11749,7 +12652,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.125",
     "descriptionEn": "Organized around a central theme, describing a focused class experience built around a specific area, need, or quality.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Transference",
@@ -11762,7 +12666,8 @@ window.VOCAB = [
     "synonyms": "Projection (related term)",
     "page": "p.129",
     "descriptionEn": "A psychological dynamic in which a student unconsciously projects emotions, expectations, or dependency onto the teacher, requiring management through professional boundaries.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::transparent",
@@ -11775,7 +12680,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.128",
     "descriptionEn": "Open and honest, especially about one's own experience and abilities, as expected of a teacher's communication.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Trauma-informed",
@@ -11788,7 +12694,8 @@ window.VOCAB = [
     "synonyms": "Trauma-sensitive",
     "page": "p.123",
     "descriptionEn": "A teaching approach that maintains ongoing awareness of trauma sensitivity as part of continued professional development.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::uncluttered",
@@ -11801,7 +12708,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.116",
     "descriptionEn": "Free of unnecessary clutter, describing how the practice space should be kept to minimize distractions and stay sacred and safe.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::unsolicited",
@@ -11814,7 +12722,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.128",
     "descriptionEn": "Given without being asked for, describing the kind of advice teachers should avoid offering in favor of guiding self-discovery.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::vague",
@@ -11827,7 +12736,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.118",
     "descriptionEn": "Lacking clarity or specificity, describing a common mistake of using unclear language in verbal cues.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::validation",
@@ -11840,7 +12750,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.128",
     "descriptionEn": "The desire for approval or affirmation, which teachers should avoid seeking from students since they hold space rather than imposing beliefs or seeking it.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::variability",
@@ -11853,7 +12764,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.122",
     "descriptionEn": "The natural differences among individual students' bodies and abilities, which teachers must understand to ensure a safe, effective practice.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::vulnerability",
@@ -11866,7 +12778,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.123",
     "descriptionEn": "Susceptibility to injury, as in the neck's vulnerability, which requires limiting inversions and excessive cervical flexion.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::wordiness",
@@ -11879,7 +12792,8 @@ window.VOCAB = [
     "synonyms": "",
     "page": "p.119",
     "descriptionEn": "The use of more words than necessary, which teachers should avoid to keep instructions compelling yet concise.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   },
   {
     "id": "티칭::Yoga-Speak",
@@ -11892,6 +12806,7 @@ window.VOCAB = [
     "synonyms": "Yoga jargon",
     "page": "p.118",
     "descriptionEn": "Overused yoga jargon or spiritual terminology that can confuse students if relied on too heavily instead of clear, explained language.",
-    "importance": "reference"
+    "importance": "reference",
+    "kind": "english"
   }
 ];

@@ -7,7 +7,12 @@
     pool: [],
     progress: {},
     current: null,
-    answered: false
+    answered: false,
+    // Subjects are worked one at a time rather than shuffled together.
+    sections: [],
+    sectionIndex: 0,
+    askedInSection: 0,
+    perSection: 10
   };
 
   var modeContentBtn = document.getElementById('mode-content-btn');
@@ -16,6 +21,8 @@
   var masteryEl = document.getElementById('mastery-indicator');
   var startBtn = document.getElementById('content-start-btn');
 
+  var metaEl = document.getElementById('content-meta');
+  var perSectionInput = document.getElementById('content-per-section-input');
   var progressEl = document.getElementById('content-progress');
   var labelEl = document.getElementById('content-label');
   var promptEl = document.getElementById('content-prompt');
@@ -87,8 +94,24 @@
     state.questions = picked.questions;
     state.pool = allItems();
     if (state.pool.length === 0) return;
+    state.perSection = readPerSection();
+    state.sections = SUBJECTS.filter(function (s) {
+      return state.pool.some(function (item) { return item.subject === s; });
+    });
+    state.sectionIndex = 0;
+    state.askedInSection = 0;
     window.showSection('content-quiz');
     nextQuestion();
+  }
+
+  function readPerSection() {
+    var n = parseInt(perSectionInput.value, 10);
+    return (isNaN(n) || n < 1) ? 10 : n;
+  }
+
+  function currentSectionPool() {
+    var section = state.sections[state.sectionIndex];
+    return state.pool.filter(function (item) { return item.subject === section; });
   }
 
   function nextQuestion() {
@@ -101,7 +124,12 @@
     revealBtn.disabled = false;
     choicesEl.innerHTML = '';
 
-    var item = Srs.pickWeighted(state.pool, state.progress);
+    if (state.askedInSection >= state.perSection && state.sections.length > 1) {
+      state.sectionIndex = (state.sectionIndex + 1) % state.sections.length;
+      state.askedInSection = 0;
+    }
+    var item = Srs.pickWeighted(currentSectionPool(), state.progress);
+    state.askedInSection++;
     var streak = Srs.stateFor(state.progress, item.id).streak;
 
     var q;
@@ -116,11 +144,54 @@
     renderQuestion(q, streak);
   }
 
+  var FORMAT_LABELS = {
+    'position-to-item': 'Which one comes at this position?',
+    'item-to-position': 'Where does this come in the order?',
+    'count': 'How many?',
+    'which-belongs': 'Which one belongs?',
+    'odd-one-out': 'Which one does not belong?',
+    'full-recall-ordered': 'List them all, in order',
+    'full-recall-set': 'List them all',
+    'cell-lookup': 'Look up the value',
+    'reverse-lookup': 'Work back to the row',
+    'row-recall': 'Recall the whole row',
+    'fact-mc': 'Pick the correct fact',
+    'fact-recall': 'Answer from memory',
+    'pair-forward': 'What does this mean?',
+    'pair-forward-recall': 'What does this mean?',
+    'pair-backward-recall': 'Which term means this?',
+    'cloze-mc': 'Fill in the blank',
+    'cloze-recall': 'Fill in the blank from memory',
+    mc: 'Choose the correct answer',
+    ox: 'True or false?',
+    essay: 'Write your answer'
+  };
+
+  function renderMeta(q) {
+    metaEl.innerHTML = '';
+    var tag = document.createElement('span');
+    tag.className = 'section-tag';
+    tag.textContent = q.subject;
+    metaEl.appendChild(tag);
+    if (q.source) {
+      var src = document.createElement('span');
+      src.className = 'source-tag';
+      src.textContent = q.source;
+      metaEl.appendChild(src);
+    }
+  }
+
   function renderQuestion(q, streak) {
-    var mastered = Srs.masteredCount(state.pool, state.progress);
-    progressEl.textContent = q.subject + ' — ' + mastered + ' of ' + state.pool.length + ' learned';
-    labelEl.textContent = (q.selfCheck ? 'Recall from memory' : 'Choose one') +
-      (streak > 0 ? '  ·  ' + streak + ' in a row' : '');
+    renderMeta(q);
+    var parts = [];
+    if (state.sections.length > 1) {
+      parts.push('Section ' + (state.sectionIndex + 1) + ' of ' + state.sections.length);
+    }
+    parts.push(state.askedInSection + ' / ' + state.perSection + ' in this section');
+    if (streak > 0) parts.push(streak + ' in a row');
+    progressEl.textContent = parts.join('  ·  ');
+    labelEl.textContent = FORMAT_LABELS[q.format] ||
+      (q.selfCheck ? 'Recall from memory' : 'Choose one');
     promptEl.textContent = q.prompt;
 
     if (q.selfCheck) {
