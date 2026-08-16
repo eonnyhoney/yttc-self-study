@@ -25,20 +25,17 @@ PAGE_TITLES = {
 
 
 def render_blank_group(n, answer, blank_id, unit_id):
-    """One blank's input(s). A multi-word answer gets one input per word —
-    the classic worksheet convention of a line per word — so the number of
-    blanks itself hints how many words are expected. `unit_id` lets the give-up
-    button record the miss against the same id the Content quiz's SRS tracks,
-    so giving up here actually resurfaces the concept there."""
-    words = answer.split()
-    inputs = []
-    for wi, word in enumerate(words):
-        key = blank_id + '_w' + str(wi)
-        inputs.append(
-            '<input type="text" class="blank-input" id="b-' + esc(key) + '" '
-            'data-key="' + esc(key) + '" data-answer="' + esc(word) + '" '
-            'autocomplete="off" autocapitalize="off" spellcheck="false">'
-        )
+    """One blank, one input, sized to the whole answer. Splitting per word
+    (tried and reverted) works for a genuine 2-word term like "TO UNITE" but
+    falls apart on a phrase like "3000 BC to 100AD" — four tiny boxes with no
+    room to just recall the gist. `unit_id` lets the give-up button record the
+    miss against the same id the Content quiz's SRS tracks, so giving up here
+    actually resurfaces the concept there."""
+    inputs = [(
+        '<input type="text" class="blank-input" id="b-' + esc(blank_id) + '" '
+        'data-key="' + esc(blank_id) + '" data-answer="' + esc(answer) + '" '
+        'autocomplete="off" autocapitalize="off" spellcheck="false">'
+    )]
     return (
         '<span class="blank-wrap" data-unit="' + esc(unit_id) + '" data-blank="' + esc(blank_id) + '">'
         '<span class="blank-n">(' + str(n) + ')</span>'
