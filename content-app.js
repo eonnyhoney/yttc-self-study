@@ -141,7 +141,17 @@
       var pool = window.KNOWLEDGE_UNITS.filter(function (u) { return u.subject === item.subject; });
       q = ContentQuiz.generate(item, pool, window.KNOWLEDGE_UNITS, Srs.tierFor(streak));
     }
-    if (!q) return;
+    if (!q) {
+      // ContentQuiz.generate() can only fail if a unit's own pool can't fill
+      // 4 distinct choices (e.g. a future data edit narrows it below the
+      // generators' minimums) — returning here would leave the previous
+      // question's prompt on screen with no way to advance. Skip it instead;
+      // the index bound at the top of this function still stops the
+      // recursion once the queue is exhausted.
+      state.index++;
+      nextQuestion();
+      return;
+    }
     state.current = q;
     renderQuestion(q, streak);
   }

@@ -22,7 +22,11 @@ PAGE_TITLES = {
 
 
 def esc(s):
-    return html.escape(str(s if s is not None else ''), quote=False)
+    # quote=True (the default) so this is always safe to place inside a
+    # double-quoted HTML attribute, not just in text content. A blank whose
+    # answer contains a literal '"' (e.g. 30") broke data-answer="..." when
+    # this used quote=False.
+    return html.escape(str(s if s is not None else ''))
 
 
 def render_blank_group(n, answer, blank_id, unit_id):

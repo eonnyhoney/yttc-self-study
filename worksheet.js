@@ -63,6 +63,22 @@
     input.classList.toggle('is-incorrect', !ok);
   }
 
+  // Disables give-up once every word in its blank is correct, so a stray
+  // click can't overwrite a right answer and record it as wrong in the
+  // shared SRS store. Re-enabled if the learner starts editing again and
+  // it's no longer definitively correct.
+  function syncGiveUpButton(input) {
+    var wrap = input.closest && input.closest('.blank-wrap');
+    if (!wrap) return;
+    var btn = wrap.querySelector('.give-up-btn');
+    if (!btn || btn.dataset.revealed) return;
+    var words = wrap.querySelectorAll('.blank-input');
+    var allCorrect = Array.prototype.every.call(words, function (w) {
+      return w.classList.contains('is-correct');
+    });
+    btn.disabled = allCorrect;
+  }
+
   // Giving up on a blank writes it into the exact progress store the
   // Content quiz's SRS reads (same Storage key, same record() call an
   // actual wrong answer there would produce), so the concept comes back
@@ -87,6 +103,7 @@
     var btn = wrap.querySelector('.give-up-btn');
     if (btn) {
       btn.disabled = true;
+      btn.dataset.revealed = 'true';
       btn.title = 'Revealed';
     }
     revealed[wrap.dataset.blank] = true;
@@ -105,6 +122,10 @@
     var btn = wrap.querySelector('.give-up-btn');
     if (btn) {
       btn.addEventListener('click', function () {
+        // Disabled buttons don't fire clicks in a real browser, but the
+        // check is one line and makes the invariant explicit rather than
+        // leaning entirely on platform behavior.
+        if (btn.disabled) return;
         revealWrap(wrap, revealed);
         saveJSON(REVEALED_KEY, revealed);
         markWrongInContentQuiz(wrap.dataset.unit);
@@ -125,10 +146,12 @@
       autoGrow(input);
       // Retyping invalidates the last grade; blur re-grades it.
       input.classList.remove('is-correct', 'is-incorrect');
+      syncGiveUpButton(input);
     });
 
     input.addEventListener('blur', function () {
       grade(input);
+      syncGiveUpButton(input);
     });
   });
 })();

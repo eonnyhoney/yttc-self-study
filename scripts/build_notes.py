@@ -15,7 +15,11 @@ SUBJECT_ORDER = ['Philosophy', 'Meditation', 'Anatomy', 'Asana']
 
 
 def esc(s):
-    return html.escape(str(s if s is not None else ''), quote=False)
+    # quote=True (the default) so this is always safe to place inside a
+    # double-quoted HTML attribute, not just in text content. A blank whose
+    # answer contains a literal '"' (e.g. 30") broke data-answer="..." when
+    # this used quote=False.
+    return html.escape(str(s if s is not None else ''))
 
 
 def bilingual(en_html, ko_text):
