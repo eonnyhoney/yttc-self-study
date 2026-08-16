@@ -21,6 +21,8 @@ def validate(units, questions):
         seen.add(entry_id)
 
     for u in units:
+        if not u.get('explanationKo'):
+            errors.append('%s: missing explanationKo' % u.get('id'))
         for key in ('id', 'subject', 'topic', 'source', 'type'):
             if not u.get(key):
                 errors.append('unit missing %s: %r' % (key, u.get('id')))
@@ -72,6 +74,8 @@ def validate(units, questions):
                     errors.append('%s: blank %r covers most of the sentence' % (u['id'], b))
 
     for q in questions:
+        if not q.get('explanationKo'):
+            errors.append('%s: missing explanationKo' % q.get('id'))
         for key in ('id', 'subject', 'source', 'type', 'question'):
             if not q.get(key):
                 errors.append('question missing %s: %r' % (key, q.get('id')))

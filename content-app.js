@@ -219,12 +219,17 @@
   }
 
   function renderExplanationInto(container, q) {
-    if (q.explanation) {
+    [['EN', q.explanation], ['KO', q.explanationKo]].forEach(function (row) {
+      if (!row[1]) return;
       var p = document.createElement('p');
       p.className = 'explain-line';
-      p.textContent = q.explanation;
+      var tag = document.createElement('span');
+      tag.className = 'explain-lang';
+      tag.textContent = row[0];
+      p.appendChild(tag);
+      p.appendChild(document.createTextNode(row[1]));
       container.appendChild(p);
-    }
+    });
     var meta = [];
     if (q.topic) meta.push(q.topic);
     if (q.source) meta.push(q.source);

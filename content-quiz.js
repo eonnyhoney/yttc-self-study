@@ -162,6 +162,7 @@ var ContentQuiz = (function (Quiz) {
       selfCheck: false,
       choices: null,
       explanation: explain(unit),
+      explanationKo: unit.explanationKo || '',
       modelAnswer: '',
       keyPoints: []
     };
@@ -550,7 +551,8 @@ var ContentQuiz = (function (Quiz) {
       modelAnswer: q.modelAnswer || '',
       keyPoints: q.keyPoints || [],
       prompt: q.question,
-      explanation: q.explanation || ''
+      explanation: q.explanation || '',
+      explanationKo: q.explanationKo || ''
     };
     if (q.type === 'mc') {
       out.choices = shuffle(q.choices.map(function (text, i) {

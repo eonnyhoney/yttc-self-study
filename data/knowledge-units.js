@@ -22,7 +22,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Systems",
         "note": "group of organs working together"
       }
-    ]
+    ],
+    "explanationKo": "신체는 세포(cells, 몸의 기본 구조/기능 단위) → 조직(tissues, 비슷한 세포의 집합, 4종류) → 기관(organs, 조직의 집합) → 계통(systems, 기관들이 함께 작동하는 집합) 순으로 구성됨."
   },
   {
     "id": "anat.tissue-types",
@@ -51,7 +52,8 @@ window.KNOWLEDGE_UNITS = [
         "Epithelial",
         "Outer/inner covering of organs, secretion of enzymes/mucus"
       ]
-    ]
+    ],
+    "explanationKo": "조직은 4종류로 나뉨: 근육조직(muscular tissue, 움직임, 자세, 체열 생성), 신경조직(nervous tissue, 감각/운동 기능과 지적/정서적 작용), 결합조직(connective tissue, 조직을 서로 연결하고 보호하며 에너지를 저장), 상피조직(epithelial tissue, 기관의 내외부를 덮고 효소/점액을 분비)."
   },
   {
     "id": "anat.digestive-pathway",
@@ -91,7 +93,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Anus"
       }
-    ]
+    ],
+    "explanationKo": "음식이 이동하는 소화기계 경로임: 입(mouth, 씹기와 침으로 탄수화물 소화 시작) → 인두(pharynx, 음식을 식도로 보냄) → 식도(esophagus, 연동운동으로 음식을 위로 이동) → 위(stomach, 산과 효소로 음식을 섞음) → 소장(small intestine, 소화와 영양 흡수의 주요 장소) → 대장(large intestine, 수분/미네랄 흡수, 세균 서식) → 직장(rectum, 배설 전 노폐물 저장) → 항문(anus)."
   },
   {
     "id": "anat.food-types",
@@ -135,7 +138,8 @@ window.KNOWLEDGE_UNITS = [
         "No conversion needed",
         "Not digested"
       ]
-    ]
+    ],
+    "explanationKo": "6가지 기본 음식 유형과 소화임: 단백질(protein)은 아미노산(amino acids)으로 전환되며 절반은 위, 절반은 소장에서 소화됨. 탄수화물(carbohydrate)은 단당류/포도당(monosaccharide/glucose)으로 전환되며 입에서부터 소화가 시작됨. 지방(fat)은 지방산/글리세롤(fatty acids/glycerol)로 전환되어 소장에서 소화됨. 물, 미네랄, 비타민은 별도 전환 없이 그대로 흡수됨."
   },
   {
     "id": "anat.respiratory-pathway",
@@ -168,7 +172,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Alveoli",
         "note": "gas exchange with blood by diffusion"
       }
-    ]
+    ],
+    "explanationKo": "공기가 이동하는 호흡기계 경로임: 코(nose) → 인두(pharynx) → 후두(larynx) → 기관(trachea, 두 개의 주기관지로 갈라짐) → 기관지(bronchi) → 기관지나무(bronchial tree, 이차/삼차 기관지가 세기관지로 갈라짐) → 폐포(alveoli, 확산으로 혈액과 가스 교환)."
   },
   {
     "id": "anat.lung-volumes",
@@ -201,7 +206,8 @@ window.KNOWLEDGE_UNITS = [
         "Total lung capacity",
         "6,000 ml (6 liters, average adult male)"
       ]
-    ]
+    ],
+    "explanationKo": "폐용적과 폐용량임: 1회호흡량(tidal volume) 500ml(평상시 들숨/날숨), 예비호기량(expiratory reserve volume) 1,200ml(더 내쉴 수 있는 여분의 공기), 잔기량(residual volume) 1,200ml(폐에 항상 남아있는 공기), 예비흡기량(inspiratory reserve volume) 3,000ml(더 들이쉴 수 있는 최대 여분의 공기), 총폐용량(total lung capacity) 6,000ml(평균 성인 남성 기준)."
   },
   {
     "id": "anat.blood-composition",
@@ -235,7 +241,8 @@ window.KNOWLEDGE_UNITS = [
         "part of 45%",
         "Immune system"
       ]
-    ]
+    ],
+    "explanationKo": "혈액의 구성임: 혈장(plasma) 55%(호르몬/영양분/효소/노폐물을 운반, 90%가 물), 혈소판(platelets, 45% 중 일부, 혈액 응고), 적혈구(red blood cells, RBC, 45% 중 일부, 산소 운반 및 CO2 제거), 백혈구(white blood cells, WBC, 45% 중 일부, 면역 기능)."
   },
   {
     "id": "anat.blood-volume",
@@ -244,7 +251,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.90",
     "type": "fact",
     "prompt": "How many liters of blood are in the average adult human body?",
-    "answer": "5 liters"
+    "answer": "5 liters",
+    "explanationKo": "성인 인체의 평균 혈액량은 5리터임."
   },
   {
     "id": "anat.systole-diastole",
@@ -257,7 +265,8 @@ window.KNOWLEDGE_UNITS = [
     },
     "right": {
       "en": "The contraction of the heart"
-    }
+    },
+    "explanationKo": "수축기(Systole)는 심장의 수축을 의미함. 이완기(Diastole)는 그 반대인 심장의 이완을 의미하며, 심장 박동은 수축기와 이완기로 구성됨."
   },
   {
     "id": "anat.bone-count",
@@ -266,7 +275,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.94",
     "type": "fact",
     "prompt": "How many bones are there in the adult human body?",
-    "answer": "206"
+    "answer": "206",
+    "explanationKo": "성인의 뼈는 206개임."
   },
   {
     "id": "anat.tendon-ligament-cartilage",
@@ -295,7 +305,8 @@ window.KNOWLEDGE_UNITS = [
         "Cushions joints between bones",
         "Flexible, shock-absorbing"
       ]
-    ]
+    ],
+    "explanationKo": "건(tendon)은 근육과 뼈를 연결하며 유연하지 않음. 인대(ligament)는 뼈와 뼈를 연결하며 유연함. 연골(cartilage)은 뼈 사이 관절을 쿠션처럼 보호하며 유연하고 충격을 흡수함."
   },
   {
     "id": "anat.joint-movements",
@@ -324,7 +335,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Rotation",
         "note": "medial/internal (inward) or lateral/external (outward)"
       }
-    ]
+    ],
+    "explanationKo": "관절의 5가지 기본 움직임임: 굴곡(flexion, 관절 각도가 줄어듦), 신전(extension, 관절 각도가 넓어짐, 굴곡의 반대), 내전(adduction, 다리를 모으듯 중심으로 가져옴), 외전(abduction, 다리를 벌리듯 중심에서 멀어짐), 회전(rotation, 안쪽으로 도는 내회전/medial과 바깥쪽으로 도는 외회전/lateral)."
   },
   {
     "id": "anat.joint-types",
@@ -368,7 +380,8 @@ window.KNOWLEDGE_UNITS = [
         "Base of foot",
         "Multiple sliding/gliding"
       ]
-    ]
+    ],
+    "explanationKo": "관절의 6가지 유형임: 구상관절(ball and socket, 고관절/견관절, 모든 방향 움직임), 중쇠관절(pivot, 1,2번 경추, 단일 회전), 안장관절(saddle, 엄지 밑동, 회전 없는 움직임), 경첩관절(hinge, 무릎/팔꿈치, 단일 평면 움직임), 타원관절(ellipsoid/condyloid, 손목, 회전 불가), 평면관절(plane, 발바닥, 여러 방향의 미끄러짐/활주)."
   },
   {
     "id": "anat.spine-regions",
@@ -397,7 +410,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Coccyx",
         "note": "4 vertebrae, immovable"
       }
-    ]
+    ],
+    "explanationKo": "척추는 위에서 아래로 경추(cervical, 7개), 흉추(thoracic, 12개), 요추(lumbar, 5개), 천추(sacral, 5개, 움직이지 않음), 미추(coccyx, 4개, 움직이지 않음) 순으로 구성됨."
   },
   {
     "id": "anat.vertebrae-count",
@@ -406,7 +420,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.95",
     "type": "fact",
     "prompt": "How many vertebrae are there in the human spine?",
-    "answer": "33"
+    "answer": "33",
+    "explanationKo": "인체 척추뼈(vertebrae)는 총 33개임."
   },
   {
     "id": "anat.bone-conditions",
@@ -427,7 +442,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Osteoplasticity",
         "note": "the ability to create new bone cells to restore bone tissue"
       }
-    ]
+    ],
+    "explanationKo": "뼈/관절 관련 상태임: 골관절염(osteoarthritis, 연골이 닳아 뼈끼리 마찰), 골다공증(osteoporosis, 골량 감소와 구조 약화로 뼈가 약해짐), 골가소성(osteoplasticity, 새로운 뼈세포를 만들어 뼈조직을 회복하는 능력)."
   },
   {
     "id": "anat.muscle-types",
@@ -456,7 +472,8 @@ window.KNOWLEDGE_UNITS = [
         "Involuntary",
         "Makes up the heart wall, heart contractions"
       ]
-    ]
+    ],
+    "explanationKo": "근육 유형 3가지임: 골격근(skeletal muscle, 수의적, 소뇌가 조정, 뼈에 부착, 640개), 평활근(smooth muscle, 불수의적, 소화기/호흡기 등 내부 움직임 담당), 심장근(cardiac muscle, 불수의적, 심장벽을 구성하며 심장 수축을 담당)."
   },
   {
     "id": "anat.skeletal-muscle-count",
@@ -465,7 +482,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.98",
     "type": "fact",
     "prompt": "How many skeletal muscles are there in the human body?",
-    "answer": "640"
+    "answer": "640",
+    "explanationKo": "인체의 골격근(skeletal muscle)은 640개임."
   },
   {
     "id": "anat.muscle-fiber-types",
@@ -494,7 +512,8 @@ window.KNOWLEDGE_UNITS = [
         "Fast Glycolytic",
         "Explosive power"
       ]
-    ]
+    ],
+    "explanationKo": "골격근 섬유 3가지 유형임: Type I(Slow Oxidative, 지구력에 적합), Type IIa(Fast Oxidative-Glycolytic, 파워/스피드에 적합), Type IIx(Fast Glycolytic, 폭발적인 힘에 적합)."
   },
   {
     "id": "anat.contraction-types",
@@ -518,7 +537,8 @@ window.KNOWLEDGE_UNITS = [
         "Length stays the same; blood supply stays the same",
         "Holding a Hatha yoga asana"
       ]
-    ]
+    ],
+    "explanationKo": "근수축 유형임: 등장성 수축(isotonic, 근육 길이가 줄어들고 혈류 공급도 줄어듦, 예 헬스장 운동), 등척성 수축(isometric, 근육 길이가 그대로 유지되고 혈류 공급도 그대로 유지됨, 예 하타요가 아사나 유지)."
   },
   {
     "id": "anat.upper-body-muscle-groups",
@@ -547,7 +567,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Latissimus dorsi (Lats)",
         "note": "inverted triangle muscle from middle back to hips"
       }
-    ]
+    ],
+    "explanationKo": "상체 5대 근육군임: 복근(abdominals, 옆구리근/obliques 포함 4개 근육군), 흉근(pectorals, 대흉근/소흉근 2개), 삼각근(deltoids, 어깨 근육), 승모근(trapezius, 어깨와 목을 등 중앙까지 잇는 마름모꼴 근육), 광배근(latissimus dorsi, 등 중앙에서 골반까지 이어지는 역삼각형 근육)."
   },
   {
     "id": "anat.lower-body-muscle-groups",
@@ -576,7 +597,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Calves",
         "note": "group of 2 muscles, linked to the heel by the Achilles tendon"
       }
-    ]
+    ],
+    "explanationKo": "하체 5대 근육군임: 둔근(glutes, 대둔근/gluteus maximus 포함 3개 엉덩이 근육, 대둔근은 인체 최대 근육), 내전근(adductors, 허벅지 안쪽 5개 근육), 대퇴사두근(quadriceps, 허벅지 앞쪽 4개 근육), 햄스트링(hamstrings, 허벅지 뒤쪽 3개 근육), 종아리근(calves, 아킬레스건으로 발뒤꿈치와 연결된 2개 근육)."
   },
   {
     "id": "anat.nervous-system-divisions",
@@ -600,7 +622,8 @@ window.KNOWLEDGE_UNITS = [
         "Nerves branching out to the body",
         "Transmits signals between CNS and body"
       ]
-    ]
+    ],
+    "explanationKo": "신경계는 중추신경계(Central Nervous System, CNS, 뇌와 척수로 구성, 정보 처리)와 말초신경계(Peripheral Nervous System, PNS, 몸 전체로 뻗어나가는 신경, 중추신경계와 몸 사이 신호 전달)로 나뉨."
   },
   {
     "id": "anat.brain-parts",
@@ -621,7 +644,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Brain stem",
         "note": "breathing, heart rate, temperature; includes midbrain, pons, medulla"
       }
-    ]
+    ],
+    "explanationKo": "뇌의 3대 부위임: 대뇌(cerebrum/cortex, 지능/인지/학습), 소뇌(cerebellum, 균형/협응/근육 조절/언어/기억), 뇌간(brain stem, 호흡/심박/체온 조절, 중뇌/교뇌/연수 포함)."
   },
   {
     "id": "anat.ans-branches",
@@ -645,7 +669,8 @@ window.KNOWLEDGE_UNITS = [
         "Relaxed, at peace, sleeping, meditation/pranayama (rest and digest)",
         "Decreases metabolic rate"
       ]
-    ]
+    ],
+    "explanationKo": "자율신경계 두 갈래임: 교감신경(sympathetic, 위험/분노/운동/스트레스 상황에서 활성화, 투쟁-도피 반응, 대사율 증가), 부교감신경(parasympathetic, 이완/평온/수면/명상/프라나야마 상황에서 활성화, 휴식-소화 반응, 대사율 감소)."
   },
   {
     "id": "asana.body-posture-types",
@@ -670,7 +695,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Kneeling / Semi-prone asanas",
         "note": "commonly included in the Prone category"
       }
-    ]
+    ],
+    "explanationKo": "체위 분류(Body Posture Classification)는 아사나를 자세의 형태에 따라 선 자세(Standing), 앉은 자세(Seating), 엎드린 자세(Prone), 누운 자세(Supine), 무릎 꿇은 반엎드린 자세(Kneeling/Semi-prone)로 나눈 것임. 무릎 꿇은 자세는 보통 엎드린 자세 범주에 함께 포함됨."
   },
   {
     "id": "asana.types-of-poses",
@@ -700,7 +726,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Meditation asanas"
       }
-    ]
+    ],
+    "explanationKo": "자세 유형 분류(Types of Poses)는 아사나가 몸에 작용하는 방식에 따라 균형(Balancing), 비틀기(Twisting), 역전(Inversion), 전굴(Forward Bend), 후굴(Backbend), 이완(Relaxation), 명상(Meditation) 자세로 나눈 것임."
   },
   {
     "id": "asana.level-of-activity",
@@ -720,7 +747,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Relaxative asanas",
         "note": "e.g. Savasana, Makarasana, Balasana"
       }
-    ]
+    ],
+    "explanationKo": "활동 수준 분류(Level of Activity)는 아사나를 문화적 자세(Cultural, 근육을 늘리거나 수축시키는 자세), 명상적 자세(Meditative), 이완적 자세(Relaxative, 예 사바아사나, 마카라아사나, 발라아사나)로 나눈 것임."
   },
   {
     "id": "asana.warmup-categories",
@@ -741,7 +769,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Standing"
       }
-    ]
+    ],
+    "explanationKo": "워밍업 카테고리는 준비운동을 자세 형태에 따라 앉아서(Seated), 누워서(Laying down), 테이블탑(Table top), 서서(Standing) 하는 동작으로 나눈 것임."
   },
   {
     "id": "asana.representative-poses-body-posture",
@@ -774,7 +803,8 @@ window.KNOWLEDGE_UNITS = [
         "Supine",
         "Matsyasana (Fish Pose), Chakrasana (Wheel Pose), Setu Bandha Asana (Bridge Pose), Pavanmuktasana (Wind Releasing Pose), Supta Matsyendrasana (Supine Spinal Twist), Sarvangasana (Shoulder Stand), Savasana (Corpse Pose)"
       ]
-    ]
+    ],
+    "explanationKo": "체위(Body Posture) 카테고리별 대표 아사나를 정리한 표임. 선 자세에는 타다아사나(Tadasana, 산 자세), 트리코나아사나 등이, 무릎 꿇은/반엎드린 자세에는 아도 무카 스바나아사나, 발라아사나 등이, 엎드린 자세에는 부장가아사나, 다누라아사나 등이, 앉은 자세에는 파스치모타나아사나, 나바아사나 등이, 누운 자세에는 마츠야아사나, 사르방가아사나, 사바아사나 등이 속함."
   },
   {
     "id": "asana.representative-poses-types-of-poses",
@@ -815,7 +845,8 @@ window.KNOWLEDGE_UNITS = [
         "Meditation",
         "Vajrasana"
       ]
-    ]
+    ],
+    "explanationKo": "자세 유형(Types of Poses) 카테고리별 대표 아사나를 정리한 표임. 균형에는 브릭샤아사나, 시르사아사나 등, 비틀기에는 바크라아사나, 역전에는 시르사아사나와 사르방가아사나, 전굴에는 파다하스타아사나와 파스치모타나아사나, 후굴에는 우스트라아사나, 부장가아사나, 다누라아사나, 이완에는 발라아사나와 사바아사나, 명상에는 바즈라아사나가 속함."
   },
   {
     "id": "asana.pose-classification-reference",
@@ -984,7 +1015,8 @@ window.KNOWLEDGE_UNITS = [
         "Chakrasana (Wheel Pose)",
         "Supine & Backbend"
       ]
-    ]
+    ],
+    "explanationKo": "교재에서 다루는 각 아사나별 체위/유형 분류를 한눈에 정리한 표임. 예를 들어 타다아사나(Tadasana, 산 자세)는 선 자세, 시르사아사나(Sirsasana, 물구나무서기)는 역전과 균형, 사르방가아사나(Sarvangasana, 어깨서기)는 누운 자세와 역전으로 분류됨."
   },
   {
     "id": "asana.sanskrit-terms",
@@ -1069,7 +1101,8 @@ window.KNOWLEDGE_UNITS = [
         "Kona",
         "angle (i.e. side bending)"
       ]
-    ]
+    ],
+    "explanationKo": "요가 자세 이름에 자주 쓰이는 산스크리트 어근을 정리한 표임. 예를 들어 하스타(Hasta)는 손, 파다(Pada)는 발, 우파비스타(Upavistha)는 앉은, 파르스바(Parsva)는 옆쪽을 뜻함."
   },
   {
     "id": "asana.assessment-class-requirements",
@@ -1106,7 +1139,8 @@ window.KNOWLEDGE_UNITS = [
         "Muscle group balance",
         "Try to work every major muscle group (5 lower body and 5 upper body)"
       ]
-    ]
+    ],
+    "explanationKo": "아사나 평가 수업의 요건을 정리한 표임. 수업 길이는 워밍업과 수리야 나마스카르를 제외하고 30분, 아사나 수는 20에서 30개(마지막 사바아사나 포함 가능), 자세 유형 분류마다 최소 1개씩 포함하되 명상 자세는 제외, 흐름 없이 각 자세를 홀딩(약 30초)해야 하며 상체와 하체 주요 근육군을 골고루 다뤄야 함."
   },
   {
     "id": "asana.surya-namaskar-sequence",
@@ -1163,7 +1197,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Pranamasana",
         "note": "Prayer Pose, exhale"
       }
-    ]
+    ],
+    "explanationKo": "수리야 나마스카르(태양경배 자세) 시퀀스임. 프라나마아사나(Pranamasana, 기도 자세)에서 시작해 하스타 웃타나아사나, 하스타 파다아사나, 아쉬와 산찰라나아사나, 아도 무카 스바나아사나, 아쉬탕가 나마스카라, 부장가아사나 순으로 진행한 뒤 대칭으로 되돌아와 다시 프라나마아사나로 마무리됨. 각 동작은 들숨과 날숨에 맞춰 이어짐."
   },
   {
     "id": "asana.class-structure-sequence",
@@ -1220,7 +1255,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Back in the room",
         "note": "bring participants back gently, chant Om to finish"
       }
-    ]
+    ],
+    "explanationKo": "수업 구조 예시임. 옴 챈팅과 알아차림으로 시작해 짧은 프라나야마, 워밍업, 수리야 나마스카르, 선 자세, 무릎 꿇은 자세, 엎드린 자세, 앉은 자세, 누운/회복 자세, 사바아사나(최소 3분), 짧은 명상, 마지막 옴 챈팅으로 마무리되는 순서임."
   },
   {
     "id": "asana.sirsasana-classification",
@@ -1235,7 +1271,8 @@ window.KNOWLEDGE_UNITS = [
     "right": {
       "en": "Inversion & Balancing",
       "note": "as printed on its pose card; the master body-posture list also groups it among Kneeling/Semi-Prone poses"
-    }
+    },
+    "explanationKo": "시르사아사나(Sirsasana, 물구나무서기)는 포즈 카드 기준으로 역전(Inversion)과 균형(Balancing)으로 분류됨. 다만 체위 마스터 목록에서는 무릎 꿇은/반엎드린 자세 범주에도 함께 포함됨."
   },
   {
     "id": "asana.sarvangasana-classification",
@@ -1249,7 +1286,8 @@ window.KNOWLEDGE_UNITS = [
     },
     "right": {
       "en": "Supine & Inversion"
-    }
+    },
+    "explanationKo": "사르방가아사나(Sarvangasana, 어깨서기)는 누운 자세(Supine)와 역전(Inversion)으로 분류됨."
   },
   {
     "id": "med.patanjali-three-components",
@@ -1270,7 +1308,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Samadhi",
         "note": "when only the object remains without consciousness of self (being absorbed by it)"
       }
-    ]
+    ],
+    "explanationKo": "파탄잘리(Patanjali)가 말한 명상의 3요소임: 집중(concentration, 하나의 대상에 주의를 안정적으로 유지), 명상(meditation, 그 대상에 대한 알아차림이 끊기지 않고 이어짐), 삼매(samadhi, 자기 인식 없이 오직 대상만 남는 상태)."
   },
   {
     "id": "med.patanjali-component-count",
@@ -1279,7 +1318,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.218",
     "type": "fact",
     "prompt": "According to Patanjali, how many components make up meditation?",
-    "answer": "3: Concentration, Meditation, and Samadhi."
+    "answer": "3: Concentration, Meditation, and Samadhi.",
+    "explanationKo": "파탄잘리에 따르면 명상은 집중, 명상, 삼매(samadhi) 3요소로 구성됨."
   },
   {
     "id": "med.meditation-is",
@@ -1303,7 +1343,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "The secret of meditation is to stay in one place and wait for it to happen"
       }
-    ]
+    ],
+    "explanationKo": "명상이란 무엇인가에 대한 정의임: 명상은 생각을 넘어선 것이고, 무언가에 집중하다 그것이 무(nothing)가 되는 과정이며, 과정이 아니라 결과이고, 대상(object)에서 대상 없음(objectless)으로 가는 여정임. 명상의 비밀은 한 자리에 머물며 그것이 일어나기를 기다리는 것임."
   },
   {
     "id": "med.warmup-techniques",
@@ -1337,7 +1378,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Mona",
         "note": "silence"
       }
-    ]
+    ],
+    "explanationKo": "명상 준비를 위한 집중/이완 기법임: 사바아사나(Savasana), 요가 니드라(Yoga Nidra), 이야기 시각화(Story Visualisation), 바디 스캐닝(Body Scanning), 프라나야마(Pranayama), 생각에 대한 마음챙김(Mindfulness of thoughts), 트라타카(Trataka), 모나(Mona, 침묵)."
   },
   {
     "id": "med.preparation-steps",
@@ -1362,7 +1404,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "BREATH",
         "note": "breath naturally, don't alter the breath apart from pranayama warm up"
       }
-    ]
+    ],
+    "explanationKo": "명상 준비 4단계임: POSE(적어도 30분간 유지 가능한 편안한 자세 찾기), EYES(눈을 자연스럽게 감고 세션 내내 이완 상태 유지), RELAX(어깨/목/얼굴 근육 등 몸에 긴장이 전혀 없어야 함), BREATH(프라나야마 워밍업 외에는 호흡을 바꾸지 않고 자연스럽게 호흡)."
   },
   {
     "id": "med.pose-duration",
@@ -1371,7 +1414,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.218",
     "type": "fact",
     "prompt": "In Step 1 (POSE) of preparing for meditation, how long should you be able to hold the pose for?",
-    "answer": "At least 30 minutes."
+    "answer": "At least 30 minutes.",
+    "explanationKo": "명상 준비 1단계(POSE)에서는 최소 30분간 유지할 수 있는 자세를 찾아야 함."
   },
   {
     "id": "med.buddhist-meditation-sequence",
@@ -1390,7 +1434,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Awareness on a universal concept",
         "note": "e.g. loving-kindness, compassion, gratitude, self-love"
       }
-    ]
+    ],
+    "explanationKo": "불교 명상(Buddhist meditation)의 전형적 순서임: 집중된 주의(focused attention) → 생각/감각의 관찰(observance of thoughts/sensations) → 보편적 개념에 대한 알아차림(awareness on a universal concept, 예 자애/연민/감사/자기사랑)."
   },
   {
     "id": "med.buddhist-vs-modern",
@@ -1411,7 +1456,8 @@ window.KNOWLEDGE_UNITS = [
         "Modern Meditation",
         "Can include anything from visualisation to mindfulness of thoughts. Tends to be more focused on the journey than the results, and rarely stays with 1 object."
       ]
-    ]
+    ],
+    "explanationKo": "불교 명상과 현대 명상 비교임: 불교 명상은 마음을 초월해 열반(Nirvana)에 이르는 동일한 목표를 지니며, 보통 집중된 주의에서 시작해 생각/감각의 관찰을 거쳐 자애/연민/감사/자기사랑 같은 보편적 개념에 대한 알아차림으로 나아감. 현대 명상은 시각화부터 생각에 대한 마음챙김까지 다양하며, 결과보다 과정에 초점을 두고 하나의 대상에 머무는 경우가 드묾."
   },
   {
     "id": "med.buddhist-goal",
@@ -1420,7 +1466,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.218",
     "type": "fact",
     "prompt": "What is the shared goal of Buddhist meditation, according to the manual?",
-    "answer": "Transcending the mind to reach Nirvana."
+    "answer": "Transcending the mind to reach Nirvana.",
+    "explanationKo": "불교 명상의 공통 목표는 마음을 초월하여 열반(Nirvana)에 이르는 것임."
   },
   {
     "id": "med.sky-five-techniques",
@@ -1444,7 +1491,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Object Visualisation"
       }
-    ]
+    ],
+    "explanationKo": "SKY의 5가지 명상 기법임: 옴 챈팅(OM Chanting), 호흡 알아차림(Breath Awareness), 몸 알아차림(Body Awareness), 소리 알아차림(Sound Awareness), 대상 시각화(Object Visualisation)."
   },
   {
     "id": "med.sky-technique-count",
@@ -1453,7 +1501,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.218",
     "type": "fact",
     "prompt": "How many meditation techniques are taught in SKY's curriculum?",
-    "answer": "5."
+    "answer": "5.",
+    "explanationKo": "SKY 커리큘럼에서 가르치는 명상 기법은 총 5가지임."
   },
   {
     "id": "med.sky-four-parts-class",
@@ -1478,7 +1527,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "WRAP UP",
         "note": "a short part, only 3 mins, to bring the mind back to the room"
       }
-    ]
+    ],
+    "explanationKo": "SKY 명상 수업의 4부분임: PRANAYAMA(외부 세계와의 연결을 끊고 마음을 이완해 내면에 집중), MIND WARM UP(명상 대상에 온전히 집중할 수 있도록 마음을 준비), FIND YOUR OBJECT & STAY THERE(실제 명상, 대상 하나만 정해 놓지 않기), WRAP UP(단 3분간의 짧은 마무리로 마음을 다시 방으로 돌아오게 함)."
   },
   {
     "id": "med.wrap-up-duration",
@@ -1487,7 +1537,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.218",
     "type": "fact",
     "prompt": "How long is the WRAP UP part of a SKY meditation class, and what is its purpose?",
-    "answer": "Only 3 minutes; it brings the mind back to the room."
+    "answer": "Only 3 minutes; it brings the mind back to the room.",
+    "explanationKo": "WRAP UP 단계는 단 3분이며, 마음을 다시 방(현재)으로 돌아오게 하는 목적임."
   },
   {
     "id": "phil.yoga-etymology",
@@ -1496,7 +1547,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.214",
     "type": "fact",
     "prompt": "What does the Sanskrit root word of 'Yoga' (Yuj) literally mean?",
-    "answer": "To unite"
+    "answer": "To unite",
+    "explanationKo": "요가(Yoga)라는 단어는 산스크리트어 어근 유즈(Yuj)에서 나왔고, 문자 그대로는 하나로 묶다(to unite)라는 뜻임."
   },
   {
     "id": "phil.three-definitions-of-yoga",
@@ -1525,7 +1577,8 @@ window.KNOWLEDGE_UNITS = [
         "over the senses",
         "the Upanishads (especially the Kathopanishad)"
       ]
-    ]
+    ],
+    "explanationKo": "요가를 정의하는 세 가지 방식을 정리한 표임. 하타요가(Hatha Yoga) 경전은 개인의식과 우주의식의 합일(Union)로, 파탄잘리(Patanjali)의 요가수트라(Yoga Sutras)는 마음을 초월하려는 의도를 가진 집중(Concentration)으로, 우파니샤드(Upanishad, 특히 Kathopanishad)는 감각에 대한 통제(Control)로 요가를 정의함."
   },
   {
     "id": "phil.yoga-nature-and-scope",
@@ -1534,7 +1587,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.214",
     "type": "fact",
     "prompt": "How does the manual describe the nature and scope of Yoga?",
-    "answer": "Yoga is a philosophy as well as a range of practices (physical, mental & spiritual) aiming at reaching enlightenment through mind control and/or pranic control. Yoga is not asana, and asana is not Yoga — Yoga is a holistic science with many aspects."
+    "answer": "Yoga is a philosophy as well as a range of practices (physical, mental & spiritual) aiming at reaching enlightenment through mind control and/or pranic control. Yoga is not asana, and asana is not Yoga — Yoga is a holistic science with many aspects.",
+    "explanationKo": "요가는 단순한 신체 수련이 아니라 철학이자 몸, 마음, 영성을 아우르는 수행 체계로, 마음 통제나 프라나(prana, 생명 에너지) 통제를 통해 깨달음에 이르는 것을 목표로 함. 아사나(asana)는 요가의 일부일 뿐, 아사나가 곧 요가는 아님."
   },
   {
     "id": "phil.goal-of-yoga",
@@ -1543,7 +1597,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.214",
     "type": "fact",
     "prompt": "What is the ultimate goal of Yoga, and how is it achieved according to Raja Yoga and Hatha Yoga?",
-    "answer": "Ultimately, Yoga is about reaching enlightenment / self-realisation / kaivalya / freedom. This is done either by stopping the thoughts in the mind (Raja Yoga) or by awakening the kundalini energy for it to merge with the universal energy (Hatha Yoga)."
+    "answer": "Ultimately, Yoga is about reaching enlightenment / self-realisation / kaivalya / freedom. This is done either by stopping the thoughts in the mind (Raja Yoga) or by awakening the kundalini energy for it to merge with the universal energy (Hatha Yoga).",
+    "explanationKo": "요가의 궁극 목표는 깨달음(enlightenment), 자기실현(self-realisation), 카이발리아(kaivalya, 해탈), 자유에 이르는 것임. 라자요가(Raja Yoga)에서는 마음의 생각을 멈추는 방식으로, 하타요가(Hatha Yoga)에서는 쿤달리니(kundalini) 에너지를 각성시켜 우주 에너지와 합일시키는 방식으로 도달함."
   },
   {
     "id": "phil.yoga-history-4-periods",
@@ -1568,7 +1623,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Modern Period",
         "note": "From the 1900s with Vivekananda and the development of 'Yoga as exercise'"
       }
-    ]
+    ],
+    "explanationKo": "요가의 역사를 네 시기로 구분함: 파탄잘리 이전인 전고전기(Pre-Classical, 기원전 3000년부터 기원후 100년, 베다/우파니샤드/바가바드기타 시기), 파탄잘리가 요가 체계를 정립한 고전기(Classical, 기원전 200년부터 기원후 400년), 탄트라(Tantra)와 하타요가(Hatha Yoga)가 등장한 후고전기(Post-Classical), 비베카난다(Vivekananda)와 함께 운동으로서의 요가가 발전한 근대기(Modern, 1900년대 이후)."
   },
   {
     "id": "phil.pre-classical-scriptures",
@@ -1589,7 +1645,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Bhagavadgita",
         "note": "Hindu scripture written like a poem, discussing Bhakti, Jnana, Karma"
       }
-    ]
+    ],
+    "explanationKo": "전고전기 요가 경전 세 가지: 세계에서 가장 오래된 경전인 베다(Veda, 4부로 구성), 각 베다의 마지막 부분이자 핵심인 우파니샤드(Upanishad, 100편 이상), 박티(Bhakti)와 즈나나(Jnana), 카르마(Karma)를 시로 다루는 힌두 경전 바가바드기타(Bhagavadgita)."
   },
   {
     "id": "phil.veda-4-parts",
@@ -1610,7 +1667,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Atharva"
       }
-    ]
+    ],
+    "explanationKo": "베다(Veda)를 구성하는 4부: 리그베다(Rig), 야주르베다(Yajur), 사마베다(Sam), 아타르바베다(Atharva)."
   },
   {
     "id": "phil.four-schools-of-yoga",
@@ -1635,7 +1693,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Raja Yoga",
         "note": "The Royal path of Mind control — meditation leading to Samadhi"
       }
-    ]
+    ],
+    "explanationKo": "요가의 네 갈래(경로): 결과에 대한 집착 없이 사심 없이 봉사하는 행위의 길 카르마요가(Karma Yoga), 헌신과 신에 대한 귀의를 다루는 헌신의 길 박티요가(Bhakti Yoga), 경전 공부와 자기 탐구를 다루는 지혜의 길 즈나나요가(Jnana Yoga), 명상을 통해 사마디(Samadhi)에 이르는 마음 통제의 길인 왕도 라자요가(Raja Yoga)."
   },
   {
     "id": "phil.raja-vs-hatha-yoga",
@@ -1674,7 +1733,8 @@ window.KNOWLEDGE_UNITS = [
         "Mental discipline and Meditation practices",
         "Body and Energy practices"
       ]
-    ]
+    ],
+    "explanationKo": "라자요가(Raja Yoga)와 하타요가(Hatha Yoga)를 나이, 요가의 정의, 도달 방법, 근거 문헌, 수련 방식 기준으로 비교한 표임. 라자요가는 약 2000년 전 파탄잘리 요가수트라를 근거로 마음 통제를 통해 생각의 정지를 추구하고, 하타요가는 약 500년에서 1000년 전 문헌을 근거로 프라나(prana) 통제를 통해 개아와 우주아의 합일을 추구함."
   },
   {
     "id": "phil.three-gunas",
@@ -1695,7 +1755,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Tamas",
         "note": "Inertia, passivity, darkness, ignorance, depression, grossness, heaviness, resistance"
       }
-    ]
+    ],
+    "explanationKo": "프라크리티(Prakriti, 물질/자연)의 세 가지 성질인 3구나(Guna): 밝음과 지혜, 고요함을 뜻하는 사트바(Sattva), 활동성과 열정, 불안정함을 뜻하는 라자스(Rajas), 무기력과 어둠, 무거움을 뜻하는 타마스(Tamas)."
   },
   {
     "id": "phil.panchakosha",
@@ -1724,7 +1785,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Annadamaya Kosha",
         "note": "Bliss sheath (innermost); manual's spelling — standard spelling is 'Anandamaya Kosha'"
       }
-    ]
+    ],
+    "explanationKo": "참자아(Self)를 감싸는 다섯 겹의 덮개인 판차코샤(Panchakosha)를 바깥층부터 나열함: 음식(육체)층 안나마야 코샤(Annamaya Kosha), 에너지층 프라나마야 코샤(Pranamaya Kosha), 마음층 마노마야 코샤(Manomaya Kosha), 지성층 비즈나나마야 코샤(Vijnanamaya Kosha), 가장 안쪽의 지복층 아난다마야 코샤(Anandamaya Kosha, 교재 표기는 Annadamaya)."
   },
   {
     "id": "phil.spirituality",
@@ -1733,7 +1795,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.214",
     "type": "fact",
     "prompt": "According to the manual, what is spirituality, and how does it differ from religion?",
-    "answer": "Spirituality is to accept & experience Universal Consciousness (Yoga is spiritual by nature). It is NOT religion — it doesn't involve rules/rituals, dogma/doctrines, or a story of origins. It is to be EXPERIENCED, not analysed, and is PERSONAL, practiced alone with no need for a group."
+    "answer": "Spirituality is to accept & experience Universal Consciousness (Yoga is spiritual by nature). It is NOT religion — it doesn't involve rules/rituals, dogma/doctrines, or a story of origins. It is to be EXPERIENCED, not analysed, and is PERSONAL, practiced alone with no need for a group.",
+    "explanationKo": "교재는 영성(spirituality)을 우주의식(Universal Consciousness)을 받아들이고 경험하는 것으로 정의하며, 종교와는 다르다고 설명함. 규칙과 의례, 교리, 기원 서사가 없고 분석이 아니라 직접 경험해야 하는 것이며, 집단이 아니라 혼자서도 할 수 있는 개인적인 것임."
   },
   {
     "id": "phil.yoga-sutras-overview",
@@ -1742,7 +1805,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.215",
     "type": "fact",
     "prompt": "When was Patanjali's Yoga Sutras written, and how many sutras does it contain?",
-    "answer": "Written between 200 BC and 400 AD; it is the foundation text of Yoga philosophy and contains 196 sutras, mainly focusing on philosophy and mind control through meditation."
+    "answer": "Written between 200 BC and 400 AD; it is the foundation text of Yoga philosophy and contains 196 sutras, mainly focusing on philosophy and mind control through meditation.",
+    "explanationKo": "파탄잘리(Patanjali)의 요가수트라(Yoga Sutras)는 기원전 200년에서 기원후 400년 사이에 쓰였으며 요가 철학의 근본 경전임. 총 196개의 수트라(sutra)로 구성되어 있고 명상을 통한 마음 통제와 철학에 주로 초점을 맞춤."
   },
   {
     "id": "phil.yogah-citta-vritti-nirodhah",
@@ -1751,7 +1815,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.215",
     "type": "fact",
     "prompt": "What does the sutra 'Yogah Citta Vritti Nirodhah' mean?",
-    "answer": "Yoga is the cessation of the activities of the mind. Yoga helps cleanse the mind by quieting it and ultimately removing all the modifications/activities (vrittis) taking place in its mind-stuff (Citta = intellect, mind, ego)."
+    "answer": "Yoga is the cessation of the activities of the mind. Yoga helps cleanse the mind by quieting it and ultimately removing all the modifications/activities (vrittis) taking place in its mind-stuff (Citta = intellect, mind, ego).",
+    "explanationKo": "요가수트라의 핵심 구절 요가 치타 브릿티 니로다하(Yogah Citta Vritti Nirodhah)는 요가는 마음 작용의 소멸이라는 뜻임. 치타(Citta, 지성/마음/자아)에서 일어나는 브릿티(vritti, 마음의 작용, 변형)를 잠재우고 없애면서 마음을 정화하는 것이 요가라는 의미."
   },
   {
     "id": "phil.ashtanga-8-limbs",
@@ -1792,7 +1857,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Samadhi",
         "note": "Total absorption"
       }
-    ]
+    ],
+    "explanationKo": "파탄잘리가 제시한 아쉬탕가 요가(Ashtanga Yoga)의 8단계: 사회적 규범 야마(Yama), 개인적 규율 니야마(Niyama), 자세 아사나(Asana), 호흡 프라나야마(Pranayama), 감각 철수 프라티야하라(Pratyahara, 교재 표기는 Prathyara), 집중 다라나(Dharana), 명상 디야나(Dhyana), 완전한 몰입 사마디(Samadhi)."
   },
   {
     "id": "phil.yamas",
@@ -1821,7 +1887,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Aparigraha",
         "note": "Non-possessiveness"
       }
-    ]
+    ],
+    "explanationKo": "야마(Yama)는 다섯 가지 사회적 도덕 규범임: 비폭력 아힘사(Ahimsa), 진실함 사티아(Satya), 훔치지 않음 아스테야(Asteya), 절제 브라마차리아(Brahmacharya), 무소유 아파리그라하(Aparigraha)."
   },
   {
     "id": "phil.niyamas",
@@ -1850,7 +1917,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Isvarapranidhana",
         "note": "Surrender to Higher Self"
       }
-    ]
+    ],
+    "explanationKo": "니야마(Niyama)는 다섯 가지 개인적 수행 지침임: 청결 사우차(Sauca), 만족 산토사(Santosa), 고행과 절제 타파스(Tapas), 경전 공부 스바디야야(Svadhyaya), 절대자에 대한 귀의 이스바라프라니다나(Isvarapranidhana)."
   },
   {
     "id": "phil.asana-per-yoga-sutras",
@@ -1859,7 +1927,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.215",
     "type": "fact",
     "prompt": "According to Patanjali's Yoga Sutras, what should Asana be, and how many sutras address it?",
-    "answer": "Asana should be steady and comfortable, bringing ease in effort and awareness while transcending body consciousness, i.e. fixed on the infinite. A total of 3 sutras address Asana."
+    "answer": "Asana should be steady and comfortable, bringing ease in effort and awareness while transcending body consciousness, i.e. fixed on the infinite. A total of 3 sutras address Asana.",
+    "explanationKo": "파탄잘리 요가수트라에서 아사나(Asana)는 안정되고 편안해야 하며(steady and comfortable), 애씀이 없는 편안함과 몸에 대한 의식을 초월해 무한한 것에 마음을 고정하는 상태를 뜻함. 아사나를 다루는 수트라는 총 3개임."
   },
   {
     "id": "phil.pranayama-per-yoga-sutras",
@@ -1868,7 +1937,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.215",
     "type": "fact",
     "prompt": "According to Patanjali's Yoga Sutras, what does Pranayama focus on, and how many sutras address it?",
-    "answer": "Pranayama focuses on Kumbhaka (hold) and on 'removing the veil covering the light of the citta' (enhancing clarity of thoughts), so the mind becomes ready for meditation. A total of 5 sutras address Pranayama."
+    "answer": "Pranayama focuses on Kumbhaka (hold) and on 'removing the veil covering the light of the citta' (enhancing clarity of thoughts), so the mind becomes ready for meditation. A total of 5 sutras address Pranayama.",
+    "explanationKo": "파탄잘리 요가수트라에서 프라나야마(Pranayama)는 쿰바카(Kumbhaka, 숨을 멈춤)와 치타(citta)를 덮고 있는 장막을 걷어내어 생각을 명료하게 함으로써 마음을 명상에 적합한 상태로 만드는 데 초점을 둠. 프라나야마를 다루는 수트라는 총 5개임."
   },
   {
     "id": "phil.meditation-composition",
@@ -1877,7 +1947,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.215",
     "type": "fact",
     "prompt": "What three limbs together compose 'Meditation' in Patanjali's Yoga Sutras, and what is its aim?",
-    "answer": "Meditation is composed of concentration (Dharana), meditation (Dhyana) and Samadhi, and aims at an uninterrupted flow of awareness toward an object."
+    "answer": "Meditation is composed of concentration (Dharana), meditation (Dhyana) and Samadhi, and aims at an uninterrupted flow of awareness toward an object.",
+    "explanationKo": "요가수트라에서 명상(meditation)은 집중 다라나(Dharana), 명상 디야나(Dhyana), 사마디(Samadhi) 세 단계가 합쳐진 것으로, 대상을 향한 끊김 없는 의식의 흐름을 목표로 함."
   },
   {
     "id": "phil.vrittis",
@@ -1906,7 +1977,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Smrti",
         "note": "Memory"
       }
-    ]
+    ],
+    "explanationKo": "브릿티(Vritti)는 마음에서 일어나는 다섯 가지 작용임: 바른 지식 프라마나(Pramana), 잘못된 지식 비파리야야(Viparyaya), 상상 비칼파(Vikalpa), 잠 니드라(Nidra), 기억 스므리티(Smrti)."
   },
   {
     "id": "phil.vrittis-modes",
@@ -1915,7 +1987,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.215",
     "type": "fact",
     "prompt": "In what two modes can vrittis occur?",
-    "answer": "Pleasant or painful"
+    "answer": "Pleasant or painful",
+    "explanationKo": "브릿티(vritti)는 유쾌한(pleasant) 상태와 고통스러운(painful) 상태 두 가지 양태로 나타날 수 있음."
   },
   {
     "id": "phil.kleshas",
@@ -1944,7 +2017,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Abhinivesha",
         "note": "Clinging to life, fear of death"
       }
-    ]
+    ],
+    "explanationKo": "클레샤(Klesha)는 고통의 원인이 되는 다섯 가지 번뇌임: 다른 모든 클레샤의 뿌리인 무지 아비디야(Avidya), 개별성과 자아의식을 뜻하는 아스미타(Asmita, 교재 표기는 Amista), 집착과 중독적 애착을 뜻하는 라가(Raga), 혐오와 반감을 뜻하는 드베샤(Dvesha), 삶에 대한 집착과 죽음에 대한 두려움을 뜻하는 아비니베샤(Abhinivesha)."
   },
   {
     "id": "phil.abhyasa-and-vairagya",
@@ -1953,7 +2027,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.215",
     "type": "fact",
     "prompt": "What are Abhyasa and Vairagya, according to Patanjali's Yoga Sutras?",
-    "answer": "Abhyasa = practice (efforts put over a long time, uninterrupted and with reverence). Vairagya = detachment (non-craving for things experienced or heard of)."
+    "answer": "Abhyasa = practice (efforts put over a long time, uninterrupted and with reverence). Vairagya = detachment (non-craving for things experienced or heard of).",
+    "explanationKo": "아비아사(Abhyasa)는 오랜 시간 끊임없이 정성을 다해 쏟는 수련(practice)을 뜻하고, 바이라기야(Vairagya)는 경험했거나 들은 것에 대해 갈망하지 않는 초연함, 즉 이욕(detachment)을 뜻함."
   },
   {
     "id": "phil.hatha-etymology",
@@ -1962,7 +2037,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.216",
     "type": "fact",
     "prompt": "What does the word 'Hatha' represent?",
-    "answer": "The union of Ha and Tha — a balance of opposites (but not actually merging)."
+    "answer": "The union of Ha and Tha — a balance of opposites (but not actually merging).",
+    "explanationKo": "하타(Hatha)라는 단어는 하(Ha)와 타(Tha)의 결합을 나타내며, 완전히 하나로 섞이는 것이 아니라 대립하는 두 성질의 균형을 상징함."
   },
   {
     "id": "phil.ha-tha-table",
@@ -1995,7 +2071,8 @@ window.KNOWLEDGE_UNITS = [
         "Masculine",
         "Feminine"
       ]
-    ]
+    ],
+    "explanationKo": "하(Ha)와 타(Tha)가 각각 상징하는 대립쌍을 정리한 표임: 오른쪽(Right)과 왼쪽(Left), 핑갈라(Pingala) 나디와 이다(Ida) 나디, 태양(Sun)과 달(Moon), 뜨거움(Hot)과 차가움(Cold), 남성성(Masculine)과 여성성(Feminine)."
   },
   {
     "id": "phil.hatha-yoga-aim-and-modern-shift",
@@ -2004,7 +2081,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.216",
     "type": "fact",
     "prompt": "What is Hatha Yoga's traditional aim, and how has that shifted in the modern 'Yoga as exercise' context?",
-    "answer": "Traditionally, Hatha Yoga's aim is the union of the individual soul with the universal soul (Shakti + Shiva / Kundalini energy + Cosmic energy / own Self + collective Self), pursued through Kundalini awakening. Since being labelled 'Yoga as exercise', it has become about holding asana for about 30 seconds and focusing on mind/body awareness."
+    "answer": "Traditionally, Hatha Yoga's aim is the union of the individual soul with the universal soul (Shakti + Shiva / Kundalini energy + Cosmic energy / own Self + collective Self), pursued through Kundalini awakening. Since being labelled 'Yoga as exercise', it has become about holding asana for about 30 seconds and focusing on mind/body awareness.",
+    "explanationKo": "하타요가(Hatha Yoga)의 전통적 목표는 샥티(Shakti)와 시바(Shiva), 즉 쿤달리니(Kundalini) 에너지와 우주 에너지, 개아와 전체 자아의 합일이며 쿤달리니 각성을 통해 추구함. 그러나 운동으로서의 요가(Yoga as exercise)로 불리게 된 이후로는 아사나를 약 30초간 유지하며 몸과 마음의 알아차림에 집중하는 방식으로 바뀜."
   },
   {
     "id": "phil.hatha-yoga-texts-overview",
@@ -2013,7 +2091,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.216",
     "type": "fact",
     "prompt": "How many Hatha Yoga texts exist, over what period were they written, and which are the most important?",
-    "answer": "There are over 2000 Hatha Yoga texts, written from the 11th to the 19th century. The 2 most important are Hatha Yoga Pradipika (15th century) and Gheranda Samhita (17th century). Other well-known texts include Shiv Samhita and Goraksha Shatak (manual: 'GorakshaShatak')."
+    "answer": "There are over 2000 Hatha Yoga texts, written from the 11th to the 19th century. The 2 most important are Hatha Yoga Pradipika (15th century) and Gheranda Samhita (17th century). Other well-known texts include Shiv Samhita and Goraksha Shatak (manual: 'GorakshaShatak').",
+    "explanationKo": "하타요가 문헌은 11세기부터 19세기까지 쓰인 2000여 종이 있으며, 그중 가장 중요한 두 문헌은 15세기의 하타요가 프라디피카(Hatha Yoga Pradipika)와 17세기의 게란다 상히타(Gheranda Samhita)임. 그 외에도 시바 상히타(Shiv Samhita), 고락샤 샤타크(Goraksha Shatak) 등이 잘 알려져 있음."
   },
   {
     "id": "phil.gheranda-samhita-focus",
@@ -2022,7 +2101,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.216",
     "type": "fact",
     "prompt": "What does Gheranda Samhita focus on, and how does its scope compare to Hatha Yoga Pradipika?",
-    "answer": "Gheranda Samhita focuses more on purification of body and mind, and describes many more practices than Hatha Yoga Pradipika: 32 asanas, 21 shuddhi kriyas (manual: 'shuddi kriyas'), 25 mudras, etc."
+    "answer": "Gheranda Samhita focuses more on purification of body and mind, and describes many more practices than Hatha Yoga Pradipika: 32 asanas, 21 shuddhi kriyas (manual: 'shuddi kriyas'), 25 mudras, etc.",
+    "explanationKo": "게란다 상히타(Gheranda Samhita)는 몸과 마음의 정화(purification)에 더 중점을 두며, 하타요가 프라디피카보다 훨씬 많은 수련법을 다룸(아사나 32개, 정화법 샤트카르마 21개, 무드라 25개 등)."
   },
   {
     "id": "phil.hyp-4-limbs",
@@ -2043,7 +2123,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Nadanusandhan"
       }
-    ]
+    ],
+    "explanationKo": "하타요가 프라디피카(Hatha Yoga Pradipika)의 4단계 구성: 아사나(Asana), 프라나야마(Pranayama), 무드라(Mudra), 나단누산단(Nadanusandhan, 내면의 소리에 대한 명상)."
   },
   {
     "id": "phil.gs-7-limbs",
@@ -2073,7 +2154,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Samadhi"
       }
-    ]
+    ],
+    "explanationKo": "게란다 상히타(Gheranda Samhita)의 7단계 구성: 정화법 샤트카르마(Shatkarma), 아사나(Asana), 무드라(Mudra), 감각 철수 프라티야하라(Pratyahara), 프라나야마(Pranayama), 명상 디야나(Dhyana), 사마디(Samadhi)."
   },
   {
     "id": "phil.hyp-practice-counts",
@@ -2112,7 +2194,8 @@ window.KNOWLEDGE_UNITS = [
         "1",
         "Nadanusandhana is the only one described — a deep meditation on the inner sounds (not studied in 200h YTT)."
       ]
-    ]
+    ],
+    "explanationKo": "하타요가 프라디피카가 다루는 수련법의 개수와 내용을 정리한 표임: 아사나 15개(명상 자세인 싯다아사나/파드마아사나/스와스티카아사나/바드라아사나 등을 강조), 프라나야마 8개(웃자이/브라마리 등), 정화법 샤트디 크리야 6개(네티/다우티 등), 프라나가 수슘나로 들어가도록 돕는 무드라 10개(그중 4개는 반다), 명상 기법 1개(나단누산다나)."
   },
   {
     "id": "phil.hyp-meditation-asanas",
@@ -2133,7 +2216,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Bhadrasana"
       }
-    ]
+    ],
+    "explanationKo": "하타요가 프라디피카가 특히 강조하는 4가지 명상용 아사나: 싯다아사나(Siddhasana), 파드마아사나(Padmasana), 스와스티카아사나(Swastikasana), 바드라아사나(Bhadrasana)."
   },
   {
     "id": "phil.hyp-pranayamas",
@@ -2168,7 +2252,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Moorcha",
         "note": "Listed in parentheses in the manual"
       }
-    ]
+    ],
+    "explanationKo": "하타요가 프라디피카에 나오는 8가지 프라나야마(Pranayama): 웃자이(Ujjayi), 브라마리(Bhramari), 바스트리카(Bhastrika), 수리야베단(Surya Bedhan), 시트카리(Sheetkari), 시트카리(Sheetkali), 그리고 괄호로 언급되는 플라비니(Plavini)와 무르차(Moorcha)."
   },
   {
     "id": "phil.hyp-shuddhi-kriyas",
@@ -2195,7 +2280,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Basti"
       }
-    ]
+    ],
+    "explanationKo": "하타요가 프라디피카에 나오는 6가지 정화법 샤트디 크리야(Shuddhi Kriya): 네티(Neti), 다우티(Dhauti), 트라타카(Trataka), 카팔바티(Kapalbhati), 나울리(Nauli), 바스티(Basti)."
   },
   {
     "id": "phil.hyp-mudras-overview",
@@ -2204,7 +2290,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.216",
     "type": "fact",
     "prompt": "What is the purpose of the mudras in Hatha Yoga Pradipika, and how many of the 10 are bandhas?",
-    "answer": "Mudras facilitate prana entering sushumna. Of the 10 mudras, 4 are bandhas (energy locks)."
+    "answer": "Mudras facilitate prana entering sushumna. Of the 10 mudras, 4 are bandhas (energy locks).",
+    "explanationKo": "하타요가 프라디피카의 무드라(mudra)는 프라나(prana)가 수슘나(sushumna)로 들어가도록 돕는 역할을 하며, 총 10개의 무드라 중 4개는 에너지를 잠그는 반다(bandha)임."
   },
   {
     "id": "phil.hyp-bandhas",
@@ -2228,7 +2315,8 @@ window.KNOWLEDGE_UNITS = [
         "en": "Maha Bandha",
         "note": "Combines the other three bandhas, practiced all at the same time"
       }
-    ]
+    ],
+    "explanationKo": "하타요가 프라디피카의 4가지 반다(Bandha, 에너지 잠금): 물라 반다(Moola Bandha), 우디야나 반다(Uddiyana Bandha), 잘란다르 반다(Jalandhar Bandha), 그리고 이 세 반다를 동시에 모두 행하는 마하 반다(Maha Bandha)."
   },
   {
     "id": "phil.hyp-meditation-technique",
@@ -2237,7 +2325,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.216",
     "type": "fact",
     "prompt": "Which meditation technique is described in Hatha Yoga Pradipika, and what does it involve?",
-    "answer": "Nadanusandhana — the only meditation technique described. It is a deep meditation on the inner sounds (not studied in the 200h YTT)."
+    "answer": "Nadanusandhana — the only meditation technique described. It is a deep meditation on the inner sounds (not studied in the 200h YTT).",
+    "explanationKo": "하타요가 프라디피카에서 다루는 유일한 명상 기법은 나단누산다나(Nadanusandhana)로, 내면의 소리에 대한 깊은 명상을 뜻하며 200시간 지도자과정(200h YTT)에서는 다루지 않음."
   },
   {
     "id": "phil.mitahara-definition",
@@ -2246,7 +2335,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.216",
     "type": "fact",
     "prompt": "What is Mitahara?",
-    "answer": "The moderate yogic diet — not just about healthy eating but about MODERATION (½ food, ¼ water, ¼ empty stomach). It was an advanced concept for its time, since civilisations then had no concept of healthy eating."
+    "answer": "The moderate yogic diet — not just about healthy eating but about MODERATION (½ food, ¼ water, ¼ empty stomach). It was an advanced concept for its time, since civilisations then had no concept of healthy eating.",
+    "explanationKo": "미타하라(Mitahara)는 절제된 요가식 식단을 뜻함. 단순히 건강한 식사가 아니라 절제(moderation) 자체가 핵심으로, 위장을 음식 1/2, 물 1/4, 빈 공간 1/4로 채우는 방식임. 당시 건강한 식생활 개념 자체가 없던 시대에 이는 상당히 앞선 개념이었음."
   },
   {
     "id": "phil.mitahara-guidance",
@@ -2255,7 +2345,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.216",
     "type": "fact",
     "prompt": "What does Hatha Yoga Pradipika's Mitahara guidance say about food choice?",
-    "answer": "It lists recommended foods and foods to avoid (including alcohol and meat/fish). Most importantly, food must be nourishing, pleasing, and suitable for the person."
+    "answer": "It lists recommended foods and foods to avoid (including alcohol and meat/fish). Most importantly, food must be nourishing, pleasing, and suitable for the person.",
+    "explanationKo": "하타요가 프라디피카의 미타하라(Mitahara) 지침은 권장 음식과 피해야 할 음식(술, 육류/생선 포함)을 제시함. 가장 중요한 기준은 음식이 영양가 있고(nourishing), 만족스러우며(pleasing), 그 사람에게 적합한지(suitable) 여부임."
   },
   {
     "id": "phil.prana-definition",
@@ -2264,7 +2355,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.217",
     "type": "fact",
     "prompt": "What is Prana?",
-    "answer": "Vital Energy (vital force, life force) that flows all over the body. Prana is the source of life and regulates all functions and activities in the body."
+    "answer": "Vital Energy (vital force, life force) that flows all over the body. Prana is the source of life and regulates all functions and activities in the body.",
+    "explanationKo": "프라나(Prana)는 몸 전체를 흐르는 생명 에너지(Vital Energy)임. 생명의 근원이며 몸의 모든 기능과 활동을 조절함."
   },
   {
     "id": "phil.prana-breath-relationship",
@@ -2273,7 +2365,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.217",
     "type": "fact",
     "prompt": "Is Prana limited to the breath?",
-    "answer": "No — breath is the main carrier of vital energy, but prana is not limited to breath."
+    "answer": "No — breath is the main carrier of vital energy, but prana is not limited to breath.",
+    "explanationKo": "프라나(prana)는 호흡에 국한되지 않음. 호흡(breath)은 생명 에너지를 실어 나르는 주된 매개체일 뿐, 프라나 자체는 호흡보다 더 넓은 개념임."
   },
   {
     "id": "phil.prana-sources",
@@ -2291,7 +2384,8 @@ window.KNOWLEDGE_UNITS = [
       {
         "en": "Food"
       }
-    ]
+    ],
+    "explanationKo": "프라나(prana)의 주요 원천 세 가지: 호흡(Breath), 햇빛(Sunlight), 음식(Food)."
   },
   {
     "id": "phil.nadis-overview",
@@ -2300,7 +2394,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.217",
     "type": "fact",
     "prompt": "What are nadis, and how many of them are there?",
-    "answer": "Nadis are the body's energy channels; they need to be cleansed for prana to flow freely. There are 72,000 nadis in total, with 10 major ones, including the 3 most important (Ida, Pingala, Sushumna)."
+    "answer": "Nadis are the body's energy channels; they need to be cleansed for prana to flow freely. There are 72,000 nadis in total, with 10 major ones, including the 3 most important (Ida, Pingala, Sushumna).",
+    "explanationKo": "나디(Nadi)는 몸의 에너지 통로로, 프라나가 자유롭게 흐르려면 정화되어야 함. 전체 72,000개의 나디가 있으며, 그중 10개가 주요 나디이고 이다(Ida), 핑갈라(Pingala), 수슘나(Sushumna) 3개가 가장 중요함."
   },
   {
     "id": "phil.ida-pingala-definition",
@@ -2309,7 +2404,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.217",
     "type": "fact",
     "prompt": "What are Ida and Pingala, and what do they represent?",
-    "answer": "The most active nadis, representing opposites (left/right, cold/hot)."
+    "answer": "The most active nadis, representing opposites (left/right, cold/hot).",
+    "explanationKo": "이다(Ida)와 핑갈라(Pingala)는 가장 활발히 작용하는 나디로, 각각 왼쪽/오른쪽, 차가움/뜨거움 같은 대립되는 성질을 나타냄."
   },
   {
     "id": "phil.sushumna-definition",
@@ -2318,7 +2414,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.217",
     "type": "fact",
     "prompt": "What is Sushumna, and why is it important?",
-    "answer": "The central nadi/path that needs to be activated for kundalini to rise through it."
+    "answer": "The central nadi/path that needs to be activated for kundalini to rise through it.",
+    "explanationKo": "수슘나(Sushumna)는 중심 나디(통로)로, 쿤달리니(kundalini)가 상승하려면 이 통로가 활성화되어야 함."
   },
   {
     "id": "phil.chakras-definition",
@@ -2327,7 +2424,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.217",
     "type": "fact",
     "prompt": "What are chakras, according to the manual?",
-    "answer": "Blockages in the nadis where energy is spinning in a circle, needing to be unblocked."
+    "answer": "Blockages in the nadis where energy is spinning in a circle, needing to be unblocked.",
+    "explanationKo": "교재는 차크라(chakra)를 나디 안에서 에너지가 원형으로 맴돌며 막혀 있는 지점(blockage)으로 정의하며, 이는 풀어주어야 할 대상임."
   },
   {
     "id": "phil.seven-chakras",
@@ -2408,7 +2506,8 @@ window.KNOWLEDGE_UNITS = [
         "The Universe",
         "Spirituality, enlightenment"
       ]
-    ]
+    ],
+    "explanationKo": "7개의 주요 차크라(chakra)를 번호, 원소, 만트라, 꽃잎 수, 연관되는 대상 범위(YOU +), 핵심 키워드 기준으로 정리한 표임. 1번 물라다라(Mooladhara, 흙/LAM/4장/그룹/뿌리내림)부터 7번 사하스라라(Sahasrara, 우주/영성)까지 위로 올라가며 연관 대상이 가족에서 우주로 점점 확장됨."
   },
   {
     "id": "phil.kundalini-terms",
@@ -2433,7 +2532,8 @@ window.KNOWLEDGE_UNITS = [
         "Kundalini Awakening",
         "When Kundalini energy enters sushumna and rises to the top"
       ]
-    ]
+    ],
+    "explanationKo": "쿤달리니(Kundalini), 쿤달리니 요가(Kundalini Yoga), 쿤달리니 각성(Kundalini Awakening)의 용어 구분표임: 쿤달리니는 우리 안에 잠재된 에너지에 대한 이론, 쿤달리니 요가는 이 에너지를 깨우기 위한 영적 수행들, 쿤달리니 각성은 이 에너지가 수슘나(sushumna)에 들어가 정수리까지 상승하는 현상을 뜻함."
   },
   {
     "id": "phil.kundalini-awakening-nature",
@@ -2442,7 +2542,8 @@ window.KNOWLEDGE_UNITS = [
     "source": "p.217",
     "type": "fact",
     "prompt": "What is Kundalini Awakening essentially, and what alternate, non-permanent form can it take?",
-    "answer": "It is essentially self-realisation, although it can also mean a 'mini-awakening' — a non-permanent state."
+    "answer": "It is essentially self-realisation, although it can also mean a 'mini-awakening' — a non-permanent state.",
+    "explanationKo": "쿤달리니 각성(Kundalini Awakening)은 본질적으로 자기실현(self-realisation)을 의미하지만, 영구적이지 않은 일시적 상태인 미니 각성(mini-awakening) 형태로도 나타날 수 있음."
   },
   {
     "id": "phil.cloze.yoga-etymology",
@@ -2454,7 +2555,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "Yuj",
       "TO UNITE"
-    ]
+    ],
+    "explanationKo": "요가(Yoga)라는 단어가 산스크리트어 어근 유즈(Yuj)에서 왔고 뜻이 하나로 묶다(TO UNITE)라는 것을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yoga-def-union",
@@ -2466,7 +2568,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "UNION",
       "Hatha Yoga texts"
-    ]
+    ],
+    "explanationKo": "하타요가(Hatha Yoga) 경전이 요가를 개인의식과 우주의식의 합일(UNION)로 정의한다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yoga-def-concentration",
@@ -2478,7 +2581,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "CONCENTRATION",
       "Patanjali's Yoga Sutras"
-    ]
+    ],
+    "explanationKo": "파탄잘리(Patanjali)의 요가수트라가 요가를 마음을 초월하려는 의도를 가진 집중(CONCENTRATION)으로 정의한다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yoga-def-control",
@@ -2490,7 +2594,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "CONTROL",
       "Kathopanishad"
-    ]
+    ],
+    "explanationKo": "우파니샤드(특히 카토파니샤드, Kathopanishad)가 요가를 감각에 대한 통제(CONTROL)로 정의한다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yoga-goal-and-paths",
@@ -2503,7 +2608,8 @@ window.KNOWLEDGE_UNITS = [
       "kaivalya",
       "stopping the thoughts",
       "awakening the kundalini energy"
-    ]
+    ],
+    "explanationKo": "요가의 궁극 목표인 카이발리아(kaivalya, 해탈)와 이를 이루는 두 경로, 즉 라자요가의 생각 멈추기(stopping the thoughts)와 하타요가의 쿤달리니 각성(awakening the kundalini energy)을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yoga-not-asana",
@@ -2515,7 +2621,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "Yoga is not asana",
       "holistic science"
-    ]
+    ],
+    "explanationKo": "요가는 아사나가 아니며(Yoga is not asana) 다양한 측면을 아우르는 총체적 학문(holistic science)이라는 문장을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yoga-history-early",
@@ -2527,7 +2634,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "3000 BC to 100AD",
       "200 BC - 400AD"
-    ]
+    ],
+    "explanationKo": "요가 역사 중 전고전기(기원전 3000년부터 기원후 100년)와 파탄잘리가 체계를 세운 고전기(기원전 200년부터 기원후 400년)의 연대를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yoga-history-later",
@@ -2540,7 +2648,8 @@ window.KNOWLEDGE_UNITS = [
       "Tantra",
       "Vivekananda",
       "'Yoga as exercise'"
-    ]
+    ],
+    "explanationKo": "후고전기에 탄트라(Tantra)와 하타요가가 등장하고, 근대기(1900년대)에 비베카난다(Vivekananda)와 함께 운동으로서의 요가('Yoga as exercise')가 발전했다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.veda-scripture",
@@ -2552,7 +2661,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "oldest scripture",
       "Rig, Yajur, Sam, Atharva"
-    ]
+    ],
+    "explanationKo": "베다(Veda)가 세계에서 가장 오래된 경전(oldest scripture)이며 리그/야주르/사마/아타르바(Rig, Yajur, Sam, Atharva) 4부로 구성된다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.four-schools-of-yoga",
@@ -2565,7 +2675,8 @@ window.KNOWLEDGE_UNITS = [
       "Path of Action",
       "Path of Devotion",
       "Royal path"
-    ]
+    ],
+    "explanationKo": "요가의 네 갈래인 카르마요가(행위의 길), 박티요가(헌신의 길), 즈나나요가(지혜의 길), 라자요가(마음 통제의 왕도)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.three-gunas",
@@ -2578,7 +2689,8 @@ window.KNOWLEDGE_UNITS = [
       "SATTVA",
       "RAJAS",
       "TAMAS"
-    ]
+    ],
+    "explanationKo": "프라크리티의 세 성질인 사트바(SATTVA, 밝음/지혜), 라자스(RAJAS, 활동/열정), 타마스(TAMAS, 무기력/어둠)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.panchakosha",
@@ -2591,7 +2703,8 @@ window.KNOWLEDGE_UNITS = [
       "Annamaya Kosha",
       "Vijnanamaya Kosha",
       "Annadamaya Kosha"
-    ]
+    ],
+    "explanationKo": "참자아를 감싸는 다섯 겹의 판차코샤(Panchakosha) 중 안나마야 코샤(음식층), 비즈나나마야 코샤(지성층), 아난다마야 코샤(지복층, 교재 표기 Annadamaya)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.what-is-spirituality",
@@ -2604,7 +2717,8 @@ window.KNOWLEDGE_UNITS = [
       "Universal Consciousness",
       "NOT RELIGION",
       "EXPERIENCED"
-    ]
+    ],
+    "explanationKo": "영성(spirituality)이 우주의식(Universal Consciousness)을 경험하는 것이며 종교가 아니고(NOT RELIGION) 직접 경험되어야(EXPERIENCED) 한다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yoga-sutras-dating",
@@ -2616,7 +2730,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "200 BC - 400 AD",
       "foundation text"
-    ]
+    ],
+    "explanationKo": "요가수트라가 기원전 200년에서 기원후 400년 사이에 쓰였고 요가 철학의 근본 경전(foundation text)이라는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yoga-sutras-196",
@@ -2628,7 +2743,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "196 sutras",
       "mind control"
-    ]
+    ],
+    "explanationKo": "요가수트라가 총 196개 수트라로 구성되며 주로 마음 통제(mind control)를 다룬다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.yogah-citta-vritti-nirodhah",
@@ -2640,7 +2756,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "cessation",
       "activities"
-    ]
+    ],
+    "explanationKo": "요가는 마음 작용의 소멸(cessation of the activities)이라는 핵심 구절을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.mind-cleansing-vrittis",
@@ -2652,7 +2769,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "vrittis",
       "Citta"
-    ]
+    ],
+    "explanationKo": "요가가 치타(Citta, 지성/마음/자아)에서 일어나는 브릿티(vritti, 마음의 작용)를 잠재우고 제거함으로써 마음을 정화한다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.eight-limbs-ashtanga",
@@ -2664,7 +2782,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "PRATHYARA",
       "SAMADHI"
-    ]
+    ],
+    "explanationKo": "아쉬탕가 요가의 8단계 중 감각 철수를 뜻하는 프라티야하라(PRATHYARA)와 완전한 몰입을 뜻하는 사마디(SAMADHI)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.five-yamas",
@@ -2677,7 +2796,8 @@ window.KNOWLEDGE_UNITS = [
       "AHIMSA",
       "BRAHMACHARYA",
       "APARIGRAHA"
-    ]
+    ],
+    "explanationKo": "5가지 야마 중 비폭력 아힘사(AHIMSA), 절제 브라마차리아(BRAHMACHARYA), 무소유 아파리그라하(APARIGRAHA)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.five-niyamas",
@@ -2690,7 +2810,8 @@ window.KNOWLEDGE_UNITS = [
       "SAUCA",
       "TAPAS",
       "ISVARAPRANIDHANA"
-    ]
+    ],
+    "explanationKo": "5가지 니야마 중 청결 사우차(SAUCA), 고행 타파스(TAPAS), 절대자에 대한 귀의 이스바라프라니다나(ISVARAPRANIDHANA)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.asana-sutras",
@@ -2702,7 +2823,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "steady and comfortable",
       "3 sutras"
-    ]
+    ],
+    "explanationKo": "아사나가 안정되고 편안해야 한다(steady and comfortable)는 것과, 아사나를 다루는 수트라가 총 3개(3 sutras)라는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.pranayama-sutras",
@@ -2714,7 +2836,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "Kumbhaka",
       "5 sutras"
-    ]
+    ],
+    "explanationKo": "프라나야마가 쿰바카(Kumbhaka, 숨 멈춤)에 초점을 두며 이를 다루는 수트라가 총 5개(5 sutras)라는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.five-vrittis",
@@ -2727,7 +2850,8 @@ window.KNOWLEDGE_UNITS = [
       "VIPARYAYA",
       "VIKALPA",
       "SMRTI"
-    ]
+    ],
+    "explanationKo": "5가지 브릿티 중 잘못된 지식 비파리야야(VIPARYAYA), 상상 비칼파(VIKALPA), 기억 스므리티(SMRTI)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.five-kleshas",
@@ -2740,7 +2864,8 @@ window.KNOWLEDGE_UNITS = [
       "AVIDYA",
       "the root of all others",
       "ABHINIVESHA"
-    ]
+    ],
+    "explanationKo": "5가지 클레샤 중 다른 모든 번뇌의 뿌리인 무지 아비디야(AVIDYA, the root of all others)와 삶에 대한 집착을 뜻하는 아비니베샤(ABHINIVESHA)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.abhyasa-vairagya",
@@ -2753,7 +2878,8 @@ window.KNOWLEDGE_UNITS = [
       "ABHYASA",
       "VAIRAGYA",
       "non - craving"
-    ]
+    ],
+    "explanationKo": "수련을 뜻하는 아비아사(ABHYASA)와 초연함, 즉 갈망하지 않음(non-craving)을 뜻하는 바이라기야(VAIRAGYA)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.hatha-meaning",
@@ -2765,7 +2891,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "Ha and Tha",
       "balance of opposites"
-    ]
+    ],
+    "explanationKo": "하타(HATHA)가 하(Ha)와 타(Tha)의 결합이며 대립의 균형(balance of opposites)을 상징한다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.hatha-yoga-aim",
@@ -2777,7 +2904,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "union of the individual soul with the universal soul",
       "Shakti + Shiva"
-    ]
+    ],
+    "explanationKo": "하타요가의 진짜 목표가 개아와 우주아의 합일(union of the individual soul with the universal soul), 즉 샥티와 시바(Shakti + Shiva)의 합일이라는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.hatha-yoga-as-exercise",
@@ -2789,7 +2917,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "Kundalini awakening",
       "30\""
-    ]
+    ],
+    "explanationKo": "전통적으로 하타요가는 쿤달리니 각성(Kundalini awakening)이 목적이었지만, 운동으로서의 요가로 불리게 된 이후 아사나를 약 30초(30\") 유지하는 방식으로 바뀌었다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.hatha-texts-count",
@@ -2801,7 +2930,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "over 2000",
       "11th to the 19th century"
-    ]
+    ],
+    "explanationKo": "하타요가 문헌이 2000종 이상(over 2000)이며 11세기부터 19세기(11th to the 19th century)까지 쓰였다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.two-key-hatha-texts",
@@ -2814,7 +2944,8 @@ window.KNOWLEDGE_UNITS = [
       "Hatha Yoga Pradipika",
       "Gheranda Samhita",
       "GorakshaShatak"
-    ]
+    ],
+    "explanationKo": "가장 중요한 두 하타요가 문헌인 하타요가 프라디피카(Hatha Yoga Pradipika)와 게란다 상히타(Gheranda Samhita), 그 외 잘 알려진 고락샤 샤타크(GorakshaShatak)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.gheranda-samhita-focus",
@@ -2827,7 +2958,8 @@ window.KNOWLEDGE_UNITS = [
       "purification of body and mind",
       "32 asanas",
       "25 mudras"
-    ]
+    ],
+    "explanationKo": "게란다 상히타가 몸과 마음의 정화(purification of body and mind)에 중점을 두며 아사나 32개, 무드라 25개 등 더 많은 수련법을 다룬다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.limbs-hyp-vs-gheranda",
@@ -2840,7 +2972,8 @@ window.KNOWLEDGE_UNITS = [
       "4 limbs",
       "7 limbs",
       "Shatkarma"
-    ]
+    ],
+    "explanationKo": "하타요가 프라디피카가 4단계(4 limbs), 게란다 상히타가 7단계(7 limbs)로 구성되며 게란다 상히타에만 있는 정화법 샤트카르마(Shatkarma)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.hyp-practice-counts",
@@ -2853,7 +2986,8 @@ window.KNOWLEDGE_UNITS = [
       "15 Asanas",
       "10 Mudras",
       "1 Meditation technique"
-    ]
+    ],
+    "explanationKo": "하타요가 프라디피카가 다루는 아사나 15개, 무드라 10개, 명상 기법 1개의 개수를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.nadanusandhana",
@@ -2865,7 +2999,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "inner sounds",
       "not studied in 200h YTT"
-    ]
+    ],
+    "explanationKo": "하타요가 프라디피카의 유일한 명상 기법인 나단누산다나(Nadanusandhana)가 내면의 소리(inner sounds)에 대한 명상이며 200시간 지도자과정에서는 다루지 않는다(not studied in 200h YTT)는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.four-bandhas",
@@ -2878,7 +3013,8 @@ window.KNOWLEDGE_UNITS = [
       "Moola Bandha",
       "Maha Bandha",
       "all at same time"
-    ]
+    ],
+    "explanationKo": "4가지 반다 중 물라 반다(Moola Bandha)와, 나머지 셋을 동시에(all at same time) 행하는 마하 반다(Maha Bandha)를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.mitahara",
@@ -2891,7 +3027,8 @@ window.KNOWLEDGE_UNITS = [
       "MODERATE YOGIC DIET",
       "½ food, ¼ water, ¼ empty",
       "alcohol and meat/fish"
-    ]
+    ],
+    "explanationKo": "미타하라(MITAHARA)가 절제된 요가식 식단(MODERATE YOGIC DIET)이며 음식 1/2, 물 1/4, 빈 공간 1/4(½ food, ¼ water, ¼ empty) 비율을 지키고 술과 육류/생선을 피한다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.prana-definition",
@@ -2903,7 +3040,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "Vital Energy",
       "flows all over our body"
-    ]
+    ],
+    "explanationKo": "프라나(PRANA)가 몸 전체를 흐르는(flows all over our body) 생명 에너지(Vital Energy)라는 정의를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.prana-source-of-life",
@@ -2915,7 +3053,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "source of life",
       "regulates all functions"
-    ]
+    ],
+    "explanationKo": "프라나가 생명의 근원(source of life)이며 몸의 모든 기능을 조절한다(regulates all functions)는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.prana-prime-sources",
@@ -2926,7 +3065,8 @@ window.KNOWLEDGE_UNITS = [
     "text": "The prime sources of prana - breath, sunlight and food.",
     "blanks": [
       "breath, sunlight and food"
-    ]
+    ],
+    "explanationKo": "프라나의 주요 원천이 호흡, 햇빛, 음식(breath, sunlight and food)이라는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.nadis-definition-count",
@@ -2939,7 +3079,8 @@ window.KNOWLEDGE_UNITS = [
       "body's energy channels",
       "72,000",
       "10 major"
-    ]
+    ],
+    "explanationKo": "나디(nadi)가 몸의 에너지 통로(body's energy channels)이며 총 72,000개 중 10개가 주요 나디라는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.ida-pingala",
@@ -2951,7 +3092,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "most active nadis",
       "left/right, cold/hot"
-    ]
+    ],
+    "explanationKo": "이다와 핑갈라가 가장 활발한 나디(most active nadis)로서 왼쪽/오른쪽, 차가움/뜨거움(left/right, cold/hot) 같은 대립 성질을 나타낸다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.sushumna",
@@ -2963,7 +3105,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "central path",
       "kundalini to rise"
-    ]
+    ],
+    "explanationKo": "수슘나가 쿤달리니가 상승하기 위해 활성화되어야 하는 중심 통로(central path)라는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.chakras-as-blockages",
@@ -2974,7 +3117,8 @@ window.KNOWLEDGE_UNITS = [
     "text": "Chakras are blockages in nadis where the energy is spinning in circle, need unblocking.",
     "blanks": [
       "blockages in nadis"
-    ]
+    ],
+    "explanationKo": "차크라가 나디 안에서 에너지가 막혀 있는 지점(blockages in nadis)이라는 정의를 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.chakra-mooladhara",
@@ -2987,7 +3131,8 @@ window.KNOWLEDGE_UNITS = [
       "Earth",
       "LAM",
       "4 petals"
-    ]
+    ],
+    "explanationKo": "1번 차크라 물라다라(Mooladhara)가 흙(Earth) 원소, 만트라 LAM, 꽃잎 4장(4 petals)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.chakra-swadhistana",
@@ -3000,7 +3145,8 @@ window.KNOWLEDGE_UNITS = [
       "Water",
       "VAM",
       "6 petals"
-    ]
+    ],
+    "explanationKo": "2번 차크라 스와디스타나(Swadhistana)가 물(Water) 원소, 만트라 VAM, 꽃잎 6장(6 petals)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.chakra-manipura",
@@ -3013,7 +3159,8 @@ window.KNOWLEDGE_UNITS = [
       "Fire",
       "RAM",
       "Willpower, ego, self-esteem"
-    ]
+    ],
+    "explanationKo": "3번 차크라 마니푸라(Manipura)가 불(Fire) 원소, 만트라 RAM, 의지력과 자아, 자존감(Willpower, ego, self-esteem)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.chakra-anahata",
@@ -3026,7 +3173,8 @@ window.KNOWLEDGE_UNITS = [
       "Air",
       "YAM",
       "12 petals"
-    ]
+    ],
+    "explanationKo": "4번 차크라 아나하타(Anahata)가 공기(Air) 원소, 만트라 YAM, 꽃잎 12장(12 petals)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.chakra-vishuddi",
@@ -3039,7 +3187,8 @@ window.KNOWLEDGE_UNITS = [
       "Space",
       "HAM",
       "16 petals"
-    ]
+    ],
+    "explanationKo": "5번 차크라 비슛디(Vishuddi)가 공간(Space) 원소, 만트라 HAM, 꽃잎 16장(16 petals)과 연결된다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.chakra-ajna",
@@ -3051,7 +3200,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "2 petals",
       "Intuition, intellect, wisdom"
-    ]
+    ],
+    "explanationKo": "6번 차크라 아즈나(Ajna)가 꽃잎 2장(2 petals)을 가지며 직관과 지성, 지혜(Intuition, intellect, wisdom)와 연결된다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.chakra-sahasrara",
@@ -3063,7 +3213,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "The Universe",
       "Spirituality, enlightenment"
-    ]
+    ],
+    "explanationKo": "7번 차크라 사하스라라(Sahasrara)가 우주(The Universe) 전체와 연결되며 영성과 깨달음(Spirituality, enlightenment)을 상징한다는 내용을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "phil.cloze.kundalini-definitions",
@@ -3076,7 +3227,8 @@ window.KNOWLEDGE_UNITS = [
       "dormant energy",
       "spiritual practices",
       "enters sushumna"
-    ]
+    ],
+    "explanationKo": "쿤달리니(잠재된 에너지, dormant energy), 쿤달리니 요가(영적 수행들, spiritual practices), 쿤달리니 각성(수슘나에 들어감, enters sushumna)의 세 용어 구분을 빈칸으로 확인하는 문제임."
   },
   {
     "id": "med.cloze.three-components-patanjali",
@@ -3089,7 +3241,8 @@ window.KNOWLEDGE_UNITS = [
       "attention held steadily",
       "continuous flow of awareness",
       "without consciousness of self"
-    ]
+    ],
+    "explanationKo": "파탄잘리의 명상 3요소를 설명하는 문장의 빈칸 채우기임: 집중(concentration)은 대상에 주의가 안정적으로 유지되는 것, 명상(meditation)은 그 대상에 대한 알아차림이 끊기지 않고 이어지는 것, 삼매(samadhi)는 자기 인식 없이 대상만 남는 것을 의미함."
   },
   {
     "id": "med.cloze.meditation-is",
@@ -3102,7 +3255,8 @@ window.KNOWLEDGE_UNITS = [
       "beyond thinking",
       "becomes nothing",
       "object to objectless"
-    ]
+    ],
+    "explanationKo": "명상의 정의를 설명하는 문장의 빈칸 채우기임: 명상은 생각을 넘어선 것이고, 무언가에 집중하다 그것이 무(nothing)가 되는 것이며, 대상(object)에서 대상 없음(objectless)으로 가는 여정임."
   },
   {
     "id": "med.cloze.secret-of-meditation",
@@ -3114,7 +3268,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "stay in one place",
       "wait for it to happen"
-    ]
+    ],
+    "explanationKo": "명상의 비밀을 설명하는 문장의 빈칸 채우기임: 한 자리에 머물며(stay in one place) 그것이 일어나기를 기다리는 것(wait for it to happen)임."
   },
   {
     "id": "med.cloze.warm-up-techniques",
@@ -3126,7 +3281,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "Trataka",
       "Mona (silence)"
-    ]
+    ],
+    "explanationKo": "명상 워밍업 기법 목록의 빈칸 채우기임: 트라타카(Trataka)와 모나(Mona, 침묵)를 포함해 사바아사나, 요가 니드라, 이야기 시각화, 바디 스캐닝, 프라나야마, 생각에 대한 마음챙김 등이 있음."
   },
   {
     "id": "med.cloze.four-steps-preparing",
@@ -3139,7 +3295,8 @@ window.KNOWLEDGE_UNITS = [
       "at least 30mins",
       "NO tension",
       "don't alter the breath"
-    ]
+    ],
+    "explanationKo": "명상 준비 4단계 문장의 빈칸 채우기임: POSE는 최소 30분(at least 30mins) 유지, RELAX는 몸에 긴장이 전혀 없어야(NO tension) 함, BREATH는 호흡을 바꾸지 않는(don't alter the breath) 것임."
   },
   {
     "id": "med.cloze.buddhist-meditation-progression",
@@ -3152,7 +3309,8 @@ window.KNOWLEDGE_UNITS = [
       "Nirvana",
       "focused attention",
       "universal concept"
-    ]
+    ],
+    "explanationKo": "불교 명상의 목표와 진행 순서를 설명하는 문장의 빈칸 채우기임: 목표는 열반(Nirvana)에 이르는 것이며, 집중된 주의(focused attention)로 시작해 보편적 개념(universal concept)에 대한 알아차림으로 나아감."
   },
   {
     "id": "med.cloze.modern-meditation",
@@ -3164,7 +3322,8 @@ window.KNOWLEDGE_UNITS = [
     "blanks": [
       "visualisation to mindfulness of thoughts",
       "more focused on the journey than the results"
-    ]
+    ],
+    "explanationKo": "현대 명상과 불교 명상을 비교하는 문장의 빈칸 채우기임: 현대 명상은 시각화부터 생각에 대한 마음챙김까지(visualisation to mindfulness of thoughts) 다양하며, 결과보다 과정에 더 초점을 둠(more focused on the journey than the results)."
   },
   {
     "id": "med.cloze.sky-five-techniques",
@@ -3177,7 +3336,8 @@ window.KNOWLEDGE_UNITS = [
       "OM CHANTING",
       "SOUND AWARENESS",
       "OBJECT VISUALISATION"
-    ]
+    ],
+    "explanationKo": "SKY 5가지 명상 기법 문장의 빈칸 채우기임: 옴 챈팅(OM CHANTING), 소리 알아차림(SOUND AWARENESS), 대상 시각화(OBJECT VISUALISATION)를 포함한 5가지 기법임."
   },
   {
     "id": "med.cloze.sky-four-parts-class",
@@ -3190,6 +3350,7 @@ window.KNOWLEDGE_UNITS = [
       "disconnect from outside world",
       "one object only",
       "only 3mins"
-    ]
+    ],
+    "explanationKo": "SKY 명상 수업 4부분 문장의 빈칸 채우기임: PRANAYAMA는 외부 세계와의 연결을 끊는(disconnect from outside world) 단계, FIND YOUR OBJECT & STAY THERE는 대상 하나만(one object only) 정하는 단계, WRAP UP은 단 3분(only 3mins)의 마무리 단계임."
   }
 ];
