@@ -4,7 +4,7 @@
 //
 // Depends on Quiz.shuffle (quiz.js loads first in index.html).
 var ContentQuiz = (function (Quiz) {
-  var SELF_CHECK_NOTE = '떠오르는 대로 답한 뒤, 모범답안과 비교해 스스로 채점하세요.';
+  var SELF_CHECK_NOTE = 'Answer from memory, then compare with the model answer and grade yourself.';
 
   function shuffle(arr, rng) {
     return Quiz.shuffle(arr, rng);
@@ -14,48 +14,22 @@ var ContentQuiz = (function (Quiz) {
     return arr[Math.floor((rng || Math.random)() * arr.length)];
   }
 
-  // Items are stored bilingually; the exam uses the English/Sanskrit term but
-  // the learner thinks in Korean, so show both unless they are the same string.
+  // The manual and the exam are both in English. `note` is an optional short
+  // gloss the manual gives alongside a term.
   function itemText(item) {
     if (!item) return '';
-    if (!item.en) return item.ko || '';
-    if (!item.ko || item.ko === item.en) return item.en;
-    return item.en + ' / ' + item.ko;
+    if (!item.note) return item.en;
+    return item.en + ' (' + item.note + ')';
+  }
+
+  function ordinal(n) {
+    var teen = n % 100;
+    if (teen >= 11 && teen <= 13) return n + 'th';
+    return n + ({ 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th');
   }
 
   function listText(items) {
     return items.map(itemText).join(', ');
-  }
-
-  // Korean particles agree with whether the preceding syllable ends in a
-  // consonant, so prompts are assembled with this rather than a literal
-  // "은(는)". Trailing brackets and quotes are stripped first, since item text
-  // often ends like "Yama / 야마 (금계)" and the particle follows "금계".
-  var PARTICLES = {
-    '은': ['은', '는'],
-    '을': ['을', '를'],
-    '이': ['이', '가'],
-    '과': ['과', '와']
-  };
-
-  function particle(word, kind) {
-    var pair = PARTICLES[kind];
-    var trimmed = String(word == null ? '' : word)
-      // A trailing gloss such as "명상이란 무엇인가 (MEDITATION IS)" is not what
-      // the particle agrees with; drop it and read the word in front of it.
-      .replace(/\s*[(\[（][^()\[\]（）]*[)\]）]\s*$/, '')
-      .replace(/[\s)\]}'"’”]+$/, '');
-    var last = trimmed.charAt(trimmed.length - 1);
-    var code = last.charCodeAt(0);
-    if (!(code >= 0xac00 && code <= 0xd7a3)) {
-      // Latin or digit ending: no reliable rule, so show both forms.
-      return pair[0] + '(' + pair[1] + ')';
-    }
-    return (code - 0xac00) % 28 !== 0 ? pair[0] : pair[1];
-  }
-
-  function withParticle(word, kind) {
-    return word + particle(word, kind);
   }
 
   function numberedText(items) {
@@ -85,8 +59,8 @@ var ContentQuiz = (function (Quiz) {
     var candidates = [correct - 2, correct - 1, correct + 1, correct + 2, correct + 3]
       .filter(function (n) { return n > 0 && n !== correct; });
     return buildChoices(
-      String(correct) + '개',
-      shuffle(candidates, rng).map(function (n) { return String(n) + '개'; }),
+      String(correct),
+      shuffle(candidates, rng).map(function (n) { return String(n); }),
       rng
     );
   }
@@ -136,19 +110,19 @@ var ContentQuiz = (function (Quiz) {
       var choices = buildChoices(itemText(items[n]), shuffle(others, rng), rng);
       if (!choices) return null;
       var q = base(unit, 'position-to-item');
-      q.prompt = '「' + unit.topic + '」의 ' + (n + 1) + '번째는?';
+      q.prompt = 'In "' + unit.topic + '", which comes ' + ordinal(n + 1) + '?';
       q.choices = choices;
       return q;
     }
     var idx = Math.floor((rng || Math.random)() * items.length);
     var positions = [];
     for (var i = 1; i <= items.length; i++) {
-      if (i !== idx + 1) positions.push(String(i) + '번째');
+      if (i !== idx + 1) positions.push(ordinal(i));
     }
-    var posChoices = buildChoices(String(idx + 1) + '번째', shuffle(positions, rng), rng);
+    var posChoices = buildChoices(ordinal(idx + 1), shuffle(positions, rng), rng);
     if (!posChoices) return null;
     var q2 = base(unit, 'item-to-position');
-    q2.prompt = '「' + unit.topic + '」에서 ' + withParticle(itemText(items[idx]), '은') + ' 몇 번째인가?';
+    q2.prompt = 'In "' + unit.topic + '", what position does ' + itemText(items[idx]) + ' hold?';
     q2.choices = posChoices;
     return q2;
   }
@@ -158,7 +132,7 @@ var ContentQuiz = (function (Quiz) {
       var counts = numericChoices(unit.items.length, rng);
       if (counts) {
         var q = base(unit, 'count');
-        q.prompt = '「' + unit.topic + '」' + particle(unit.topic, '은') + ' 모두 몇 가지인가?';
+        q.prompt = 'How many are there in "' + unit.topic + '"?';
         q.choices = counts;
         return q;
       }
@@ -170,7 +144,7 @@ var ContentQuiz = (function (Quiz) {
     var choices = buildChoices(correct, foreign, rng);
     if (!choices) return null;
     var q2 = base(unit, 'which-belongs');
-    q2.prompt = '다음 중 「' + unit.topic + '」에 속하는 것은?';
+    q2.prompt = 'Which of the following belongs to "' + unit.topic + '"?';
     q2.choices = choices;
     return q2;
   }
@@ -185,7 +159,7 @@ var ContentQuiz = (function (Quiz) {
     var choices = buildChoices(foreign[0], members, rng);
     if (!choices) return null;
     var q = base(unit, 'odd-one-out');
-    q.prompt = '다음 중 「' + unit.topic + '」에 속하지 않는 것은?';
+    q.prompt = 'Which of the following does NOT belong to "' + unit.topic + '"?';
     q.choices = choices;
     return q;
   }
@@ -195,7 +169,7 @@ var ContentQuiz = (function (Quiz) {
     return selfCheckQuestion(
       unit,
       ordered ? 'full-recall-ordered' : 'full-recall-set',
-      '「' + unit.topic + '」' + particle(unit.topic, '을') + ' ' + (ordered ? '순서대로 ' : '') + '모두 나열하시오. (' + unit.items.length + '가지)',
+      'List all ' + unit.items.length + ' items of "' + unit.topic + '"' + (ordered ? ', in order.' : '.'),
       ordered ? numberedText(unit.items) : listText(unit.items),
       unit.items.map(itemText)
     );
@@ -211,7 +185,7 @@ var ContentQuiz = (function (Quiz) {
     var choices = buildChoices(correct, shuffle(others, rng), rng);
     if (!choices) return null;
     var q = base(unit, 'cell-lookup');
-    q.prompt = '「' + unit.topic + '」에서 ' + rows[rowIdx][0] + '의 ' + withParticle(unit.columns[colIdx], '은') + '?';
+    q.prompt = 'In "' + unit.topic + '", what is the ' + unit.columns[colIdx].toLowerCase() + ' of ' + rows[rowIdx][0] + '?';
     q.choices = choices;
     return q;
   }
@@ -226,8 +200,8 @@ var ContentQuiz = (function (Quiz) {
       var choices = buildChoices(rows[rowIdx][0], shuffle(others, rng), rng);
       if (choices) {
         var q = base(unit, 'reverse-lookup');
-        q.prompt = '「' + unit.topic + '」에서 ' + withParticle(unit.columns[colIdx], '이') + ' "' +
-          rows[rowIdx][colIdx] + '"인 것은?';
+        q.prompt = 'In "' + unit.topic + '", which one has ' + unit.columns[colIdx].toLowerCase() +
+          ' "' + rows[rowIdx][colIdx] + '"?';
         q.choices = choices;
         return q;
       }
@@ -237,7 +211,7 @@ var ContentQuiz = (function (Quiz) {
     return selfCheckQuestion(
       unit,
       'row-recall',
-      '「' + unit.topic + '」에서 ' + r[0] + '의 ' + withParticle(attrs.join(', '), '을') + ' 쓰시오.',
+      'In "' + unit.topic + '", give the ' + attrs.join(' and ').toLowerCase() + ' of ' + r[0] + '.',
       attrs.map(function (c, i) { return c + ': ' + r[i + 1]; }).join('\n'),
       attrs.map(function (c, i) { return c + ': ' + r[i + 1]; })
     );
@@ -266,7 +240,7 @@ var ContentQuiz = (function (Quiz) {
     var choices = buildChoices(itemText(unit.right), others, rng);
     if (!choices) return null;
     var q = base(unit, 'pair-forward');
-    q.prompt = withParticle(itemText(unit.left), '이') + ' 의미하는 것은?';
+    q.prompt = 'What does ' + itemText(unit.left) + ' mean?';
     q.choices = choices;
     return q;
   }
@@ -277,8 +251,8 @@ var ContentQuiz = (function (Quiz) {
       unit,
       backward ? 'pair-backward-recall' : 'pair-forward-recall',
       backward
-        ? '「' + unit.topic + '」: ' + itemText(unit.right) + '에 해당하는 용어는?'
-        : withParticle(itemText(unit.left), '이') + ' 의미하는 것을 쓰시오.',
+        ? 'Which term means "' + itemText(unit.right) + '"?'
+        : 'Write what ' + itemText(unit.left) + ' means.',
       backward ? itemText(unit.left) : itemText(unit.right),
       [backward ? itemText(unit.left) : itemText(unit.right)]
     );
@@ -344,8 +318,8 @@ var ContentQuiz = (function (Quiz) {
       }), rng);
     } else if (q.type === 'ox') {
       out.choices = [
-        { text: 'O (맞다)', isCorrect: q.answer === true },
-        { text: 'X (아니다)', isCorrect: q.answer === false }
+        { text: 'True', isCorrect: q.answer === true },
+        { text: 'False', isCorrect: q.answer === false }
       ];
     } else {
       out.note = SELF_CHECK_NOTE;

@@ -1,2194 +1,2447 @@
 window.KNOWLEDGE_UNITS = [
   {
-    "id": "anat.tissue-types",
-    "subject": "아나토미",
-    "topic": "조직의 4가지 종류",
+    "id": "anat.body-organization",
+    "subject": "Anatomy",
+    "topic": "Body Organization (Cells to Systems)",
     "source": "p.80",
-    "type": "table",
-    "columns": [
-      "조직 종류",
-      "기능"
-    ],
-    "rows": [
-      [
-        "Muscular (근육 조직)",
-        "움직임, 자세 유지, 열 생성"
-      ],
-      [
-        "Nervous (신경 조직)",
-        "감각/운동 기능, 지적·정서적 기능"
-      ],
-      [
-        "Connective (결합 조직)",
-        "조직을 서로 결합, 보호, 에너지 저장"
-      ],
-      [
-        "Epithelial (상피 조직)",
-        "장기의 외부/내부 덮개, 분비(효소·점액)"
-      ]
-    ]
-  },
-  {
-    "id": "anat.body-systems-overview",
-    "subject": "아나토미",
-    "topic": "인체 9대 시스템",
-    "source": "p.81",
-    "type": "set",
+    "type": "ordered-list",
     "items": [
       {
-        "en": "Digestive",
-        "ko": "소화계"
+        "en": "Cells",
+        "note": "basic structural and functional unit of the body"
       },
       {
-        "en": "Respiratory",
-        "ko": "호흡계"
+        "en": "Tissues",
+        "note": "group of similar cells; 4 types in the body"
       },
       {
-        "en": "Circulatory",
-        "ko": "순환계"
+        "en": "Organs",
+        "note": "group of tissues"
       },
       {
-        "en": "Skeletal",
-        "ko": "골격계"
-      },
-      {
-        "en": "Muscular",
-        "ko": "근육계"
-      },
-      {
-        "en": "Endocrine",
-        "ko": "내분비계"
-      },
-      {
-        "en": "Nervous",
-        "ko": "신경계"
-      },
-      {
-        "en": "Urinary",
-        "ko": "비뇨계"
-      },
-      {
-        "en": "Reproductive",
-        "ko": "생식계"
+        "en": "Systems",
+        "note": "group of organs working together"
       }
     ]
   },
   {
+    "id": "anat.tissue-types",
+    "subject": "Anatomy",
+    "topic": "Types of Tissue",
+    "source": "p.80",
+    "type": "table",
+    "columns": [
+      "Tissue Type",
+      "Function"
+    ],
+    "rows": [
+      [
+        "Muscular",
+        "Movement, posture, generation of heat"
+      ],
+      [
+        "Nervous",
+        "Sensory/motor functions, intellectual/emotional"
+      ],
+      [
+        "Connective",
+        "Bind tissue to each other, protection, energy storage"
+      ],
+      [
+        "Epithelial",
+        "Outer/inner covering of organs, secretion of enzymes/mucus"
+      ]
+    ]
+  },
+  {
     "id": "anat.digestive-pathway",
-    "subject": "아나토미",
-    "topic": "소화계 음식물 경로",
+    "subject": "Anatomy",
+    "topic": "Pathway of Food Through the Digestive System",
     "source": "p.82",
     "type": "ordered-list",
     "items": [
       {
         "en": "Mouth",
-        "ko": "입"
+        "note": "chewing and saliva start carbohydrate digestion"
       },
       {
         "en": "Pharynx",
-        "ko": "인두"
+        "note": "directs food toward the esophagus"
       },
       {
         "en": "Esophagus",
-        "ko": "식도"
+        "note": "peristalsis pushes food to the stomach"
       },
       {
         "en": "Stomach",
-        "ko": "위"
+        "note": "mixes food with acid and enzymes"
       },
       {
         "en": "Small intestine",
-        "ko": "소장"
+        "note": "main site of digestion and nutrient absorption"
       },
       {
         "en": "Large intestine",
-        "ko": "대장"
+        "note": "absorbs water and minerals, hosts bacteria"
       },
       {
         "en": "Rectum",
-        "ko": "직장"
+        "note": "holds waste before elimination"
       },
       {
-        "en": "Anus",
-        "ko": "항문"
+        "en": "Anus"
       }
+    ]
+  },
+  {
+    "id": "anat.food-types",
+    "subject": "Anatomy",
+    "topic": "6 Basic Food Types and Digestion",
+    "source": "p.82",
+    "type": "table",
+    "columns": [
+      "Food Type",
+      "Converted To",
+      "Where Mainly Digested"
+    ],
+    "rows": [
+      [
+        "Protein",
+        "Amino acids",
+        "Half in stomach, half in small intestine"
+      ],
+      [
+        "Carbohydrate",
+        "Monosaccharide/glucose",
+        "Starts in the mouth"
+      ],
+      [
+        "Fat",
+        "Fatty acids/glycerol",
+        "Small intestine"
+      ],
+      [
+        "Water",
+        "No conversion needed",
+        "Not digested"
+      ],
+      [
+        "Minerals",
+        "No conversion needed",
+        "Not digested"
+      ],
+      [
+        "Vitamins",
+        "No conversion needed",
+        "Not digested"
+      ]
     ]
   },
   {
     "id": "anat.respiratory-pathway",
-    "subject": "아나토미",
-    "topic": "호흡계 공기 경로",
+    "subject": "Anatomy",
+    "topic": "Pathway of Air Through the Respiratory System",
     "source": "p.86",
     "type": "ordered-list",
     "items": [
       {
-        "en": "Nose",
-        "ko": "코"
+        "en": "Nose"
       },
       {
-        "en": "Pharynx",
-        "ko": "인두"
+        "en": "Pharynx"
       },
       {
-        "en": "Larynx",
-        "ko": "후두"
+        "en": "Larynx"
       },
       {
         "en": "Trachea",
-        "ko": "기관"
+        "note": "divides into two main bronchi"
       },
       {
-        "en": "Bronchi",
-        "ko": "기관지"
+        "en": "Bronchi"
       },
       {
         "en": "Bronchial tree",
-        "ko": "기관지 나무"
+        "note": "secondary and tertiary bronchi branching into bronchioles"
       },
       {
         "en": "Alveoli",
-        "ko": "폐포"
+        "note": "gas exchange with blood by diffusion"
       }
     ]
   },
   {
-    "id": "anat.lung-capacity",
-    "subject": "아나토미",
-    "topic": "폐활량 구성",
+    "id": "anat.lung-volumes",
+    "subject": "Anatomy",
+    "topic": "Lung Volumes and Capacity",
     "source": "p.87",
     "type": "table",
     "columns": [
-      "항목",
-      "용량"
+      "Volume",
+      "Amount"
     ],
     "rows": [
       [
-        "Tidal volume (1회 호흡량)",
-        "500ml"
+        "Tidal volume",
+        "500 ml (air inhaled/exhaled per normal breath)"
       ],
       [
-        "Residual volume (잔기량)",
-        "1200ml"
+        "Expiratory reserve volume",
+        "1,200 ml (extra air that can be pushed out)"
       ],
       [
-        "Expiratory reserve volume (예비호기량)",
-        "1200ml"
+        "Residual volume",
+        "1,200 ml (air that always stays in the lungs)"
       ],
       [
-        "Inspiratory reserve volume (예비흡기량)",
-        "3000ml"
+        "Inspiratory reserve volume",
+        "3,000 ml (max extra air that can be inhaled)"
       ],
       [
-        "Total lung capacity (총 폐용량)",
-        "6000ml (6리터)"
+        "Total lung capacity",
+        "6,000 ml (6 liters, average adult male)"
       ]
     ]
   },
   {
-    "id": "anat.heart-chambers",
-    "subject": "아나토미",
-    "topic": "심장의 4개 챔버",
+    "id": "anat.blood-composition",
+    "subject": "Anatomy",
+    "topic": "Composition of Blood",
+    "source": "p.90",
+    "type": "table",
+    "columns": [
+      "Component",
+      "Share of Blood",
+      "Function"
+    ],
+    "rows": [
+      [
+        "Plasma",
+        "55%",
+        "Carries hormones, nutrients, enzymes, waste (90% water)"
+      ],
+      [
+        "Platelets",
+        "part of 45%",
+        "Clotting of blood"
+      ],
+      [
+        "Red blood cells (RBC)",
+        "part of 45%",
+        "Carries oxygen, removes CO2"
+      ],
+      [
+        "White blood cells (WBC)",
+        "part of 45%",
+        "Immune system"
+      ]
+    ]
+  },
+  {
+    "id": "anat.blood-volume",
+    "subject": "Anatomy",
+    "topic": "Total Blood Volume in the Body",
+    "source": "p.90",
+    "type": "fact",
+    "prompt": "How many liters of blood are in the average adult human body?",
+    "answer": "5 liters"
+  },
+  {
+    "id": "anat.systole-diastole",
+    "subject": "Anatomy",
+    "topic": "Systole and Diastole",
     "source": "p.91",
-    "type": "table",
-    "columns": [
-      "심장 구조",
-      "위치"
-    ],
-    "rows": [
-      [
-        "Atrium (심방)",
-        "심장 상부 2개 챔버"
-      ],
-      [
-        "Ventricle (심실)",
-        "심장 하부 2개 챔버"
-      ]
-    ]
-  },
-  {
-    "id": "anat.endocrine-glands",
-    "subject": "아나토미",
-    "topic": "내분비선과 기능",
-    "source": "p.104",
-    "type": "table",
-    "columns": [
-      "내분비선",
-      "주요 호르몬",
-      "기능"
-    ],
-    "rows": [
-      [
-        "Pituitary (뇌하수체)",
-        "-",
-        "모든 내분비선의 마스터, 시상하부 신호를 받아 각 선에 전달"
-      ],
-      [
-        "Pineal (송과선)",
-        "Melatonin",
-        "수면-각성 주기(생체리듬) 조절"
-      ],
-      [
-        "Thyroid (갑상선)",
-        "Thyroxin",
-        "대사 균형, 세포 생성, 조직 복구, 다른 선 활성화"
-      ],
-      [
-        "Parathyroid (부갑상선)",
-        "PTH",
-        "혈중 칼슘 농도 조절"
-      ],
-      [
-        "Thymus (흉선)",
-        "Thymosin",
-        "면역계(T세포)·림프 조직, 20세 이후 기능 저하"
-      ],
-      [
-        "Pancreas (췌장)",
-        "Insulin, Glucagon",
-        "혈당 조절"
-      ],
-      [
-        "Adrenal gland (부신)",
-        "Adrenaline, Cortisol, Aldosterone",
-        "스트레스 반응, 혈압 조절"
-      ],
-      [
-        "Gonads (생식선)",
-        "Testosterone, Estrogen",
-        "생식 기능, 사춘기 시작"
-      ]
-    ]
-  },
-  {
-    "id": "anat.brain-lobes",
-    "subject": "아나토미",
-    "topic": "대뇌의 4개 엽",
-    "source": "p.106",
-    "type": "table",
-    "columns": [
-      "엽 (Lobe)",
-      "위치",
-      "기능"
-    ],
-    "rows": [
-      [
-        "Frontal (전두엽)",
-        "앞쪽",
-        "사고, 언어, 기억, 움직임"
-      ],
-      [
-        "Occipital (후두엽)",
-        "뒤쪽",
-        "시각, 색 인지"
-      ],
-      [
-        "Temporal (측두엽)",
-        "옆쪽",
-        "청각, 학습, 감정"
-      ],
-      [
-        "Parietal (두정엽)",
-        "위쪽",
-        "언어, 촉각"
-      ]
-    ]
-  },
-  {
-    "id": "anat.ans-comparison",
-    "subject": "아나토미",
-    "topic": "교감신경 vs 부교감신경",
-    "source": "p.107",
-    "type": "table",
-    "columns": [
-      "항목",
-      "교감신경 (Sympathetic)",
-      "부교감신경 (Parasympathetic)"
-    ],
-    "rows": [
-      [
-        "별칭",
-        "Fight and Flight",
-        "Rest and digest"
-      ],
-      [
-        "트리거",
-        "위험, 분노, 운동, 스트레스",
-        "이완, 안정, 수면, 명상/프라나야마"
-      ],
-      [
-        "대사율",
-        "증가",
-        "감소"
-      ]
-    ]
+    "type": "pair",
+    "left": {
+      "en": "Systole"
+    },
+    "right": {
+      "en": "The contraction of the heart"
+    }
   },
   {
     "id": "anat.bone-count",
-    "subject": "아나토미",
-    "topic": "성인 뼈 개수",
+    "subject": "Anatomy",
+    "topic": "Number of Bones in the Adult Body",
     "source": "p.94",
     "type": "fact",
-    "prompt": "성인의 뼈는 총 몇 개인가?",
-    "answer": "206개"
+    "prompt": "How many bones are there in the adult human body?",
+    "answer": "206"
   },
   {
-    "id": "anat.joint-movements",
-    "subject": "아나토미",
-    "topic": "관절의 5가지 기본 움직임",
+    "id": "anat.tendon-ligament-cartilage",
+    "subject": "Anatomy",
+    "topic": "Tendon, Ligament, and Cartilage",
     "source": "p.94",
     "type": "table",
     "columns": [
-      "움직임",
-      "정의"
+      "Structure",
+      "Connects",
+      "Flexible?"
     ],
     "rows": [
       [
-        "Flexion (굴곡)",
-        "관절 각도가 좁아지는 움직임"
+        "Tendon",
+        "Muscle to bone",
+        "Not flexible"
       ],
       [
-        "Extension (신전)",
-        "관절 각도가 넓어지는 움직임 (굴곡의 반대)"
+        "Ligament",
+        "Bone to bone",
+        "Flexible"
       ],
       [
-        "Adduction (내전)",
-        "신체 중심 쪽으로 모으는 움직임"
-      ],
-      [
-        "Abduction (외전)",
-        "신체 중심에서 멀어지는 움직임"
-      ],
-      [
-        "Rotation (회전)",
-        "내회전(medial, 안쪽) / 외회전(lateral, 바깥쪽)"
+        "Cartilage",
+        "Cushions joints between bones",
+        "Flexible, shock-absorbing"
       ]
+    ]
+  },
+  {
+    "id": "anat.joint-movements",
+    "subject": "Anatomy",
+    "topic": "5 Basic Joint Movements",
+    "source": "p.94",
+    "type": "set",
+    "items": [
+      {
+        "en": "Flexion",
+        "note": "angle of the joint is reduced"
+      },
+      {
+        "en": "Extension",
+        "note": "angle of the joint is widened, opposite of flexion"
+      },
+      {
+        "en": "Adduction",
+        "note": "bring toward the centre, e.g. legs together"
+      },
+      {
+        "en": "Abduction",
+        "note": "move away from the centre, e.g. legs apart"
+      },
+      {
+        "en": "Rotation",
+        "note": "medial/internal (inward) or lateral/external (outward)"
+      }
     ]
   },
   {
     "id": "anat.joint-types",
-    "subject": "아나토미",
-    "topic": "관절의 6가지 종류",
+    "subject": "Anatomy",
+    "topic": "6 Types of Joints",
     "source": "p.94",
     "type": "table",
     "columns": [
-      "관절 종류",
-      "대표 부위",
-      "움직임 특징"
+      "Joint Type",
+      "Example",
+      "Movement Allowed"
     ],
     "rows": [
       [
-        "Ball and socket (구상관절)",
-        "고관절, 견관절",
-        "모든 방향 움직임"
+        "Ball and socket",
+        "Hip, shoulder",
+        "All directions"
       ],
       [
-        "Pivot (중쇠관절)",
-        "1·2번 경추 사이",
-        "단일 회전"
+        "Pivot",
+        "1st and 2nd vertebrae",
+        "Single rotation"
       ],
       [
-        "Saddle (안장관절)",
-        "엄지손가락 기저부",
-        "회전 없는 움직임"
+        "Saddle",
+        "Base of thumb",
+        "Motion but no rotation"
       ],
       [
-        "Hinge (경첩관절)",
-        "무릎, 팔꿈치",
-        "단일 평면 움직임"
+        "Hinge",
+        "Knee, elbow",
+        "Single plane movement"
       ],
       [
-        "Ellipsoid/Condyloid (타원관절)",
-        "손목",
-        "회전 없음"
+        "Ellipsoid/condyloid",
+        "Wrist",
+        "No rotation"
       ],
       [
-        "Plane (평면관절)",
-        "발 기저부",
-        "다방향 미끄러짐"
+        "Plane",
+        "Base of foot",
+        "Multiple sliding/gliding"
       ]
     ]
   },
   {
     "id": "anat.spine-regions",
-    "subject": "아나토미",
-    "topic": "척추 부위 (위에서 아래로, 총 33개)",
+    "subject": "Anatomy",
+    "topic": "Regions of the Spine (top to bottom)",
     "source": "p.95",
     "type": "ordered-list",
     "items": [
       {
         "en": "Cervical",
-        "ko": "경추 (7개)"
+        "note": "7 vertebrae"
       },
       {
         "en": "Thoracic",
-        "ko": "흉추 (12개)"
+        "note": "12 vertebrae"
       },
       {
         "en": "Lumbar",
-        "ko": "요추 (5개)"
+        "note": "5 vertebrae"
       },
       {
         "en": "Sacral",
-        "ko": "천추 (5개, 고정/불가동)"
+        "note": "5 vertebrae, immovable"
       },
       {
         "en": "Coccyx",
-        "ko": "미추 (4개, 고정/불가동)"
+        "note": "4 vertebrae, immovable"
       }
     ]
   },
   {
-    "id": "anat.major-bones",
-    "subject": "아나토미",
-    "topic": "부위별 주요 뼈",
-    "source": "p.95, p.97",
-    "type": "table",
-    "columns": [
-      "부위",
-      "주요 뼈"
-    ],
-    "rows": [
-      [
-        "Rib cage (흉곽)",
-        "Sternum(흉골), Ribs(늑골)"
-      ],
-      [
-        "Upper extremity (상지·어깨)",
-        "Clavicle(쇄골), Scapula(견갑골), Humerus(상완골), Radius(요골), Ulna(척골)"
-      ],
-      [
-        "Lower extremity (하지)",
-        "Femur(대퇴골), Patella(슬개골), Tibia(경골), Fibula(비골)"
-      ],
-      [
-        "Hips (골반)",
-        "Ilium(장골), Sacrum(천골), Ischium(좌골), Pubis(치골), Coccyx(미골)"
-      ]
-    ]
+    "id": "anat.vertebrae-count",
+    "subject": "Anatomy",
+    "topic": "Number of Vertebrae in the Spine",
+    "source": "p.95",
+    "type": "fact",
+    "prompt": "How many vertebrae are there in the human spine?",
+    "answer": "33"
   },
   {
-    "id": "anat.pair.tendon-ligament",
-    "subject": "아나토미",
-    "topic": "건 vs 인대",
+    "id": "anat.bone-conditions",
+    "subject": "Anatomy",
+    "topic": "Bone and Joint Conditions",
     "source": "p.94",
-    "type": "pair",
-    "left": {
-      "en": "Tendon",
-      "ko": "건: 근육을 뼈에 연결 (비탄력적)"
-    },
-    "right": {
-      "en": "Ligament",
-      "ko": "인대: 뼈를 뼈에 연결 (탄력적)"
-    }
+    "type": "set",
+    "items": [
+      {
+        "en": "Osteoarthritis",
+        "note": "bones rub together because cartilage has worn down"
+      },
+      {
+        "en": "Osteoporosis",
+        "note": "bones become weak due to low mass and structural deterioration"
+      },
+      {
+        "en": "Osteoplasticity",
+        "note": "the ability to create new bone cells to restore bone tissue"
+      }
+    ]
   },
   {
     "id": "anat.muscle-types",
-    "subject": "아나토미",
-    "topic": "근육의 3가지 종류",
+    "subject": "Anatomy",
+    "topic": "Types of Muscle",
     "source": "p.98",
     "type": "table",
     "columns": [
-      "근육 종류",
-      "특징"
+      "Muscle Type",
+      "Voluntary?",
+      "Function/Location"
     ],
     "rows": [
       [
-        "Skeletal (골격근)",
-        "뼈에 부착, 수의근(voluntary), 소뇌가 조율"
+        "Skeletal muscle",
+        "Voluntary (coordinated by cerebellum)",
+        "Attached to bones; 640 muscles"
       ],
       [
-        "Smooth (평활근)",
-        "불수의근, 소화·호흡 등 내장 운동"
+        "Smooth muscle",
+        "Involuntary",
+        "Internal movement (digestive, respiratory, etc.)"
       ],
       [
-        "Cardiac (심근)",
-        "심장벽을 구성, 심장 수축 담당"
+        "Cardiac muscle",
+        "Involuntary",
+        "Makes up the heart wall, heart contractions"
       ]
     ]
   },
   {
-    "id": "anat.agonist-antagonist",
-    "subject": "아나토미",
-    "topic": "주동근 vs 길항근",
+    "id": "anat.skeletal-muscle-count",
+    "subject": "Anatomy",
+    "topic": "Number of Skeletal Muscles in the Body",
+    "source": "p.98",
+    "type": "fact",
+    "prompt": "How many skeletal muscles are there in the human body?",
+    "answer": "640"
+  },
+  {
+    "id": "anat.muscle-fiber-types",
+    "subject": "Anatomy",
+    "topic": "3 Skeletal Muscle Fiber Types",
     "source": "p.98",
     "type": "table",
     "columns": [
-      "역할",
-      "정의"
+      "Fiber Type",
+      "Also Known As",
+      "Best For"
     ],
     "rows": [
       [
-        "Agonist (주동근)",
-        "움직임에서 수축하는 근육"
+        "Type I",
+        "Slow Oxidative",
+        "Endurance"
       ],
       [
-        "Antagonist (길항근)",
-        "움직임에서 늘어나는(이완되는) 근육"
+        "Type IIa",
+        "Fast Oxidative-Glycolytic",
+        "Power/speed"
+      ],
+      [
+        "Type IIx",
+        "Fast Glycolytic",
+        "Explosive power"
       ]
     ]
   },
   {
     "id": "anat.contraction-types",
-    "subject": "아나토미",
-    "topic": "등장성 vs 등척성 수축",
+    "subject": "Anatomy",
+    "topic": "Types of Muscle Contraction",
     "source": "p.98",
     "type": "table",
     "columns": [
-      "수축 종류",
-      "특징"
+      "Contraction Type",
+      "Muscle Length/Blood Supply",
+      "Example"
     ],
     "rows": [
       [
-        "Isotonic (등장성 수축)",
-        "근육 길이 감소, 움직임 발생, 혈류 감소 (예: 짐 운동)"
+        "Isotonic",
+        "Length is reduced; blood supply reduced",
+        "Gym-style movement exercise"
       ],
       [
-        "Isometric (등척성 수축)",
-        "관절 움직임 없이 길이 동일, 근육이 단단해짐, 혈류 유지 (예: 하타 요가)"
+        "Isometric",
+        "Length stays the same; blood supply stays the same",
+        "Holding a Hatha yoga asana"
       ]
     ]
   },
   {
-    "id": "anat.big5-upper",
-    "subject": "아나토미",
-    "topic": "상체 Big 5 근육군",
+    "id": "anat.upper-body-muscle-groups",
+    "subject": "Anatomy",
+    "topic": "Big 5 Upper Body Muscle Groups",
     "source": "p.98",
     "type": "set",
     "items": [
       {
         "en": "Abdominals (Abs)",
-        "ko": "복근 (4개 근육: 중앙 2개 + 측면 obliques 2개)"
+        "note": "group of 4 muscles, including the obliques"
       },
       {
         "en": "Pectorals",
-        "ko": "흉근 (대흉근 + 소흉근, 2개)"
+        "note": "Pectoralis minor and major; 2 chest muscles"
       },
       {
         "en": "Deltoids",
-        "ko": "삼각근 (어깨 근육)"
+        "note": "shoulder muscle"
       },
       {
         "en": "Trapezius",
-        "ko": "승모근 (어깨-목-중간등을 잇는 다이아몬드형 근육)"
+        "note": "diamond-shaped muscle linking shoulders/neck to middle back"
       },
       {
         "en": "Latissimus dorsi (Lats)",
-        "ko": "광배근 (중간등에서 골반까지 역삼각형 근육)"
+        "note": "inverted triangle muscle from middle back to hips"
       }
     ]
   },
   {
-    "id": "anat.big5-lower",
-    "subject": "아나토미",
-    "topic": "하체 Big 5 근육군",
+    "id": "anat.lower-body-muscle-groups",
+    "subject": "Anatomy",
+    "topic": "Big 5 Lower Body Muscle Groups",
     "source": "p.99",
     "type": "set",
     "items": [
       {
         "en": "Glutes",
-        "ko": "둔근 (3개, 대둔근은 인체 최대 근육)"
+        "note": "group of 3 buttock muscles, incl. gluteus maximus, the largest muscle in the body"
       },
       {
         "en": "Adductors",
-        "ko": "내전근 (허벅지 안쪽, 5개)"
+        "note": "group of 5 muscles on the inner thigh"
       },
       {
         "en": "Quadriceps",
-        "ko": "대퇴사두근 (허벅지 앞쪽, 4개)"
+        "note": "group of 4 muscles at the front of the thigh"
       },
       {
         "en": "Hamstrings",
-        "ko": "햄스트링 (허벅지 뒤쪽, 3개)"
+        "note": "group of 3 muscles at the back of the thigh"
       },
       {
         "en": "Calves",
-        "ko": "종아리근 (2개, 아킬레스건으로 발꿈치와 연결)"
+        "note": "group of 2 muscles, linked to the heel by the Achilles tendon"
       }
     ]
   },
   {
-    "id": "anat.major-muscles-by-region",
-    "subject": "아나토미",
-    "topic": "부위별 주요 근육",
-    "source": "p.100",
+    "id": "anat.nervous-system-divisions",
+    "subject": "Anatomy",
+    "topic": "Divisions of the Nervous System",
+    "source": "p.106",
     "type": "table",
     "columns": [
-      "부위",
-      "주요 근육"
+      "Division",
+      "Made Of",
+      "Function"
     ],
     "rows": [
       [
-        "Back (등)",
-        "Rhomboid(능형근), Levator scapulae(견갑거근), Trapezius(승모근), Latissimus dorsi(광배근), Quadratus lumborum(요방형근)"
+        "Central Nervous System (CNS)",
+        "Brain and spinal cord",
+        "Processes information"
       ],
       [
-        "Chest/Intercostal (가슴·늑간)",
-        "Pectoralis minor/major(흉근), Serratus anterior(전거근), Intercostal muscles(늑간근, 좌우 24개씩 48개), Diaphragm(횡격막), Deltoids(삼각근)"
-      ],
-      [
-        "Abdomen (복부)",
-        "Rectus abdominis(복직근), External oblique(외복사근), Internal oblique(내복사근), Transversus abdominis(복횡근)"
-      ],
-      [
-        "Hip (엉덩이)",
-        "Iliopsoas(장요근), Erector spinae(척추기립근), Glutes(대·중·소둔근), 둔근 아래 회전근 6개"
-      ],
-      [
-        "Legs (다리)",
-        "Quadriceps(4개), Hamstrings(3개), Adductors(5개), Tensor fascia lata(대퇴근막장근), Gastrocnemius/Soleus(종아리근), Tibialis anterior(전경골근)"
-      ],
-      [
-        "Arms (팔)",
-        "Biceps brachii(상완이두근), Triceps brachii(상완삼두근), Brachialis(상완근), Coracobrachialis(오훼완근), 전완근육군(20개)"
+        "Peripheral Nervous System (PNS)",
+        "Nerves branching out to the body",
+        "Transmits signals between CNS and body"
       ]
     ]
   },
   {
-    "id": "anat.fact.skeletal-muscle-count",
-    "subject": "아나토미",
-    "topic": "골격근 개수",
-    "source": "p.98",
-    "type": "fact",
-    "prompt": "인체의 골격근(skeletal muscle)은 총 몇 개인가?",
-    "answer": "640개"
+    "id": "anat.brain-parts",
+    "subject": "Anatomy",
+    "topic": "3 Main Parts of the Brain",
+    "source": "p.106",
+    "type": "set",
+    "items": [
+      {
+        "en": "Cerebrum (cortex)",
+        "note": "intellect, cognition, learning"
+      },
+      {
+        "en": "Cerebellum",
+        "note": "balance, coordination, muscle control, language, memory"
+      },
+      {
+        "en": "Brain stem",
+        "note": "breathing, heart rate, temperature; includes midbrain, pons, medulla"
+      }
+    ]
+  },
+  {
+    "id": "anat.ans-branches",
+    "subject": "Anatomy",
+    "topic": "Sympathetic vs Parasympathetic Nervous System",
+    "source": "p.107",
+    "type": "table",
+    "columns": [
+      "Branch",
+      "Triggered By",
+      "Effect"
+    ],
+    "rows": [
+      [
+        "Sympathetic",
+        "Danger, anger, exercise, stress (fight and flight)",
+        "Increases metabolic rate"
+      ],
+      [
+        "Parasympathetic",
+        "Relaxed, at peace, sleeping, meditation/pranayama (rest and digest)",
+        "Decreases metabolic rate"
+      ]
+    ]
   },
   {
     "id": "asana.body-posture-types",
-    "subject": "아사나",
-    "topic": "체위별 분류 (Body Posture)",
+    "subject": "Asana",
+    "topic": "Body Posture Classification",
     "source": "p.133",
     "type": "set",
     "items": [
       {
-        "en": "Standing",
-        "ko": "선 자세"
+        "en": "Standing asanas"
       },
       {
-        "en": "Seating",
-        "ko": "앉은 자세"
+        "en": "Seating asanas"
       },
       {
-        "en": "Prone",
-        "ko": "엎드린 자세"
+        "en": "Prone asanas"
       },
       {
-        "en": "Supine",
-        "ko": "누운 자세"
+        "en": "Supine asanas"
       },
       {
-        "en": "Kneeling / Semi-prone",
-        "ko": "무릎 꿇은 / 반엎드린 자세 (일반적으로 Prone 범주에 포함)"
+        "en": "Kneeling / Semi-prone asanas",
+        "note": "commonly included in the Prone category"
       }
     ]
   },
   {
     "id": "asana.types-of-poses",
-    "subject": "아사나",
-    "topic": "동작 유형별 분류 (Types of Poses)",
+    "subject": "Asana",
+    "topic": "Types of Poses Classification",
     "source": "p.133",
     "type": "set",
     "items": [
       {
-        "en": "Balancing",
-        "ko": "균형 자세"
+        "en": "Balancing asanas"
       },
       {
-        "en": "Twisting",
-        "ko": "비틀기 자세"
+        "en": "Twisting asanas"
       },
       {
-        "en": "Inversion",
-        "ko": "역자세"
+        "en": "Inversion asanas"
       },
       {
-        "en": "Forward bends",
-        "ko": "전굴 자세"
+        "en": "Forward bends"
       },
       {
-        "en": "Backbends",
-        "ko": "후굴 자세"
+        "en": "Backbends"
       },
       {
-        "en": "Relaxation",
-        "ko": "이완 자세"
+        "en": "Relaxation asanas"
       },
       {
-        "en": "Meditation",
-        "ko": "명상 자세"
+        "en": "Meditation asanas"
       }
     ]
   },
   {
     "id": "asana.level-of-activity",
-    "subject": "아사나",
-    "topic": "활동 수준별 분류 (Level of Activity)",
+    "subject": "Asana",
+    "topic": "Level of Activity Classification",
     "source": "p.133",
     "type": "set",
     "items": [
       {
         "en": "Cultural asanas",
-        "ko": "컬처럴 아사나 (근육을 늘리거나 수축시키는 모든 자세를 포함)"
+        "note": "poses that involve muscles stretched or contracted"
       },
       {
-        "en": "Meditative asanas",
-        "ko": "명상적 아사나"
+        "en": "Meditative asanas"
       },
       {
         "en": "Relaxative asanas",
-        "ko": "이완적 아사나 (예: savasana, makarasana, balasana)"
+        "note": "e.g. Savasana, Makarasana, Balasana"
       }
     ]
   },
   {
-    "id": "asana.representative-poses-by-type",
-    "subject": "아사나",
-    "topic": "동작 유형별 대표 포즈",
-    "source": "p.133, p.148-186",
-    "type": "table",
-    "columns": [
-      "분류",
-      "대표 포즈"
-    ],
-    "rows": [
-      [
-        "Balancing (균형)",
-        "Vrikshasana (브릭샤아사나), Natarajasana (나타라자아사나), Garudasana (가루다아사나), Phalakasana (팔라카아사나), Kakasana (카카아사나), Navasana (나바아사나)"
-      ],
-      [
-        "Twisting (비틀기)",
-        "Vakrasana (바크라아사나, 좌식 척추 비틀기)"
-      ],
-      [
-        "Inversion (역자세)",
-        "Sirsasana (시르사아사나, 머리서기), Sarvangasana (사르방가아사나, 어깨서기)"
-      ],
-      [
-        "Forward bends (전굴)",
-        "Padahastasana (파다하스타아사나), Parsvottanasana (파르스보타나아사나), Paschimottanasana (파스치모타나아사나), Adho Mukha Svanasana (아도 무카 스바나아사나)"
-      ],
-      [
-        "Backbends (후굴)",
-        "Hasta Uttanasana (하스타 우타나아사나), Ustrasana (우스트라아사나), Anjaneyasana (안자네야아사나), Bhujangasana (부장가아사나), Dhanurasana (다누라아사나), Setu Bandha Asana (세투 반다아사나), Chakrasana (차크라아사나)"
-      ],
-      [
-        "Relaxation (이완)",
-        "Balasana (발라아사나), Makarasana (마카라아사나), Savasana (사바아사나), Pavanmuktasana (파반묵타아사나), Supta Matsyendrasana (숩타 마첸드라아사나)"
-      ],
-      [
-        "Meditation (명상)",
-        "Vajrasana (바즈라아사나)"
-      ]
-    ]
-  },
-  {
-    "id": "asana.representative-poses-by-posture",
-    "subject": "아사나",
-    "topic": "체위별 대표 포즈",
-    "source": "p.133, p.140-141, p.148-186",
-    "type": "table",
-    "columns": [
-      "체위",
-      "대표 포즈"
-    ],
-    "rows": [
-      [
-        "Standing (선 자세)",
-        "Tadasana (타다아사나), Trikonasana (트리코나아사나), Virabhadrasana I/II (비라바드라아사나 I/II)"
-      ],
-      [
-        "Seating (앉은 자세)",
-        "Paschimottanasana (파스치모타나아사나), Vakrasana (바크라아사나), Gomukhasana (고무카아사나)"
-      ],
-      [
-        "Prone (엎드린 자세)",
-        "Bhujangasana (부장가아사나), Dhanurasana (다누라아사나), Makarasana (마카라아사나)"
-      ],
-      [
-        "Supine (누운 자세)",
-        "Savasana (사바아사나), Sarvangasana (사르방가아사나), Setu Bandha Asana (세투 반다아사나)"
-      ],
-      [
-        "Kneeling / Semi-prone (무릎 꿇은/반엎드린 자세)",
-        "Vajrasana (바즈라아사나), Balasana (발라아사나), Ustrasana (우스트라아사나), Ashwa Sanchalanasana (아쉬와 산찰라아사나)"
-      ]
-    ]
-  },
-  {
-    "id": "asana.representative-poses-by-activity-level",
-    "subject": "아사나",
-    "topic": "활동 수준별 대표 포즈",
+    "id": "asana.warmup-categories",
+    "subject": "Asana",
+    "topic": "Warm-Up Categories",
     "source": "p.133",
+    "type": "set",
+    "items": [
+      {
+        "en": "Seated"
+      },
+      {
+        "en": "Laying down"
+      },
+      {
+        "en": "Table top"
+      },
+      {
+        "en": "Standing"
+      }
+    ]
+  },
+  {
+    "id": "asana.representative-poses-body-posture",
+    "subject": "Asana",
+    "topic": "Representative Poses by Body Posture",
+    "source": "p.140-141",
     "type": "table",
     "columns": [
-      "활동 수준",
-      "대표 포즈"
+      "Category",
+      "Representative Poses"
     ],
     "rows": [
       [
-        "Cultural asanas (컬처럴)",
-        "근육을 늘리거나 수축시키는 대부분의 능동적 아사나 (예: Virabhadrasana, Trikonasana, Ustrasana)"
+        "Standing",
+        "Vrikshasana (Tree Pose), Natarajasana (Dancer Pose), Garudasana (Eagle Pose), Virabhadrasana I & II (Warrior I & II), Trikonasana (Triangle Pose), Tadasana/Samasthiti (Mountain Pose), Parsvottanasana (Pyramid Pose)"
       ],
       [
-        "Meditative asanas (명상적)",
-        "Vajrasana (바즈라아사나) 등 명상을 위한 좌법"
+        "Kneeling / Semi-Prone",
+        "Ashwa Sanchalanasana (Equestrian Pose), Phalakasana (Plank Pose), Adho Mukha Svanasana (Downward Dog), Vajrasana (Thunderbolt Pose), Balasana (Child Pose), Ustrasana (Camel Pose), Marjariasana/Bitilasana (Cat/Cow Pose), Sirsasana (Head Stand)"
       ],
       [
-        "Relaxative asanas (이완적)",
-        "Savasana (사바아사나), Makarasana (마카라아사나), Balasana (발라아사나)"
+        "Prone",
+        "Ashtanga Namaskar (Eight-Limbed Pose), Bhujangasana (Cobra Pose), Dhanurasana (Bow Pose), Mandukasana (Frog Pose), Makarasana (Crocodile Pose)"
+      ],
+      [
+        "Seating",
+        "Gomukhasana (Cow Face Pose), Paschimottanasana (Seated Forward Bend), Vakrasana (Seated Spinal Twist), Samakonasana (Side Split), Navasana/Naukasana (Boat Pose)"
+      ],
+      [
+        "Supine",
+        "Matsyasana (Fish Pose), Chakrasana (Wheel Pose), Setu Bandha Asana (Bridge Pose), Pavanmuktasana (Wind Releasing Pose), Supta Matsyendrasana (Supine Spinal Twist), Sarvangasana (Shoulder Stand), Savasana (Corpse Pose)"
+      ]
+    ]
+  },
+  {
+    "id": "asana.representative-poses-types-of-poses",
+    "subject": "Asana",
+    "topic": "Representative Poses by Types of Poses",
+    "source": "p.148-186",
+    "type": "table",
+    "columns": [
+      "Category",
+      "Representative Poses"
+    ],
+    "rows": [
+      [
+        "Balancing",
+        "Vrikshasana, Natarajasana, Garudasana, Virabhadrasana I & II, Pranamasana, Phalakasana, Kakasana, Navasana, Sirsasana"
+      ],
+      [
+        "Twisting",
+        "Vakrasana (Seated Spinal Twist)"
+      ],
+      [
+        "Inversion",
+        "Sirsasana (Head Stand), Sarvangasana (Shoulder Stand)"
+      ],
+      [
+        "Forward Bend",
+        "Padahastasana, Parsvottanasana, Adho Mukha Svanasana, Paschimottanasana"
+      ],
+      [
+        "Backbend",
+        "Hasta Uttanasana, Ustrasana, Anjaneyasana, Bhujangasana, Dhanurasana, Setu Bandha Asana, Chakrasana"
+      ],
+      [
+        "Relaxation",
+        "Balasana, Makarasana, Savasana, Pavanmuktasana, Supta Matsyendrasana"
+      ],
+      [
+        "Meditation",
+        "Vajrasana"
+      ]
+    ]
+  },
+  {
+    "id": "asana.pose-classification-reference",
+    "subject": "Asana",
+    "topic": "Classification of Each Studied Pose",
+    "source": "p.148-186",
+    "type": "table",
+    "columns": [
+      "Pose",
+      "Classification"
+    ],
+    "rows": [
+      [
+        "Vrikshasana (Tree Pose)",
+        "Standing & Balancing"
+      ],
+      [
+        "Natarajasana (Dancer Pose)",
+        "Standing & Balancing"
+      ],
+      [
+        "Garudasana (Eagle Pose)",
+        "Standing & Balancing"
+      ],
+      [
+        "Virabhadrasana II (Warrior II)",
+        "Standing & Balancing"
+      ],
+      [
+        "Virabhadrasana I (Warrior I)",
+        "Standing & Balancing"
+      ],
+      [
+        "Padahastasana (Standing Forward Fold)",
+        "Standing & Forward Bending"
+      ],
+      [
+        "Trikonasana (Triangle Pose)",
+        "Standing & Side Bend"
+      ],
+      [
+        "Tadasana/Samasthiti (Mountain Pose)",
+        "Standing"
+      ],
+      [
+        "Parsvottanasana (Pyramid Pose)",
+        "Standing & Forward Fold"
+      ],
+      [
+        "Hasta Uttanasana (Raised Arms Pose)",
+        "Standing & Backbend"
+      ],
+      [
+        "Pranamasana (Prayer Pose)",
+        "Standing & Balancing"
+      ],
+      [
+        "Ashwa Sanchalanasana (Equestrian Pose)",
+        "Kneeling"
+      ],
+      [
+        "Phalakasana (Plank Pose)",
+        "Prone & Balancing"
+      ],
+      [
+        "Adho Mukha Svanasana (Downward Facing Dog)",
+        "Semi-Prone & Forward Fold"
+      ],
+      [
+        "Vajrasana (Thunderbolt Pose)",
+        "Kneeling & Meditation"
+      ],
+      [
+        "Balasana (Child Pose)",
+        "Kneeling & Relaxation"
+      ],
+      [
+        "Ustrasana (Camel Pose)",
+        "Kneeling & Backbend"
+      ],
+      [
+        "Marjariasana/Bitilasana (Cat Pose/Cow Pose)",
+        "Kneeling & Back/Frontbend"
+      ],
+      [
+        "Kakasana (Crow Pose)",
+        "Kneeling & Balancing"
+      ],
+      [
+        "Sirsasana (Head Stand)",
+        "Inversion & Balancing"
+      ],
+      [
+        "Kapotasana (Pigeon Pose)",
+        "Kneeling"
+      ],
+      [
+        "Anjaneyasana (Low Lunge)",
+        "Kneeling & Backbend"
+      ],
+      [
+        "Ashtanga Namaskar (Eight-Limbed Pose)",
+        "Prone"
+      ],
+      [
+        "Bhujangasana (Cobra Pose)",
+        "Prone & Backbend"
+      ],
+      [
+        "Dhanurasana (Bow Pose)",
+        "Prone & Backbend"
+      ],
+      [
+        "Mandukasana (Frog Pose)",
+        "Prone & Hip Opening"
+      ],
+      [
+        "Makarasana (Crocodile Pose)",
+        "Prone & Relaxation"
+      ],
+      [
+        "Gomukhasana (Cow Face Pose)",
+        "Seating"
+      ],
+      [
+        "Paschimottanasana (Sitting Forward Bend)",
+        "Seating & Forward Bend"
+      ],
+      [
+        "Vakrasana (Sitting Spinal Twist)",
+        "Seating & Twist"
+      ],
+      [
+        "Samakonasana (Side Split)",
+        "Seating & Hip Opening"
+      ],
+      [
+        "Navasana/Naukasana (Boat Pose)",
+        "Seating & Balancing"
+      ],
+      [
+        "Matsyasana (Fish Pose)",
+        "Supine"
+      ],
+      [
+        "Savasana (Corpse Pose)",
+        "Supine & Relaxation"
+      ],
+      [
+        "Setu Bandha Asana (Bridge Pose)",
+        "Supine & Backbend"
+      ],
+      [
+        "Pavanmuktasana (Wind Releasing Pose)",
+        "Supine & Relaxation"
+      ],
+      [
+        "Supta Matsyendrasana (Supine Spinal Twist)",
+        "Supine & Relaxation"
+      ],
+      [
+        "Sarvangasana (Shoulder Stand)",
+        "Supine & Inversion"
+      ],
+      [
+        "Chakrasana (Wheel Pose)",
+        "Supine & Backbend"
+      ]
+    ]
+  },
+  {
+    "id": "asana.sanskrit-terms",
+    "subject": "Asana",
+    "topic": "Sanskrit Terms for Yoga Poses",
+    "source": "p.134",
+    "type": "table",
+    "columns": [
+      "Term",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "Hasta",
+        "hands"
+      ],
+      [
+        "Pada",
+        "feet"
+      ],
+      [
+        "Shirsh",
+        "head"
+      ],
+      [
+        "Mukha",
+        "face"
+      ],
+      [
+        "Skandha",
+        "shoulders / upper back"
+      ],
+      [
+        "Purna",
+        "full"
+      ],
+      [
+        "Ardha",
+        "half"
+      ],
+      [
+        "Eka",
+        "one"
+      ],
+      [
+        "Upavistha",
+        "seated"
+      ],
+      [
+        "Utthita",
+        "stretched"
+      ],
+      [
+        "Parivrtta",
+        "revolved"
+      ],
+      [
+        "Supta",
+        "laying (supine)"
+      ],
+      [
+        "Adho",
+        "downward"
+      ],
+      [
+        "Urdhva",
+        "upward / up"
+      ],
+      [
+        "Uttana",
+        "upright / rising / extended"
+      ],
+      [
+        "Parsva",
+        "side"
+      ],
+      [
+        "Vakra",
+        "twisting / bending"
+      ],
+      [
+        "Kona",
+        "angle (i.e. side bending)"
+      ]
+    ]
+  },
+  {
+    "id": "asana.assessment-class-requirements",
+    "subject": "Asana",
+    "topic": "Asana Assessment Class Requirements",
+    "source": "p.135",
+    "type": "table",
+    "columns": [
+      "Requirement",
+      "Detail"
+    ],
+    "rows": [
+      [
+        "Class length",
+        "30 minutes (does NOT include warm up nor sun salutation)"
+      ],
+      [
+        "Number of asanas",
+        "Between 20 and 30 asanas (can include savasana at the end)"
+      ],
+      [
+        "Types of Poses coverage",
+        "Include at least 1 of each Types of Poses category, but not the meditation pose"
+      ],
+      [
+        "Flow",
+        "No flow; clever transitions between poses are fine, but each pose must be held"
+      ],
+      [
+        "Hold time",
+        "About 30 seconds per pose (can be less for a hard backbend, or more for an easy pose)"
+      ],
+      [
+        "Muscle group balance",
+        "Try to work every major muscle group (5 lower body and 5 upper body)"
       ]
     ]
   },
   {
     "id": "asana.surya-namaskar-sequence",
-    "subject": "아사나",
-    "topic": "수리야 나마스카라(태양경배자세) 순서",
-    "source": "p.137-139",
+    "subject": "Asana",
+    "topic": "Surya Namaskar (Sun Salutation) Sequence",
+    "source": "p.138-139",
     "type": "ordered-list",
     "items": [
       {
-        "en": "Pranamasana (Prayer Pose)",
-        "ko": "프라나마아사나 (기도 자세) - 들숨+날숨"
+        "en": "Pranamasana",
+        "note": "Prayer Pose, inhale + exhale"
       },
       {
-        "en": "Hasta Utthanasana (Raised Arms Pose)",
-        "ko": "하스타 웃타나아사나 (팔 들어올린 자세) - 들숨"
+        "en": "Hasta Utthanasana",
+        "note": "Raised Arms Pose, inhale"
       },
       {
-        "en": "Hasta Padasana (Forward Fold)",
-        "ko": "하스타 파다아사나 (전굴 자세) - 날숨"
+        "en": "Hasta Padasana",
+        "note": "Forward Fold, exhale"
       },
       {
-        "en": "Ashwa Sanchalanasana (Equestrian Pose)",
-        "ko": "아쉬와 산찰라아사나 (기마 자세) - 들숨"
+        "en": "Ashwa Sanchalanasana",
+        "note": "Equestrian, inhale"
       },
       {
-        "en": "Adho Mukha Svanasana (Downward-Facing Dog)",
-        "ko": "아도 무카 스바나아사나 (다운독) - 날숨"
+        "en": "Adho Mukha Svanasana",
+        "note": "Downward-Facing Dog, exhale"
       },
       {
-        "en": "Ashtanga Namaskara (Eight Limbs Salutation)",
-        "ko": "아쉬탕가 나마스카라 (팔지 경배 자세) - 홀드"
+        "en": "Ashtanga Namaskara",
+        "note": "Eight-Limbed Salutation, hold"
       },
       {
-        "en": "Bhujangasana (Cobra Pose)",
-        "ko": "부장가아사나 (코브라 자세) - 들숨"
+        "en": "Bhujangasana",
+        "note": "Cobra Pose, inhale"
       },
       {
-        "en": "Adho Mukha Svanasana (Downward-Facing Dog)",
-        "ko": "아도 무카 스바나아사나 (다운독) - 날숨"
+        "en": "Adho Mukha Svanasana",
+        "note": "Downward-Facing Dog, exhale"
       },
       {
-        "en": "Ashwa Sanchalanasana (Equestrian Pose)",
-        "ko": "아쉬와 산찰라아사나 (기마 자세) - 들숨"
+        "en": "Ashwa Sanchalanasana",
+        "note": "Equestrian, inhale"
       },
       {
-        "en": "Hasta Padasana (Forward Fold)",
-        "ko": "하스타 파다아사나 (전굴 자세) - 날숨"
+        "en": "Hasta Padasana",
+        "note": "Forward Fold, exhale"
       },
       {
-        "en": "Hasta Utthanasana (Raised Arms Pose)",
-        "ko": "하스타 웃타나아사나 (팔 들어올린 자세) - 들숨"
+        "en": "Hasta Utthanasana",
+        "note": "Raised Arms Pose, inhale"
       },
       {
-        "en": "Pranamasana (Prayer Pose)",
-        "ko": "프라나마아사나 (기도 자세) - 날숨"
+        "en": "Pranamasana",
+        "note": "Prayer Pose, exhale"
       }
     ]
   },
   {
-    "id": "asana.fact.kneeling-included-in-prone",
-    "subject": "아사나",
-    "topic": "Kneeling/Semi-prone 분류의 위치",
-    "source": "p.133",
-    "type": "fact",
-    "prompt": "Kneeling / Semi-prone 자세는 체위(Body Posture) 분류에서 어떻게 취급되는가?",
-    "answer": "분류표에서는 Prone 범주에 포함되는 것으로 설명하지만, 실제 개별 포즈 카드(Vajrasana, Balasana, Ustrasana 등)는 'Kneeling'을 독립된 1차 분류로 표기하는 경우가 많다."
+    "id": "asana.class-structure-sequence",
+    "subject": "Asana",
+    "topic": "Example Class Structure",
+    "source": "p.135",
+    "type": "ordered-list",
+    "items": [
+      {
+        "en": "Build awareness",
+        "note": "chant Om, awareness of environment, mat, body, mind"
+      },
+      {
+        "en": "Short pranayama session",
+        "note": "3-5 minutes"
+      },
+      {
+        "en": "Warm up",
+        "note": "5-10 minutes of dynamic exercises"
+      },
+      {
+        "en": "Sun Salutation",
+        "note": "a few rounds (2, 4, 6) of traditional surya namaskar"
+      },
+      {
+        "en": "Standing Poses",
+        "note": "build strength, stability, grounding, breath control"
+      },
+      {
+        "en": "Kneeling Poses",
+        "note": "engage stability, improve spinal mobility, bridge active to restorative"
+      },
+      {
+        "en": "Prone Poses",
+        "note": "strengthen posterior chain, open the chest"
+      },
+      {
+        "en": "Seated Poses",
+        "note": "encourage introspection, hip mobility, spinal elongation"
+      },
+      {
+        "en": "Supine and Restorative Poses",
+        "note": "facilitate integration, relaxation, energy regulation"
+      },
+      {
+        "en": "Savasana",
+        "note": "minimum 3 minutes"
+      },
+      {
+        "en": "Short meditation session",
+        "note": "about 5 minutes"
+      },
+      {
+        "en": "Back in the room",
+        "note": "bring participants back gently, chant Om to finish"
+      }
+    ]
   },
   {
-    "id": "asana.fact.supta-matsyendrasana-not-twist",
-    "subject": "아사나",
-    "topic": "숩타 마첸드라아사나 분류의 함정",
-    "source": "p.184",
-    "type": "fact",
-    "prompt": "숩타 마첸드라아사나(Supta Matsyendrasana)의 매뉴얼상 분류는?",
-    "answer": "Supine & Relaxation. 동작 자체는 척추 비틀기이지만 포즈 카드의 CLASSIFICATION은 Twisting이 아니다."
-  },
-  {
-    "id": "asana.pair.vajrasana-classification",
-    "subject": "아사나",
-    "topic": "바즈라아사나 분류",
-    "source": "p.162",
-    "type": "pair",
-    "left": {
-      "en": "Vajrasana (Thunderbolt Pose)",
-      "ko": "바즈라아사나 (번개 자세)"
-    },
-    "right": {
-      "en": "Kneeling & Meditation",
-      "ko": "무릎 꿇은 자세 & 명상 자세"
-    }
-  },
-  {
-    "id": "asana.pair.sarvangasana-classification",
-    "subject": "아사나",
-    "topic": "사르방가아사나 분류",
-    "source": "p.185",
-    "type": "pair",
-    "left": {
-      "en": "Sarvangasana (Shoulder Stand)",
-      "ko": "사르방가아사나 (어깨서기)"
-    },
-    "right": {
-      "en": "Supine & Inversion",
-      "ko": "누운 자세 & 역자세"
-    }
-  },
-  {
-    "id": "asana.pair.sirsasana-classification",
-    "subject": "아사나",
-    "topic": "시르사아사나 분류",
+    "id": "asana.sirsasana-classification",
+    "subject": "Asana",
+    "topic": "Classification of Sirsasana",
     "source": "p.167",
     "type": "pair",
     "left": {
-      "en": "Sirsasana (Headstand)",
-      "ko": "시르사아사나 (머리서기)"
+      "en": "Sirsasana",
+      "note": "Head Stand"
     },
     "right": {
       "en": "Inversion & Balancing",
-      "ko": "역자세 & 균형 자세"
+      "note": "as printed on its pose card; the master body-posture list also groups it among Kneeling/Semi-Prone poses"
     }
   },
   {
-    "id": "med.patanjali-concentration",
-    "subject": "명상",
-    "topic": "파탄잘리의 명상 3요소 - Concentration",
-    "source": "p.218",
+    "id": "asana.sarvangasana-classification",
+    "subject": "Asana",
+    "topic": "Classification of Sarvangasana",
+    "source": "p.185",
     "type": "pair",
     "left": {
-      "en": "Concentration",
-      "ko": "집중"
+      "en": "Sarvangasana",
+      "note": "Shoulder Stand"
     },
     "right": {
-      "en": "attention held steadily on a single object (concentrating on one object)",
-      "ko": "하나의 대상에 주의를 안정적으로 유지하는 것 (한 가지 대상에 집중하는 것)"
+      "en": "Supine & Inversion"
     }
   },
   {
-    "id": "med.patanjali-meditation",
-    "subject": "명상",
-    "topic": "파탄잘리의 명상 3요소 - Meditation",
+    "id": "med.patanjali-three-components",
+    "subject": "Meditation",
+    "topic": "The 3 Meditation Components (Patanjali)",
     "source": "p.218",
-    "type": "pair",
-    "left": {
-      "en": "Meditation",
-      "ko": "명상"
-    },
-    "right": {
-      "en": "continuous flow of awareness of that object (not letting the object go)",
-      "ko": "그 대상에 대한 의식의 지속적인 흐름 (대상을 놓지 않는 것)"
-    }
-  },
-  {
-    "id": "med.patanjali-samadhi",
-    "subject": "명상",
-    "topic": "파탄잘리의 명상 3요소 - Samadhi",
-    "source": "p.218",
-    "type": "pair",
-    "left": {
-      "en": "Samadhi",
-      "ko": "사마디"
-    },
-    "right": {
-      "en": "when only object remains without consciousness of self (being absorbed by it)",
-      "ko": "자아에 대한 의식 없이 오직 대상만 남는 상태 (대상에 완전히 흡수되는 것)"
-    }
-  },
-  {
-    "id": "med.meditation-is",
-    "subject": "명상",
-    "topic": "명상이란 무엇인가 (MEDITATION IS)",
-    "source": "p.218",
-    "type": "set",
+    "type": "ordered-list",
     "items": [
       {
-        "en": "Meditation is beyond thinking",
-        "ko": "명상은 생각을 초월한 것이다"
+        "en": "Concentration",
+        "note": "attention held steadily on a single object (concentrating on one object)"
       },
       {
-        "en": "Meditation is focusing on something until it becomes nothing",
-        "ko": "명상은 어떤 대상에 집중하다가 그것이 무(無)가 될 때까지 이어지는 것이다"
+        "en": "Meditation",
+        "note": "continuous flow of awareness of that object (not letting the object go)"
       },
       {
-        "en": "Meditation is the outcome, not the process",
-        "ko": "명상은 과정이 아니라 결과다"
-      },
-      {
-        "en": "Meditation is a journey from object to objectless",
-        "ko": "명상은 대상이 있는 상태에서 대상이 없는 상태로 가는 여정이다"
-      },
-      {
-        "en": "The secret of meditation is to stay in one place and wait for it to happen",
-        "ko": "명상의 비밀은 한 자리에 머물며 그것이 일어나기를 기다리는 것이다"
+        "en": "Samadhi",
+        "note": "when only the object remains without consciousness of self (being absorbed by it)"
       }
     ]
   },
   {
-    "id": "med.concentration-relaxation-techniques",
-    "subject": "명상",
-    "topic": "명상 준비를 위한 집중/이완 기법 (warm up)",
+    "id": "med.patanjali-component-count",
+    "subject": "Meditation",
+    "topic": "Number of Patanjali's Meditation Components",
+    "source": "p.218",
+    "type": "fact",
+    "prompt": "According to Patanjali, how many components make up meditation?",
+    "answer": "3: Concentration, Meditation, and Samadhi."
+  },
+  {
+    "id": "med.meditation-is",
+    "subject": "Meditation",
+    "topic": "What Meditation Is",
     "source": "p.218",
     "type": "set",
     "items": [
       {
-        "en": "Savasana",
-        "ko": "사바사나"
+        "en": "Meditation is beyond thinking"
       },
       {
-        "en": "Yoga Nidra",
-        "ko": "요가 니드라"
+        "en": "Meditation is focusing on something until it becomes nothing"
       },
       {
-        "en": "Story Visualisation",
-        "ko": "스토리 시각화"
+        "en": "Meditation is the outcome, not the process"
       },
       {
-        "en": "Body Scanning",
-        "ko": "바디 스캐닝"
+        "en": "Meditation is a journey from object to objectless"
       },
       {
-        "en": "Pranayama",
-        "ko": "프라나야마"
+        "en": "The secret of meditation is to stay in one place and wait for it to happen"
+      }
+    ]
+  },
+  {
+    "id": "med.warmup-techniques",
+    "subject": "Meditation",
+    "topic": "Concentration and Relaxation Techniques (Warm Up for Meditation)",
+    "source": "p.218",
+    "type": "set",
+    "items": [
+      {
+        "en": "Savasana"
       },
       {
-        "en": "Mindfulness of thoughts",
-        "ko": "생각에 대한 마음챙김"
+        "en": "Yoga Nidra"
       },
       {
-        "en": "Trataka",
-        "ko": "트라타카"
+        "en": "Story Visualisation"
       },
       {
-        "en": "Mona (silence)",
-        "ko": "모나 (침묵)"
+        "en": "Body Scanning"
+      },
+      {
+        "en": "Pranayama"
+      },
+      {
+        "en": "Mindfulness of thoughts"
+      },
+      {
+        "en": "Trataka"
+      },
+      {
+        "en": "Mona",
+        "note": "silence"
       }
     ]
   },
   {
     "id": "med.preparation-steps",
-    "subject": "명상",
-    "topic": "명상 준비 4단계",
+    "subject": "Meditation",
+    "topic": "Four Steps of Preparing for Meditation",
     "source": "p.218",
     "type": "ordered-list",
     "items": [
       {
-        "en": "POSE: find a comfortable pose that you can hold for at least 30 mins",
-        "ko": "자세(POSE): 최소 30분간 유지할 수 있는 편안한 자세 찾기"
+        "en": "POSE",
+        "note": "find a comfortable pose that you can hold for at least 30 mins"
       },
       {
-        "en": "EYES: let your eyes close naturally and keep them relaxed throughout the session",
-        "ko": "눈(EYES): 자연스럽게 눈을 감고 세션 내내 편안하게 유지하기"
+        "en": "EYES",
+        "note": "let your eyes close naturally and keep them relaxed throughout the session"
       },
       {
-        "en": "RELAX: your shoulder, neck, facial muscles, you must have NO tension in body",
-        "ko": "이완(RELAX): 어깨, 목, 얼굴 근육을 이완시키고 몸에 긴장이 전혀 없어야 함"
+        "en": "RELAX",
+        "note": "your shoulder, neck, facial muscles; you must have NO tension in body"
       },
       {
-        "en": "BREATH: breath naturally, don't alter the breath apart from pranayama warm up",
-        "ko": "호흡(BREATH): 자연스럽게 호흡하며, 프라나야마 워밍업 외에는 호흡을 조절하지 않기"
+        "en": "BREATH",
+        "note": "breath naturally, don't alter the breath apart from pranayama warm up"
       }
     ]
   },
   {
     "id": "med.pose-duration",
-    "subject": "명상",
-    "topic": "명상 준비 자세 유지 시간",
+    "subject": "Meditation",
+    "topic": "Minimum Duration to Hold the Meditation Pose",
     "source": "p.218",
     "type": "fact",
-    "prompt": "명상 준비 4단계 중 '자세(POSE)' 단계에서 자세는 최소 얼마나 유지할 수 있어야 하는가?",
-    "answer": "최소 30분 (at least 30 mins)"
+    "prompt": "In Step 1 (POSE) of preparing for meditation, how long should you be able to hold the pose for?",
+    "answer": "At least 30 minutes."
   },
   {
-    "id": "med.buddhist-vs-modern",
-    "subject": "명상",
-    "topic": "불교식 vs 현대식 명상",
-    "source": "p.218",
-    "type": "table",
-    "columns": [
-      "구분",
-      "특징"
-    ],
-    "rows": [
-      [
-        "Buddhist meditation (불교식 명상)",
-        "목표는 현대식과 동일하게 마음을 초월해 열반(Nirvana)에 도달하는 것. 일반적으로 집중된 주의(focused attention)에서 시작해 생각/감각에 대한 관찰(observance of thoughts/sensations)로, 이어서 보편적 개념(자애, 연민, 감사, 자기 사랑 등)에 대한 알아차림(awareness on a universal concept)으로 진행됨"
-      ],
-      [
-        "Modern meditation (현대식 명상)",
-        "시각화(visualisation)부터 생각에 대한 마음챙김(mindfulness of thoughts)까지 무엇이든 포함될 수 있음. 결과보다 과정(여정) 자체에 더 초점을 맞추는 경향이 있으며, 하나의 대상에 계속 머무는 경우는 드묾"
-      ]
-    ]
-  },
-  {
-    "id": "med.sky-5-techniques",
-    "subject": "명상",
-    "topic": "SKY 명상 기법 5가지",
-    "source": "p.218",
-    "type": "set",
-    "items": [
-      {
-        "en": "Om Chanting",
-        "ko": "옴 챈팅"
-      },
-      {
-        "en": "Breath Awareness",
-        "ko": "호흡 알아차림"
-      },
-      {
-        "en": "Body Awareness",
-        "ko": "신체 알아차림"
-      },
-      {
-        "en": "Sound Awareness",
-        "ko": "소리 알아차림"
-      },
-      {
-        "en": "Object Visualisation",
-        "ko": "대상 시각화"
-      }
-    ]
-  },
-  {
-    "id": "med.class-4-parts",
-    "subject": "명상",
-    "topic": "SKY 명상 수업의 4가지 구성",
+    "id": "med.buddhist-meditation-sequence",
+    "subject": "Meditation",
+    "topic": "Typical Sequence of Buddhist Meditation",
     "source": "p.218",
     "type": "ordered-list",
     "items": [
       {
-        "en": "PRANAYAMA: To disconnect from outside world, relax the mind and focus within",
-        "ko": "프라나야마: 외부 세계와 단절하고 마음을 이완시켜 내면에 집중하기 위함"
+        "en": "Focused attention"
       },
       {
-        "en": "MIND WARM UP: To get the mind ready for full focus on our meditation object",
-        "ko": "마인드 워밍업: 명상 대상에 완전히 집중할 수 있도록 마음을 준비시키기 위함"
+        "en": "Observance of thoughts/sensations"
       },
       {
-        "en": "FIND YOUR OBJECT & STAY THERE: Actual meditation, one object only, don't let it go",
-        "ko": "대상 찾고 머물기: 실제 명상 단계로, 하나의 대상만을 유지하며 놓지 않기"
-      },
-      {
-        "en": "WRAP UP: This is a short part, only 3mins, to bring the mind back to the room",
-        "ko": "마무리(WRAP UP): 짧은 단계로 단 3분간 진행되며, 마음을 다시 방으로 데려오기 위함"
+        "en": "Awareness on a universal concept",
+        "note": "e.g. loving-kindness, compassion, gratitude, self-love"
       }
     ]
   },
   {
-    "id": "med.wrapup-duration",
-    "subject": "명상",
-    "topic": "명상 수업 마무리(WRAP UP) 단계 시간",
+    "id": "med.buddhist-vs-modern",
+    "subject": "Meditation",
+    "topic": "Buddhist Meditation vs Modern Meditation",
+    "source": "p.218",
+    "type": "table",
+    "columns": [
+      "Approach",
+      "Description"
+    ],
+    "rows": [
+      [
+        "Buddhist Meditation",
+        "Shares the same goal: transcending the mind to reach Nirvana. Typically starts with focused attention, then observance of thoughts/sensations, then awareness on a universal concept (loving-kindness, compassion, gratitude, self-love)."
+      ],
+      [
+        "Modern Meditation",
+        "Can include anything from visualisation to mindfulness of thoughts. Tends to be more focused on the journey than the results, and rarely stays with 1 object."
+      ]
+    ]
+  },
+  {
+    "id": "med.buddhist-goal",
+    "subject": "Meditation",
+    "topic": "Goal of Buddhist Meditation",
     "source": "p.218",
     "type": "fact",
-    "prompt": "SKY 명상 수업 4단계 중 '마무리(WRAP UP)' 단계는 몇 분간 진행되는가?",
-    "answer": "3분 (only 3 mins). 마음을 다시 방(현재)으로 데려오기 위한 짧은 단계"
+    "prompt": "What is the shared goal of Buddhist meditation, according to the manual?",
+    "answer": "Transcending the mind to reach Nirvana."
   },
   {
-    "id": "phil.yoga-3-definitions",
-    "subject": "철학",
-    "topic": "요가의 3가지 정의",
+    "id": "med.sky-five-techniques",
+    "subject": "Meditation",
+    "topic": "SKY's Five Meditation Techniques",
+    "source": "p.218",
+    "type": "set",
+    "items": [
+      {
+        "en": "OM Chanting"
+      },
+      {
+        "en": "Breath Awareness"
+      },
+      {
+        "en": "Body Awareness"
+      },
+      {
+        "en": "Sound Awareness"
+      },
+      {
+        "en": "Object Visualisation"
+      }
+    ]
+  },
+  {
+    "id": "med.sky-technique-count",
+    "subject": "Meditation",
+    "topic": "Number of SKY Meditation Techniques",
+    "source": "p.218",
+    "type": "fact",
+    "prompt": "How many meditation techniques are taught in SKY's curriculum?",
+    "answer": "5."
+  },
+  {
+    "id": "med.sky-four-parts-class",
+    "subject": "Meditation",
+    "topic": "SKY's Four Parts of a Meditation Class",
+    "source": "p.218",
+    "type": "ordered-list",
+    "items": [
+      {
+        "en": "PRANAYAMA",
+        "note": "to disconnect from outside world, relax the mind and focus within"
+      },
+      {
+        "en": "MIND WARM UP",
+        "note": "to get the mind ready for full focus on our meditation object"
+      },
+      {
+        "en": "FIND YOUR OBJECT & STAY THERE",
+        "note": "actual meditation, one object only, don't let it go"
+      },
+      {
+        "en": "WRAP UP",
+        "note": "a short part, only 3 mins, to bring the mind back to the room"
+      }
+    ]
+  },
+  {
+    "id": "med.wrap-up-duration",
+    "subject": "Meditation",
+    "topic": "Duration and Purpose of the Wrap Up Part",
+    "source": "p.218",
+    "type": "fact",
+    "prompt": "How long is the WRAP UP part of a SKY meditation class, and what is its purpose?",
+    "answer": "Only 3 minutes; it brings the mind back to the room."
+  },
+  {
+    "id": "phil.yoga-etymology",
+    "subject": "Philosophy",
+    "topic": "Etymology of Yoga",
+    "source": "p.214",
+    "type": "fact",
+    "prompt": "What does the Sanskrit root word of 'Yoga' (Yuj) literally mean?",
+    "answer": "To unite"
+  },
+  {
+    "id": "phil.three-definitions-of-yoga",
+    "subject": "Philosophy",
+    "topic": "The 3 Definitions of Yoga",
     "source": "p.214",
     "type": "table",
     "columns": [
-      "정의 (영문)",
-      "의미",
-      "근거 경전"
+      "Definition",
+      "Meaning",
+      "Source Text"
     ],
     "rows": [
       [
-        "Union (합일)",
-        "개인의식과 우주의식의 합일",
-        "Hatha Yoga texts (하타요가 문헌)"
+        "Union",
+        "of individual + universal consciousness",
+        "Hatha Yoga texts"
       ],
       [
-        "Concentration (집중)",
-        "마음을 초월하려는 의도를 가진 집중",
-        "Patanjali's Yoga Sutras (파탄잘리 요가수트라)"
+        "Concentration",
+        "with intention to transcend the mind",
+        "Patanjali's Yoga Sutras"
       ],
       [
-        "Control (통제)",
-        "감각에 대한 통제",
-        "the Upanishads (우파니샤드, 특히 카타 우파니샤드)"
+        "Control",
+        "over the senses",
+        "the Upanishads (especially the Kathopanishad)"
       ]
     ]
   },
   {
-    "id": "phil.yuj-meaning",
-    "subject": "철학",
-    "topic": "Yoga 단어의 어원",
+    "id": "phil.yoga-nature-and-scope",
+    "subject": "Philosophy",
+    "topic": "Nature and scope of Yoga",
     "source": "p.214",
     "type": "fact",
-    "prompt": "Yoga라는 단어는 산스크리트어의 어떤 어근에서 유래했으며 문자적 의미는 무엇인가?",
-    "answer": "어근 Yuj 에서 유래했으며, 문자적으로 'TO UNITE (하나로 합치다)'라는 의미"
+    "prompt": "How does the manual describe the nature and scope of Yoga?",
+    "answer": "Yoga is a philosophy as well as a range of practices (physical, mental & spiritual) aiming at reaching enlightenment through mind control and/or pranic control. Yoga is not asana, and asana is not Yoga — Yoga is a holistic science with many aspects."
   },
   {
-    "id": "phil.yoga-not-asana",
-    "subject": "철학",
-    "topic": "요가와 아사나의 관계",
+    "id": "phil.goal-of-yoga",
+    "subject": "Philosophy",
+    "topic": "Goal of Yoga",
     "source": "p.214",
     "type": "fact",
-    "prompt": "매뉴얼이 강조하는 요가와 아사나의 관계 원칙은?",
-    "answer": "요가는 아사나가 아니고 아사나도 요가가 아니다. 요가는 몸/마음/영성을 아우르는 여러 측면을 가진 총체적 과학(holistic science)이다."
-  },
-  {
-    "id": "phil.yoga-goal-two-paths",
-    "subject": "철학",
-    "topic": "요가의 궁극 목표(깨달음)에 이르는 두 가지 방법",
-    "source": "p.214",
-    "type": "table",
-    "columns": [
-      "경로 (Path)",
-      "도달 방법"
-    ],
-    "rows": [
-      [
-        "Raja Yoga (라자 요가)",
-        "마음의 생각을 멈춤으로써 (stopping the thoughts in the mind)"
-      ],
-      [
-        "Hatha Yoga (하타 요가)",
-        "쿤달리니 에너지를 각성시켜 우주 에너지와 합일함으로써 (awakening the kundalini energy)"
-      ]
-    ]
+    "prompt": "What is the ultimate goal of Yoga, and how is it achieved according to Raja Yoga and Hatha Yoga?",
+    "answer": "Ultimately, Yoga is about reaching enlightenment / self-realisation / kaivalya / freedom. This is done either by stopping the thoughts in the mind (Raja Yoga) or by awakening the kundalini energy for it to merge with the universal energy (Hatha Yoga)."
   },
   {
     "id": "phil.yoga-history-4-periods",
-    "subject": "철학",
-    "topic": "요가 역사의 4개 시기",
+    "subject": "Philosophy",
+    "topic": "Yoga History in 4 Periods",
     "source": "p.214",
     "type": "ordered-list",
     "items": [
       {
         "en": "Pre-Classical Yoga",
-        "ko": "전-고전기 요가 (파탄잘리 이전, BC 3000~AD 100, 베다/우파니샤드/바가바드기타)"
+        "note": "Before Patanjali, from 3000 BC to 100 AD (Vedas / Upanishad / Bhagavad Gita)"
       },
       {
         "en": "Classical Yoga",
-        "ko": "고전기 요가 (파탄잘리의 체계적 요가 시스템으로 정의됨, BC 200~AD 400)"
+        "note": "Defined by the systematic Yoga system from Patanjali (200 BC - 400 AD)"
       },
       {
-        "en": "Post-Classical Yoga",
-        "ko": "후-고전기 요가 (파탄잘리 이후, 탄트라 도입과 함께 하타 요가 발생)"
+        "en": "Post Classical Yoga",
+        "note": "After Patanjali; introduction of Tantra and therefore Hatha Yoga"
       },
       {
         "en": "Modern Period",
-        "ko": "현대기 (1900년대부터, 비베카난다와 함께 '운동으로서의 요가' 발전)"
+        "note": "From the 1900s with Vivekananda and the development of 'Yoga as exercise'"
       }
     ]
   },
   {
     "id": "phil.pre-classical-scriptures",
-    "subject": "철학",
-    "topic": "전-고전기 요가 경전 3가지",
+    "subject": "Philosophy",
+    "topic": "Pre-Classical Yoga Scriptures",
     "source": "p.214",
-    "type": "table",
-    "columns": [
-      "경전",
-      "설명"
-    ],
-    "rows": [
-      [
-        "Veda (베다)",
-        "세계에서 가장 오래된 경전, 4부분으로 구성 (Rig, Yajur, Sam, Atharva)"
-      ],
-      [
-        "Upanishad (우파니샤드)",
-        "각 베다의 마지막 부분이자 정수(essence), 100개 이상 존재"
-      ],
-      [
-        "Bhagavadgita (바가바드기타)",
-        "시(poem) 형식으로 쓰인 힌두 경전으로 Bhakti, Jnana, Karma를 논함"
-      ]
+    "type": "set",
+    "items": [
+      {
+        "en": "Veda",
+        "note": "The oldest scripture in the world, divided into 4 parts (Rig, Yajur, Sam, Atharva)"
+      },
+      {
+        "en": "Upanishad",
+        "note": "The last part and the essence of each Veda (over 100 of them)"
+      },
+      {
+        "en": "Bhagavadgita",
+        "note": "Hindu scripture written like a poem, discussing Bhakti, Jnana, Karma"
+      }
     ]
   },
   {
-    "id": "phil.4-schools-of-yoga",
-    "subject": "철학",
-    "topic": "요가의 4가지 학파(길)",
+    "id": "phil.veda-4-parts",
+    "subject": "Philosophy",
+    "topic": "The 4 Parts of the Veda",
+    "source": "p.214",
+    "type": "set",
+    "items": [
+      {
+        "en": "Rig"
+      },
+      {
+        "en": "Yajur"
+      },
+      {
+        "en": "Sam"
+      },
+      {
+        "en": "Atharva"
+      }
+    ]
+  },
+  {
+    "id": "phil.four-schools-of-yoga",
+    "subject": "Philosophy",
+    "topic": "The 4 Schools of Yoga",
     "source": "p.214",
     "type": "set",
     "items": [
       {
         "en": "Karma Yoga",
-        "ko": "행위의 길 (사심 없는 봉사, 무아, 결과에 대한 집착 없음)"
+        "note": "Path of Action — selfless service with no ego, no attachment to results"
       },
       {
         "en": "Bhakti Yoga",
-        "ko": "헌신의 길 (귀의, 합일, 모든 것에서 신성을 봄)"
+        "note": "Path of Devotion — surrender, oneness, seeing the divine in everything"
       },
       {
         "en": "Jnana Yoga",
-        "ko": "지혜의 길 (경전 연구, 자기 탐구, 사유/명상)"
+        "note": "Path of Knowledge — study of scriptures, self-inquiry, contemplation"
       },
       {
         "en": "Raja Yoga",
-        "ko": "왕의 길 (마음 통제, 명상을 통해 사마디에 이름)"
+        "note": "The Royal path of Mind control — meditation leading to Samadhi"
       }
     ]
   },
   {
-    "id": "phil.raja-vs-hatha-comparison",
-    "subject": "철학",
-    "topic": "라자 요가 vs 하타 요가 비교",
+    "id": "phil.raja-vs-hatha-yoga",
+    "subject": "Philosophy",
+    "topic": "Raja Yoga vs Hatha Yoga",
     "source": "p.214",
     "type": "table",
     "columns": [
-      "항목",
-      "라자 요가",
-      "하타 요가"
+      "Aspect",
+      "Raja Yoga",
+      "Hatha Yoga"
     ],
     "rows": [
       [
-        "역사",
-        "약 2000년",
-        "500~1000년"
+        "Age",
+        "About 2000 years old",
+        "Between 500 and 1000 years old"
       ],
       [
-        "요가의 정의",
-        "마음 활동의 정지 (cessation of mind activity)",
-        "개인과 우주적 자아의 합일 (union of individual + universal Self)"
+        "Definition of Yoga",
+        "Yoga is the cessation of mind activity",
+        "Yoga is union of individual + universal Self"
       ],
       [
-        "통제 대상",
-        "마음(Mind) 통제",
-        "프라나(Pranic) 통제"
+        "Achieved through",
+        "Mind control",
+        "Pranic control"
       ],
       [
-        "기반",
-        "철학 (파탄잘리 요가수트라)",
-        "실천 (고전 하타요가 문헌)"
+        "Basis",
+        "Philosophy (Patanjali's Yoga Sutras)",
+        "Practice (classical Hatha Yoga text)"
       ],
       [
-        "수련 방식",
-        "정신 수양과 명상 (Mental discipline and Meditation)",
-        "몸과 에너지 수련 (Body and Energy practices)"
+        "Practices",
+        "Mental discipline and Meditation practices",
+        "Body and Energy practices"
       ]
     ]
   },
   {
     "id": "phil.three-gunas",
-    "subject": "철학",
-    "topic": "3가지 구나 (프라크리티의 3가지 양태)",
+    "subject": "Philosophy",
+    "topic": "The Three Gunas (3 Modes of Prakriti)",
     "source": "p.214",
     "type": "set",
     "items": [
       {
         "en": "Sattva",
-        "ko": "삿트바 (밝음, 앎, 평온, 집중, 섬세함, 자각)"
+        "note": "Illumination, knowledge, tranquility, concentration, subtlety, awareness, lightness"
       },
       {
         "en": "Rajas",
-        "ko": "라자스 (활동, 열정, 움직임, 불안, 초조, 자극, 역동성, 욕망)"
+        "note": "Activity, passion, movement, anxiety, restlessness, stimulation, dynamism, desire"
       },
       {
         "en": "Tamas",
-        "ko": "타마스 (관성, 수동성, 어둠, 무지, 침체, 무거움, 저항)"
+        "note": "Inertia, passivity, darkness, ignorance, depression, grossness, heaviness, resistance"
       }
     ]
   },
   {
     "id": "phil.panchakosha",
-    "subject": "철학",
-    "topic": "판차코샤 (참자아를 덮는 5개의 덮개, 바깥→안쪽 순서)",
+    "subject": "Philosophy",
+    "topic": "Panchakosha (the 5 Sheaths Covering the Self)",
     "source": "p.214",
     "type": "ordered-list",
     "items": [
       {
         "en": "Annamaya Kosha",
-        "ko": "안나마야 코샤 (음식 덮개, food sheath) - 가장 바깥"
+        "note": "Food sheath (outermost)"
       },
       {
         "en": "Pranamaya Kosha",
-        "ko": "프라나마야 코샤 (에너지 덮개, energy sheath)"
+        "note": "Energy sheath"
       },
       {
         "en": "Manomaya Kosha",
-        "ko": "마노마야 코샤 (마음 덮개, mental sheath)"
+        "note": "Mental sheath"
       },
       {
         "en": "Vijnanamaya Kosha",
-        "ko": "비즈나나마야 코샤 (지성 덮개, intellectual sheath)"
+        "note": "Intellectual sheath"
       },
       {
-        "en": "Anandamaya Kosha (원문 표기: Annadamaya)",
-        "ko": "아난다마야 코샤 (지복 덮개, bliss sheath) - 가장 안쪽"
+        "en": "Annadamaya Kosha",
+        "note": "Bliss sheath (innermost); manual's spelling — standard spelling is 'Anandamaya Kosha'"
       }
     ]
   },
   {
-    "id": "phil.spirituality-not-religion",
-    "subject": "철학",
-    "topic": "영성(Spirituality)과 종교의 차이",
+    "id": "phil.spirituality",
+    "subject": "Philosophy",
+    "topic": "What is Spirituality",
     "source": "p.214",
     "type": "fact",
-    "prompt": "매뉴얼에 따르면 영성이란 무엇이며, 종교(Religion)가 아닌 이유는?",
-    "answer": "영성은 우주의식(Universal Consciousness)을 받아들이고 경험하는 것. 규칙/의식, 도그마/교리, 기원 이야기가 없어 종교가 아니며, 분석(analysed)이 아니라 경험(EXPERIENCED)되는 것이고 개인적(PERSONAL)이라 그룹 없이 혼자 수련 가능하다."
+    "prompt": "According to the manual, what is spirituality, and how does it differ from religion?",
+    "answer": "Spirituality is to accept & experience Universal Consciousness (Yoga is spiritual by nature). It is NOT religion — it doesn't involve rules/rituals, dogma/doctrines, or a story of origins. It is to be EXPERIENCED, not analysed, and is PERSONAL, practiced alone with no need for a group."
   },
   {
-    "id": "phil.yoga-sutras-basics",
-    "subject": "철학",
-    "topic": "파탄잘리 요가수트라 기본 정보",
+    "id": "phil.yoga-sutras-overview",
+    "subject": "Philosophy",
+    "topic": "Patanjali's Yoga Sutras Overview",
     "source": "p.215",
     "type": "fact",
-    "prompt": "파탄잘리 요가수트라는 언제 쓰여졌으며, 총 몇 개의 수트라로 구성되고, 무엇에 초점을 두는가?",
-    "answer": "기원전 200년~기원후 400년 사이에 쓰여진 요가 철학의 근본 경전(foundation text)이며, 총 196개의 수트라로 구성되고 주로 철학(philosophy)과 명상을 통한 마음 통제(mind control)에 초점을 둔다."
+    "prompt": "When was Patanjali's Yoga Sutras written, and how many sutras does it contain?",
+    "answer": "Written between 200 BC and 400 AD; it is the foundation text of Yoga philosophy and contains 196 sutras, mainly focusing on philosophy and mind control through meditation."
   },
   {
     "id": "phil.yogah-citta-vritti-nirodhah",
-    "subject": "철학",
-    "topic": "Yogah Citta Vritti Nirodhah의 의미",
+    "subject": "Philosophy",
+    "topic": "Yogah Citta Vritti Nirodhah",
     "source": "p.215",
     "type": "fact",
-    "prompt": "'Yogah Citta Vritti Nirodhah'는 무엇을 의미하며, Citta는 무엇을 뜻하는가?",
-    "answer": "요가는 마음 작용의 정지(the cessation of the activities of the mind)이다. 마음을 고요히 하고 궁극적으로 마음(Citta = 지성, 마음, 에고)에서 일어나는 모든 변형/작용(vritti)을 제거함으로써 마음을 정화한다."
+    "prompt": "What does the sutra 'Yogah Citta Vritti Nirodhah' mean?",
+    "answer": "Yoga is the cessation of the activities of the mind. Yoga helps cleanse the mind by quieting it and ultimately removing all the modifications/activities (vrittis) taking place in its mind-stuff (Citta = intellect, mind, ego)."
   },
   {
     "id": "phil.ashtanga-8-limbs",
-    "subject": "철학",
-    "topic": "아쉬탕가 요가의 8지(Limbs)",
+    "subject": "Philosophy",
+    "topic": "The 8 Limbs of Ashtanga Yoga",
     "source": "p.215",
     "type": "ordered-list",
     "items": [
       {
         "en": "Yama",
-        "ko": "야마 (사회적 규범/제약, social rules)"
+        "note": "Social rules / restraints"
       },
       {
         "en": "Niyama",
-        "ko": "니야마 (개인적 지침, personal guidelines)"
+        "note": "Personal guidelines"
       },
       {
         "en": "Asana",
-        "ko": "아사나 (자세, posture)"
+        "note": "Posture"
       },
       {
         "en": "Pranayama",
-        "ko": "프라나야마 (호흡, breathing)"
+        "note": "Breathing"
       },
       {
-        "en": "Prathyara (Pratyahara)",
-        "ko": "프라티아하라 (감각 철수, withdrawing of senses)"
+        "en": "Prathyara",
+        "note": "Withdrawing of senses; manual's spelling — standard spelling is 'Pratyahara'"
       },
       {
         "en": "Dharana",
-        "ko": "다라나 (집중, concentration)"
+        "note": "Concentration"
       },
       {
         "en": "Dhyana",
-        "ko": "디야나 (명상, meditation)"
+        "note": "Meditation"
       },
       {
         "en": "Samadhi",
-        "ko": "사마디 (완전한 몰입, total absorption)"
+        "note": "Total absorption"
       }
     ]
   },
   {
-    "id": "phil.yamas-5",
-    "subject": "철학",
-    "topic": "야마 5가지",
+    "id": "phil.yamas",
+    "subject": "Philosophy",
+    "topic": "The 5 Yamas",
     "source": "p.215",
     "type": "set",
     "items": [
       {
         "en": "Ahimsa",
-        "ko": "아힘사 (비폭력, non-violence)"
+        "note": "Non-violence"
       },
       {
         "en": "Satya",
-        "ko": "사티야 (진실함, truthfulness)"
+        "note": "Truthfulness"
       },
       {
         "en": "Asteya",
-        "ko": "아스테야 (비도둑질, non-stealing)"
+        "note": "Non-stealing"
       },
       {
         "en": "Brahmacharya",
-        "ko": "브라흐마차리야 (절제/금욕, abstinence)"
+        "note": "Abstinence"
       },
       {
         "en": "Aparigraha",
-        "ko": "아파리그라하 (비소유, non-possessiveness)"
+        "note": "Non-possessiveness"
       }
     ]
   },
   {
-    "id": "phil.niyamas-5",
-    "subject": "철학",
-    "topic": "니야마 5가지",
+    "id": "phil.niyamas",
+    "subject": "Philosophy",
+    "topic": "The 5 Niyamas",
     "source": "p.215",
     "type": "set",
     "items": [
       {
         "en": "Sauca",
-        "ko": "사우차 (청결/정화, cleansing)"
+        "note": "Cleansing"
       },
       {
         "en": "Santosa",
-        "ko": "산토사 (만족, contentment)"
+        "note": "Contentment"
       },
       {
         "en": "Tapas",
-        "ko": "타파스 (고행/절제, austerity)"
+        "note": "Austerity"
       },
       {
         "en": "Svadhyaya",
-        "ko": "스와디야야 (경전 공부/자기 탐구, holy studies)"
+        "note": "Holy studies"
       },
       {
         "en": "Isvarapranidhana",
-        "ko": "이스와라프라니다나 (상위 자아에의 귀의, surrender to Higher Self)"
+        "note": "Surrender to Higher Self"
       }
     ]
   },
   {
-    "id": "phil.asana-sutra-def",
-    "subject": "철학",
-    "topic": "요가수트라에서의 아사나 정의",
+    "id": "phil.asana-per-yoga-sutras",
+    "subject": "Philosophy",
+    "topic": "Asana in Patanjali's Yoga Sutras",
     "source": "p.215",
     "type": "fact",
-    "prompt": "요가수트라에서 아사나는 어떻게 정의되며 몇 개의 수트라에서 다루어지는가?",
-    "answer": "아사나는 안정되고 편안해야 하며(steady and comfortable), 노력 안의 편안함과 무한함에 대한 알아차림을 통해 몸에 대한 의식을 초월함으로써 이루어진다. 총 3개의 수트라에서 다룬다."
+    "prompt": "According to Patanjali's Yoga Sutras, what should Asana be, and how many sutras address it?",
+    "answer": "Asana should be steady and comfortable, bringing ease in effort and awareness while transcending body consciousness, i.e. fixed on the infinite. A total of 3 sutras address Asana."
   },
   {
-    "id": "phil.pranayama-sutra-def",
-    "subject": "철학",
-    "topic": "요가수트라에서의 프라나야마 정의",
+    "id": "phil.pranayama-per-yoga-sutras",
+    "subject": "Philosophy",
+    "topic": "Pranayama in Patanjali's Yoga Sutras",
     "source": "p.215",
     "type": "fact",
-    "prompt": "요가수트라에서 프라나야마는 무엇에 초점을 두며 몇 개의 수트라에서 다루어지는가?",
-    "answer": "쿰바카(호흡 멈춤, Kumbhaka)에 초점을 두며, '마음(citta)의 빛을 가리는 베일을 제거'하여 명상을 위한 마음의 명료함을 높인다. 총 5개의 수트라에서 다룬다."
+    "prompt": "According to Patanjali's Yoga Sutras, what does Pranayama focus on, and how many sutras address it?",
+    "answer": "Pranayama focuses on Kumbhaka (hold) and on 'removing the veil covering the light of the citta' (enhancing clarity of thoughts), so the mind becomes ready for meditation. A total of 5 sutras address Pranayama."
   },
   {
     "id": "phil.meditation-composition",
-    "subject": "철학",
-    "topic": "명상(Meditation)의 구성과 목적",
+    "subject": "Philosophy",
+    "topic": "Composition of Meditation",
     "source": "p.215",
     "type": "fact",
-    "prompt": "요가수트라에서 명상은 무엇으로 구성되며 그 목적은?",
-    "answer": "집중(Dharana), 명상(Dhyana), 사마디(Samadhi)로 구성되며, 대상에 대한 끊김 없는 알아차림의 흐름(un-interrupted flow of awareness)을 갖는 것을 목표로 한다."
+    "prompt": "What three limbs together compose 'Meditation' in Patanjali's Yoga Sutras, and what is its aim?",
+    "answer": "Meditation is composed of concentration (Dharana), meditation (Dhyana) and Samadhi, and aims at an uninterrupted flow of awareness toward an object."
   },
   {
-    "id": "phil.vrittis-5",
-    "subject": "철학",
-    "topic": "브릿티(마음의 작용) 5가지",
+    "id": "phil.vrittis",
+    "subject": "Philosophy",
+    "topic": "The 5 Vrittis",
     "source": "p.215",
     "type": "set",
     "items": [
       {
         "en": "Pramana",
-        "ko": "프라마나 (바른 지식, right knowledge)"
+        "note": "Right knowledge"
       },
       {
         "en": "Viparyaya",
-        "ko": "비파리야야 (잘못된 지식, wrong knowledge)"
+        "note": "Wrong knowledge"
       },
       {
         "en": "Vikalpa",
-        "ko": "비칼파 (상상, imagination)"
+        "note": "Imagination"
       },
       {
         "en": "Nidra",
-        "ko": "니드라 (수면, sleep)"
+        "note": "Sleep"
       },
       {
         "en": "Smrti",
-        "ko": "스므리티 (기억, memory)"
+        "note": "Memory"
       }
     ]
   },
   {
-    "id": "phil.klesha-5",
-    "subject": "철학",
-    "topic": "클레샤(번뇌) 5가지",
+    "id": "phil.vrittis-modes",
+    "subject": "Philosophy",
+    "topic": "Modes of Vrittis",
+    "source": "p.215",
+    "type": "fact",
+    "prompt": "In what two modes can vrittis occur?",
+    "answer": "Pleasant or painful"
+  },
+  {
+    "id": "phil.kleshas",
+    "subject": "Philosophy",
+    "topic": "The 5 Kleshas",
     "source": "p.215",
     "type": "set",
     "items": [
       {
         "en": "Avidya",
-        "ko": "아비디야 (무지, ignorance) - 다른 모든 클레샤의 근원"
+        "note": "Ignorance — the root of all other kleshas"
       },
       {
-        "en": "Asmita (원문 표기: Amista)",
-        "ko": "아스미타 (개별성/I-feeling/에고, individuality)"
+        "en": "Amista",
+        "note": "Individuality, I-feeling, ego; manual's spelling — standard spelling is 'Asmita'"
       },
       {
         "en": "Raga",
-        "ko": "라가 (집착, 중독적 애착, attachment)"
+        "note": "Attachment, liking with addiction"
       },
       {
         "en": "Dvesha",
-        "ko": "드베샤 (혐오/반감, repulsion, dis-liking, disgust)"
+        "note": "Repulsion, dis-liking, disgust"
       },
       {
         "en": "Abhinivesha",
-        "ko": "아비니베샤 (삶에 대한 집착, 죽음의 공포, clinging to life)"
+        "note": "Clinging to life, fear of death"
       }
     ]
   },
   {
-    "id": "phil.vrittis-pleasant-painful",
-    "subject": "철학",
-    "topic": "브릿티의 두 가지 양태",
+    "id": "phil.abhyasa-and-vairagya",
+    "subject": "Philosophy",
+    "topic": "Abhyasa and Vairagya",
     "source": "p.215",
     "type": "fact",
-    "prompt": "브릿티(Vritti)들은 어떤 두 가지 양태(mode)로 나타날 수 있는가?",
-    "answer": "쾌(pleasant) 또는 불쾌(painful)의 양태로 나타날 수 있다."
+    "prompt": "What are Abhyasa and Vairagya, according to Patanjali's Yoga Sutras?",
+    "answer": "Abhyasa = practice (efforts put over a long time, uninterrupted and with reverence). Vairagya = detachment (non-craving for things experienced or heard of)."
   },
   {
-    "id": "phil.abhyasa-vairagya",
-    "subject": "철학",
-    "topic": "아비아사와 바이라기아",
-    "source": "p.215",
-    "type": "table",
-    "columns": [
-      "용어",
-      "의미"
-    ],
-    "rows": [
-      [
-        "Abhyasa (아비아사)",
-        "수행/practice: 오랜 시간에 걸쳐 끊임없이(uninterrupted) 경외심을 가지고(with reverence) 기울이는 노력"
-      ],
-      [
-        "Vairagya (바이라기아)",
-        "이욕/detachment: 경험하거나 들은 것에 대한 갈망 없음 (non-craving)"
-      ]
-    ]
-  },
-  {
-    "id": "phil.ha-tha-meaning",
-    "subject": "철학",
-    "topic": "'Hatha'라는 단어의 의미",
+    "id": "phil.hatha-etymology",
+    "subject": "Philosophy",
+    "topic": "Etymology of Hatha",
     "source": "p.216",
     "type": "fact",
-    "prompt": "'Hatha'라는 단어는 무엇을 의미하는가?",
-    "answer": "Ha와 Tha의 합일을 의미하며, 대극의 균형(balance of opposites)을 나타낸다. 단, 두 극이 실제로 완전히 합쳐지는(actually merging) 것은 아니다."
+    "prompt": "What does the word 'Hatha' represent?",
+    "answer": "The union of Ha and Tha — a balance of opposites (but not actually merging)."
   },
   {
-    "id": "phil.ha-tha-comparison",
-    "subject": "철학",
-    "topic": "Ha와 Tha의 대응 관계",
+    "id": "phil.ha-tha-table",
+    "subject": "Philosophy",
+    "topic": "Ha and Tha Correspondences",
     "source": "p.216",
     "type": "table",
     "columns": [
-      "속성",
       "Ha",
       "Tha"
     ],
     "rows": [
       [
-        "방향(Side)",
-        "Right (오른쪽)",
-        "Left (왼쪽)"
+        "Right",
+        "Left"
       ],
       [
-        "나디(Nadi)",
-        "Pingala (핑갈라)",
-        "Ida (이다)"
+        "Pingala",
+        "Ida"
       ],
       [
-        "천체",
-        "Sun (태양)",
-        "Moon (달)"
+        "Sun",
+        "Moon"
       ],
       [
-        "온도",
-        "Hot (뜨거움)",
-        "Cold (차가움)"
+        "Hot",
+        "Cold"
       ],
       [
-        "성질",
-        "Masculine (남성적)",
-        "Feminine (여성적)"
+        "Masculine",
+        "Feminine"
       ]
     ]
   },
   {
-    "id": "phil.hatha-aim-and-modern-focus",
-    "subject": "철학",
-    "topic": "하타 요가의 전통적 목표 vs 현대적 초점",
+    "id": "phil.hatha-yoga-aim-and-modern-shift",
+    "subject": "Philosophy",
+    "topic": "Hatha Yoga's Aim and Modern Shift",
     "source": "p.216",
     "type": "fact",
-    "prompt": "하타 요가의 전통적 목표(aim)와, '요가as운동'으로 불리게 된 이후 달라진 현대적 초점은 각각 무엇인가?",
-    "answer": "전통적 목표는 개인의 영혼과 우주의 영혼의 합일(union of individual + universal soul: Shakti+Shiva / Kundalini+Cosmic energy / own Self+collective Self)을 위한 쿤달리니 각성(Kundalini awakening)이었다. 그러나 '요가as운동(Yoga as exercise)'이라 불리게 된 이후에는 약 30초(원문 표기 30\") 동안 아사나를 유지하며 몸/마음의 알아차림(mind/body awareness)에 초점을 둔다."
+    "prompt": "What is Hatha Yoga's traditional aim, and how has that shifted in the modern 'Yoga as exercise' context?",
+    "answer": "Traditionally, Hatha Yoga's aim is the union of the individual soul with the universal soul (Shakti + Shiva / Kundalini energy + Cosmic energy / own Self + collective Self), pursued through Kundalini awakening. Since being labelled 'Yoga as exercise', it has become about holding asana for about 30 seconds and focusing on mind/body awareness."
   },
   {
-    "id": "phil.hatha-texts-count-period",
-    "subject": "철학",
-    "topic": "하타 요가 문헌의 수와 시대",
+    "id": "phil.hatha-yoga-texts-overview",
+    "subject": "Philosophy",
+    "topic": "Hatha Yoga Texts Overview",
     "source": "p.216",
     "type": "fact",
-    "prompt": "하타 요가 문헌은 총 몇 개가 있으며 어느 시기에 걸쳐 쓰여졌는가?",
-    "answer": "2000개 이상의 하타 요가 문헌이 11세기부터 19세기에 걸쳐 쓰여졌다."
+    "prompt": "How many Hatha Yoga texts exist, over what period were they written, and which are the most important?",
+    "answer": "There are over 2000 Hatha Yoga texts, written from the 11th to the 19th century. The 2 most important are Hatha Yoga Pradipika (15th century) and Gheranda Samhita (17th century). Other well-known texts include Shiv Samhita and Goraksha Shatak (manual: 'GorakshaShatak')."
   },
   {
-    "id": "phil.hatha-two-most-important-texts",
-    "subject": "철학",
-    "topic": "가장 중요한 2대 하타 요가 문헌",
+    "id": "phil.gheranda-samhita-focus",
+    "subject": "Philosophy",
+    "topic": "Gheranda Samhita's Focus",
     "source": "p.216",
-    "type": "table",
-    "columns": [
-      "문헌",
-      "시기",
-      "비고"
-    ],
-    "rows": [
-      [
-        "Hatha Yoga Pradipika (하타요가 프라디피카)",
-        "15세기",
-        "가장 중요한 2대 문헌 중 하나"
-      ],
-      [
-        "Gheranda Samhita (게란다 삼히타)",
-        "17세기",
-        "가장 중요한 2대 문헌 중 하나. 몸과 마음의 정화(purification)에 더 집중하며 HYP보다 훨씬 많은 수련법을 기술함 (32 아사나, 21 슈디 크리야, 25 무드라 등)"
-      ]
-    ]
+    "type": "fact",
+    "prompt": "What does Gheranda Samhita focus on, and how does its scope compare to Hatha Yoga Pradipika?",
+    "answer": "Gheranda Samhita focuses more on purification of body and mind, and describes many more practices than Hatha Yoga Pradipika: 32 asanas, 21 shuddhi kriyas (manual: 'shuddi kriyas'), 25 mudras, etc."
   },
   {
     "id": "phil.hyp-4-limbs",
-    "subject": "철학",
-    "topic": "하타요가 프라디피카의 4지(Limbs)",
+    "subject": "Philosophy",
+    "topic": "The 4 Limbs of Hatha Yoga Pradipika",
     "source": "p.216",
     "type": "ordered-list",
     "items": [
       {
-        "en": "Asana",
-        "ko": "아사나 (자세)"
+        "en": "Asana"
       },
       {
-        "en": "Pranayama",
-        "ko": "프라나야마 (호흡)"
+        "en": "Pranayama"
       },
       {
-        "en": "Mudra",
-        "ko": "무드라 (에너지 제스처)"
+        "en": "Mudra"
       },
       {
-        "en": "Nadanusandhan",
-        "ko": "나단우산다나 (내면의 소리 명상)"
+        "en": "Nadanusandhan"
       }
     ]
   },
   {
-    "id": "phil.gheranda-7-limbs",
-    "subject": "철학",
-    "topic": "게란다 삼히타의 7지(Limbs)",
+    "id": "phil.gs-7-limbs",
+    "subject": "Philosophy",
+    "topic": "The 7 Limbs of Gheranda Samhita",
     "source": "p.216",
     "type": "ordered-list",
     "items": [
       {
-        "en": "Shatkarma",
-        "ko": "샤트카르마 (정화법)"
+        "en": "Shatkarma"
       },
       {
-        "en": "Asana",
-        "ko": "아사나 (자세)"
+        "en": "Asana"
       },
       {
-        "en": "Mudra",
-        "ko": "무드라 (에너지 제스처)"
+        "en": "Mudra"
       },
       {
-        "en": "Pratyahara",
-        "ko": "프라티아하라 (감각 철수)"
+        "en": "Pratyahara"
       },
       {
-        "en": "Pranayama",
-        "ko": "프라나야마 (호흡)"
+        "en": "Pranayama"
       },
       {
-        "en": "Dhyana",
-        "ko": "디야나 (명상)"
+        "en": "Dhyana"
       },
       {
-        "en": "Samadhi",
-        "ko": "사마디 (완전한 몰입)"
+        "en": "Samadhi"
       }
     ]
   },
   {
     "id": "phil.hyp-practice-counts",
-    "subject": "철학",
-    "topic": "하타요가 프라디피카 수련법 개수 요약",
+    "subject": "Philosophy",
+    "topic": "Summary of Practices in Hatha Yoga Pradipika",
     "source": "p.216",
     "type": "table",
     "columns": [
-      "구분",
-      "개수"
+      "Category",
+      "Count",
+      "Details"
     ],
     "rows": [
       [
-        "Asana (아사나)",
-        "15개"
+        "Asana (postures)",
+        "15",
+        "Emphasis on meditation poses (Siddhasana, Padmasana, Swastikasana, Bhadrasana). Also mentions bow, seated forward fold, spinal twist, and peacock."
       ],
       [
-        "Pranayama (프라나야마)",
-        "8개"
+        "Pranayama (breathing techniques)",
+        "8",
+        "Ujjayi, Bhramari, Bhastrika, Surya Bedhan, Sheetkari, Sheetkali, (Plavini), (Moorcha)."
       ],
       [
-        "Shuddi Kriyas (슈디 크리야, 정화법)",
-        "6개"
+        "Shuddhi Kriyas (cleansing techniques; manual: 'Shuddi Kriyas')",
+        "6",
+        "Neti, Dhauti, Trataka, Kapalbhati, Nauli, Basti."
       ],
       [
-        "Mudras (무드라)",
-        "10개"
+        "Mudras (energy gestures)",
+        "10",
+        "To facilitate prana entering sushumna; 4 are bandhas (energy locks)."
       ],
       [
-        "Meditation (명상)",
-        "1개"
+        "Meditation",
+        "1",
+        "Nadanusandhana is the only one described — a deep meditation on the inner sounds (not studied in 200h YTT)."
       ]
     ]
   },
   {
-    "id": "phil.hyp-asanas-emphasis",
-    "subject": "철학",
-    "topic": "하타요가 프라디피카가 강조하는 아사나",
-    "source": "p.216",
-    "type": "fact",
-    "prompt": "하타요가 프라디피카가 강조하는 명상 자세 4가지와 그 외 언급되는 아사나는?",
-    "answer": "명상 자세로 Siddhasana, Padmasana, Swastikasana, Bhadrasana를 강조함. 그 외 활 자세(bow), 앞으로 숙이기(forward fold), 척추 비틀기(spinal twist), 공작 자세(peacock)도 언급됨."
-  },
-  {
-    "id": "phil.hyp-pranayama-8",
-    "subject": "철학",
-    "topic": "하타요가 프라디피카의 프라나야마 8가지",
+    "id": "phil.hyp-meditation-asanas",
+    "subject": "Philosophy",
+    "topic": "Meditation Asanas Emphasized in Hatha Yoga Pradipika",
     "source": "p.216",
     "type": "set",
     "items": [
       {
-        "en": "Ujjayi",
-        "ko": "우자이"
+        "en": "Siddhasana"
       },
       {
-        "en": "Bhramari",
-        "ko": "브라마리"
+        "en": "Padmasana"
       },
       {
-        "en": "Bhastrika",
-        "ko": "바스트리카"
+        "en": "Swastikasana"
       },
       {
-        "en": "Surya Bhedan",
-        "ko": "수리야 베단"
+        "en": "Bhadrasana"
+      }
+    ]
+  },
+  {
+    "id": "phil.hyp-pranayamas",
+    "subject": "Philosophy",
+    "topic": "The 8 Pranayamas of Hatha Yoga Pradipika",
+    "source": "p.216",
+    "type": "set",
+    "items": [
+      {
+        "en": "Ujjayi"
       },
       {
-        "en": "Sheetkari",
-        "ko": "시트카리"
+        "en": "Bhramari"
       },
       {
-        "en": "Sheetkali",
-        "ko": "시트칼리"
+        "en": "Bhastrika"
+      },
+      {
+        "en": "Surya Bedhan"
+      },
+      {
+        "en": "Sheetkari"
+      },
+      {
+        "en": "Sheetkali"
       },
       {
         "en": "Plavini",
-        "ko": "플라비니 (이름만 언급됨)"
+        "note": "Listed in parentheses in the manual"
       },
       {
-        "en": "Moorchha",
-        "ko": "무르차 (이름만 언급됨)"
+        "en": "Moorcha",
+        "note": "Listed in parentheses in the manual"
       }
     ]
   },
   {
-    "id": "phil.hyp-shuddi-kriyas-6",
-    "subject": "철학",
-    "topic": "하타요가 프라디피카의 슈디 크리야(정화법) 6가지",
+    "id": "phil.hyp-shuddhi-kriyas",
+    "subject": "Philosophy",
+    "topic": "The 6 Shuddhi Kriyas of Hatha Yoga Pradipika",
     "source": "p.216",
     "type": "set",
     "items": [
       {
-        "en": "Neti",
-        "ko": "네티"
+        "en": "Neti"
       },
       {
-        "en": "Dhauti",
-        "ko": "다우티"
+        "en": "Dhauti"
       },
       {
-        "en": "Trataka",
-        "ko": "트라타카"
+        "en": "Trataka"
       },
       {
-        "en": "Kapalbhati",
-        "ko": "카팔바티"
+        "en": "Kapalbhati"
       },
       {
-        "en": "Nauli",
-        "ko": "나울리"
+        "en": "Nauli"
       },
       {
-        "en": "Basti",
-        "ko": "바스티"
+        "en": "Basti"
       }
     ]
   },
   {
-    "id": "phil.hyp-mudras-purpose",
-    "subject": "철학",
-    "topic": "하타요가 프라디피카의 무드라(10개)의 목적",
+    "id": "phil.hyp-mudras-overview",
+    "subject": "Philosophy",
+    "topic": "Purpose of Mudras in Hatha Yoga Pradipika",
     "source": "p.216",
     "type": "fact",
-    "prompt": "하타요가 프라디피카의 무드라(총 10개)는 어떤 목적을 가지며, 그 중 반다(에너지 잠금)는 몇 개인가?",
-    "answer": "프라나가 수슈므나(sushumna)로 들어가도록 돕는 것이 목적이며, 10개 중 4개가 반다(에너지 잠금, bandhas)이다."
+    "prompt": "What is the purpose of the mudras in Hatha Yoga Pradipika, and how many of the 10 are bandhas?",
+    "answer": "Mudras facilitate prana entering sushumna. Of the 10 mudras, 4 are bandhas (energy locks)."
   },
   {
-    "id": "phil.hyp-bandhas-4",
-    "subject": "철학",
-    "topic": "하타요가 프라디피카의 4가지 반다",
+    "id": "phil.hyp-bandhas",
+    "subject": "Philosophy",
+    "topic": "The 4 Bandhas of Hatha Yoga Pradipika",
     "source": "p.216",
     "type": "set",
     "items": [
       {
-        "en": "Moola Bandha",
-        "ko": "물라 반다"
+        "en": "Moola Bandha"
       },
       {
         "en": "Uddiyana Bandha",
-        "ko": "웃디야나 반다"
+        "note": "Manual abbreviates as 'Uddiyana B.'"
       },
       {
         "en": "Jalandhar Bandha",
-        "ko": "잘란다르 반다"
+        "note": "Manual abbreviates as 'Jalandhar B.'"
       },
       {
         "en": "Maha Bandha",
-        "ko": "마하 반다 (앞의 3가지 반다를 모두 동시에 수행하는 것)"
+        "note": "Combines the other three bandhas, practiced all at the same time"
       }
     ]
   },
   {
-    "id": "phil.hyp-meditation-nadanusandhana",
-    "subject": "철학",
-    "topic": "하타요가 프라디피카의 유일한 명상법",
+    "id": "phil.hyp-meditation-technique",
+    "subject": "Philosophy",
+    "topic": "Meditation Technique in Hatha Yoga Pradipika",
     "source": "p.216",
     "type": "fact",
-    "prompt": "하타요가 프라디피카에서 유일하게 설명된 명상법은 무엇이며 어떤 특징을 갖는가?",
-    "answer": "Nadanusandhana. 내면의 소리(inner sounds)에 대한 깊은 명상이며, 200시간 YTT 과정에서는 다루지 않는 내용이다."
+    "prompt": "Which meditation technique is described in Hatha Yoga Pradipika, and what does it involve?",
+    "answer": "Nadanusandhana — the only meditation technique described. It is a deep meditation on the inner sounds (not studied in the 200h YTT)."
   },
   {
-    "id": "phil.mitahara",
-    "subject": "철학",
-    "topic": "미타하라 (적절한 요가 식단)",
+    "id": "phil.mitahara-definition",
+    "subject": "Philosophy",
+    "topic": "Mitahara Definition",
     "source": "p.216",
     "type": "fact",
-    "prompt": "미타하라(Mitahara)의 핵심 원칙과 하타요가 프라디피카의 식단 지침은?",
-    "answer": "단순히 건강식이 아니라 '적당함(MODERATE)'이 핵심: 위를 ½ 음식, ¼ 물, ¼ 비움으로 채움. 당대 문명에는 없던, 시대를 앞선 개념. HYP는 권장 음식과 피해야 할 음식(술, 육류/생선 포함) 목록을 제시하며, 가장 중요한 것은 음식이 영양가 있고(nourishing), 맛있으며(pleasing), 그 사람에게 적합(suitable)해야 한다는 것."
+    "prompt": "What is Mitahara?",
+    "answer": "The moderate yogic diet — not just about healthy eating but about MODERATION (½ food, ¼ water, ¼ empty stomach). It was an advanced concept for its time, since civilisations then had no concept of healthy eating."
+  },
+  {
+    "id": "phil.mitahara-guidance",
+    "subject": "Philosophy",
+    "topic": "Mitahara Food Guidance",
+    "source": "p.216",
+    "type": "fact",
+    "prompt": "What does Hatha Yoga Pradipika's Mitahara guidance say about food choice?",
+    "answer": "It lists recommended foods and foods to avoid (including alcohol and meat/fish). Most importantly, food must be nourishing, pleasing, and suitable for the person."
   },
   {
     "id": "phil.prana-definition",
-    "subject": "철학",
-    "topic": "프라나(Prana)의 정의",
+    "subject": "Philosophy",
+    "topic": "Definition of Prana",
     "source": "p.217",
     "type": "fact",
-    "prompt": "프라나(Prana)란 무엇인가?",
-    "answer": "생명 에너지(Vital Energy), 즉 온몸을 흐르는 생명력(vital force, life force)."
+    "prompt": "What is Prana?",
+    "answer": "Vital Energy (vital force, life force) that flows all over the body. Prana is the source of life and regulates all functions and activities in the body."
   },
   {
-    "id": "phil.prana-source-of-life",
-    "subject": "철학",
-    "topic": "프라나와 신체 기능의 관계",
+    "id": "phil.prana-breath-relationship",
+    "subject": "Philosophy",
+    "topic": "Prana and Breath",
     "source": "p.217",
     "type": "fact",
-    "prompt": "프라나와 신체 기능의 관계는?",
-    "answer": "프라나는 생명의 근원(source of life)이며 몸의 모든 기능과 활동을 조절한다(regulates)."
+    "prompt": "Is Prana limited to the breath?",
+    "answer": "No — breath is the main carrier of vital energy, but prana is not limited to breath."
   },
   {
-    "id": "phil.breath-not-limited",
-    "subject": "철학",
-    "topic": "호흡과 프라나의 관계",
-    "source": "p.217",
-    "type": "fact",
-    "prompt": "호흡(Breath)과 프라나의 관계에 대한 핵심 포인트는?",
-    "answer": "호흡은 생명 에너지의 주된 운반체(main carrier)이지만, 프라나가 호흡에 국한된 것은 아니다(prana is not limited to breath)."
-  },
-  {
-    "id": "phil.prana-prime-sources",
-    "subject": "철학",
-    "topic": "프라나의 3가지 주요 원천",
+    "id": "phil.prana-sources",
+    "subject": "Philosophy",
+    "topic": "The Prime Sources of Prana",
     "source": "p.217",
     "type": "set",
     "items": [
       {
-        "en": "Breath",
-        "ko": "호흡"
+        "en": "Breath"
       },
       {
-        "en": "Sunlight",
-        "ko": "햇빛"
+        "en": "Sunlight"
       },
       {
-        "en": "Food",
-        "ko": "음식"
+        "en": "Food"
       }
     ]
   },
   {
-    "id": "phil.nadis-definition",
-    "subject": "철학",
-    "topic": "나디(Nadis)의 정의",
+    "id": "phil.nadis-overview",
+    "subject": "Philosophy",
+    "topic": "Nadis Overview",
     "source": "p.217",
     "type": "fact",
-    "prompt": "나디(Nadis)란 무엇이며 왜 정화되어야 하는가?",
-    "answer": "몸의 에너지 채널(body's energy channels)이며, 프라나가 자유롭게 흐르기 위해 정화(cleanse)되어야 한다."
+    "prompt": "What are nadis, and how many of them are there?",
+    "answer": "Nadis are the body's energy channels; they need to be cleansed for prana to flow freely. There are 72,000 nadis in total, with 10 major ones, including the 3 most important (Ida, Pingala, Sushumna)."
   },
   {
-    "id": "phil.nadis-count",
-    "subject": "철학",
-    "topic": "나디의 총 개수와 주요 나디 개수",
+    "id": "phil.ida-pingala-definition",
+    "subject": "Philosophy",
+    "topic": "Ida and Pingala",
     "source": "p.217",
     "type": "fact",
-    "prompt": "나디는 총 몇 개이며, 그 중 주요 나디와 가장 중요한 나디는 각각 몇 개인가?",
-    "answer": "총 72,000개의 나디가 있으며, 그 중 10개가 주요 나디(major nadis)이고, 그 중에서도 3개가 가장 중요하다."
+    "prompt": "What are Ida and Pingala, and what do they represent?",
+    "answer": "The most active nadis, representing opposites (left/right, cold/hot)."
   },
   {
-    "id": "phil.ida-pingala-sushumna",
-    "subject": "철학",
-    "topic": "이다, 핑갈라, 수슈므나 3대 나디",
+    "id": "phil.sushumna-definition",
+    "subject": "Philosophy",
+    "topic": "Sushumna",
     "source": "p.217",
-    "type": "table",
-    "columns": [
-      "나디",
-      "설명"
-    ],
-    "rows": [
-      [
-        "Ida (이다)",
-        "가장 활성화된 나디 중 하나로, 왼쪽/차가움(left/cold)을 대표하며 Pingala와 대극을 이룸"
-      ],
-      [
-        "Pingala (핑갈라)",
-        "가장 활성화된 나디 중 하나로, 오른쪽/뜨거움(right/hot)을 대표하며 Ida와 대극을 이룸"
-      ],
-      [
-        "Sushumna (수슈므나)",
-        "중심 통로(central path)이며, 쿤달리니가 상승하려면 반드시 활성화(activated)되어야 함"
-      ]
-    ]
+    "type": "fact",
+    "prompt": "What is Sushumna, and why is it important?",
+    "answer": "The central nadi/path that needs to be activated for kundalini to rise through it."
   },
   {
     "id": "phil.chakras-definition",
-    "subject": "철학",
-    "topic": "차크라(Chakra)의 정의",
+    "subject": "Philosophy",
+    "topic": "Definition of Chakras",
     "source": "p.217",
     "type": "fact",
-    "prompt": "차크라(Chakra)란 무엇인가?",
-    "answer": "나디 안에서 에너지가 원을 그리며 회전하는 막힘(blockages)이며, 풀어줄(unblocking) 필요가 있다."
+    "prompt": "What are chakras, according to the manual?",
+    "answer": "Blockages in the nadis where energy is spinning in a circle, needing to be unblocked."
   },
   {
-    "id": "phil.7-chakras-table",
-    "subject": "철학",
-    "topic": "7개 주요 차크라",
+    "id": "phil.seven-chakras",
+    "subject": "Philosophy",
+    "topic": "The 7 Major Chakras",
     "source": "p.217",
     "type": "table",
     "columns": [
-      "차크라",
-      "원소",
-      "만트라",
-      "꽃잎 수",
-      "YOU +",
-      "키워드"
+      "#",
+      "Chakra",
+      "Element",
+      "Mantra",
+      "Petals",
+      "Associated People (YOU +)",
+      "Key Words"
     ],
     "rows": [
       [
-        "1. Mooladhara (물라다라)",
-        "Earth (흙)",
+        "1",
+        "Mooladhara",
+        "Earth",
         "LAM",
         "4",
-        "Group (그룹)",
-        "Grounding, security, family (안정감, 안전, 가족)"
+        "Group",
+        "Grounding, security, family"
       ],
       [
-        "2. Swadhistana (스와디스타나)",
-        "Water (물)",
+        "2",
+        "Swadhistana",
+        "Water",
         "VAM",
         "6",
-        "1 person (한 사람)",
-        "Emotion, desires, sensuality (감정, 욕망, 관능)"
+        "1 person",
+        "Emotion, desires, sensuality"
       ],
       [
-        "3. Manipura (마니푸라)",
-        "Fire (불)",
+        "3",
+        "Manipura",
+        "Fire",
         "RAM",
         "10",
-        "You (자기 자신)",
-        "Willpower, ego, self-esteem (의지력, 에고, 자존감)"
+        "You",
+        "Willpower, ego, self-esteem"
       ],
       [
-        "4. Anahata (아나하타)",
-        "Air (공기)",
+        "4",
+        "Anahata",
+        "Air",
         "YAM",
         "12",
-        "People you love (사랑하는 사람들)",
-        "Love, compassion, forgiveness (사랑, 연민, 용서)"
+        "People you love",
+        "Love, compassion, forgiveness"
       ],
       [
-        "5. Vishuddi (비슛디)",
-        "Space (공간)",
+        "5",
+        "Vishuddi",
+        "Space",
         "HAM",
         "16",
-        "People you can reach (닿을 수 있는 사람들)",
-        "Communication, teaching (소통, 가르침)"
+        "People you can reach",
+        "Communication, teaching"
       ],
       [
-        "6. Ajna (아즈나)",
-        "미표기",
-        "미표기",
+        "6",
+        "Ajna",
+        "-",
+        "-",
         "2",
-        "The World (세계)",
-        "Intuition, intellect, wisdom (직관, 지성, 지혜)"
+        "The World",
+        "Intuition, intellect, wisdom"
       ],
       [
-        "7. Sahasrara (사하스라라)",
-        "미표기",
-        "미표기",
-        "미표기",
-        "The Universe (우주)",
-        "Spirituality, enlightenment (영성, 깨달음)"
+        "7",
+        "Sahasrara",
+        "-",
+        "-",
+        "-",
+        "The Universe",
+        "Spirituality, enlightenment"
       ]
     ]
   },
   {
-    "id": "phil.kundalini-vs-yoga-vs-awakening",
-    "subject": "철학",
-    "topic": "쿤달리니 vs 쿤달리니 요가 vs 쿤달리니 각성",
+    "id": "phil.kundalini-terms",
+    "subject": "Philosophy",
+    "topic": "Kundalini vs Kundalini Yoga vs Kundalini Awakening",
     "source": "p.217",
     "type": "table",
     "columns": [
-      "용어",
-      "정의"
+      "Term",
+      "Definition"
     ],
     "rows": [
       [
-        "Kundalini (쿤달리니)",
-        "우리 안에 잠재된, 깨워야 할 에너지에 대한 이론 (theory of the dormant energy)"
+        "Kundalini",
+        "The theory of the dormant energy in us that needs to be awakened"
       ],
       [
-        "Kundalini Yoga (쿤달리니 요가)",
-        "이 에너지를 깨우기 위해 행해지는 영적 수련의 범위 (range of spiritual practices)"
+        "Kundalini Yoga",
+        "The range of spiritual practices done to awaken this energy"
       ],
       [
-        "Kundalini Awakening (쿤달리니 각성)",
-        "쿤달리니 에너지가 수슈므나에 들어가 정수리까지 상승하는 것 (enters sushumna & raise to the top)"
+        "Kundalini Awakening",
+        "When Kundalini energy enters sushumna and rises to the top"
       ]
     ]
   },
   {
     "id": "phil.kundalini-awakening-nature",
-    "subject": "철학",
-    "topic": "쿤달리니 각성의 본질과 지속성",
+    "subject": "Philosophy",
+    "topic": "Nature of Kundalini Awakening",
     "source": "p.217",
     "type": "fact",
-    "prompt": "쿤달리니 각성(Kundalini Awakening)의 본질과 그 지속성은?",
-    "answer": "본질적으로 자기실현(self-realisation)을 의미하지만, 비영구적인 상태인 '미니 각성(mini-awakening)'을 의미할 수도 있다."
+    "prompt": "What is Kundalini Awakening essentially, and what alternate, non-permanent form can it take?",
+    "answer": "It is essentially self-realisation, although it can also mean a 'mini-awakening' — a non-permanent state."
   }
 ];

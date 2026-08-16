@@ -6,7 +6,7 @@ SRC = os.path.join(BASE, 'data', 'content-source.json')
 UNITS_OUT = os.path.join(BASE, 'data', 'knowledge-units.js')
 QUESTIONS_OUT = os.path.join(BASE, 'data', 'content-questions.js')
 
-SUBJECTS = {'철학', '명상', '아나토미', '아사나'}
+SUBJECTS = {'Philosophy', 'Meditation', 'Anatomy', 'Asana'}
 UNIT_TYPES = {'ordered-list', 'set', 'table', 'fact', 'pair'}
 QUESTION_TYPES = {'mc', 'ox', 'essay'}
 
@@ -35,8 +35,8 @@ def validate(units, questions):
             if len(items) < 3:
                 errors.append('%s: %s needs >=3 items, has %d' % (u['id'], t, len(items)))
             for item in items:
-                if not isinstance(item, dict) or 'en' not in item or 'ko' not in item:
-                    errors.append('%s: item needs en+ko: %r' % (u['id'], item))
+                if not isinstance(item, dict) or not item.get('en'):
+                    errors.append('%s: item needs en: %r' % (u['id'], item))
         elif t == 'table':
             cols = u.get('columns') or []
             rows = u.get('rows') or []
@@ -54,8 +54,8 @@ def validate(units, questions):
         elif t == 'pair':
             for side in ('left', 'right'):
                 v = u.get(side)
-                if not isinstance(v, dict) or 'en' not in v or 'ko' not in v:
-                    errors.append('%s: %s needs en+ko' % (u['id'], side))
+                if not isinstance(v, dict) or not v.get('en'):
+                    errors.append('%s: %s needs en' % (u['id'], side))
 
     for q in questions:
         for key in ('id', 'subject', 'source', 'type', 'question'):

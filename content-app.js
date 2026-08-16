@@ -1,5 +1,5 @@
 (function () {
-  var SUBJECTS = ['철학', '명상', '아나토미', '아사나'];
+  var SUBJECTS = ['Philosophy', 'Meditation', 'Anatomy', 'Asana'];
 
   var state = {
     units: [],
@@ -70,12 +70,12 @@
     var items = picked.units.concat(picked.questions);
     startBtn.disabled = items.length === 0;
     if (items.length === 0) {
-      masteryEl.textContent = '과목을 하나 이상 선택하세요.';
+      masteryEl.textContent = 'Select at least one subject.';
       return;
     }
     var mastered = Srs.masteredCount(items, state.progress);
-    masteryEl.textContent = '학습 항목 ' + items.length + '개 중 ' + mastered + '개 익힘 ' +
-      '(연속 ' + Srs.RECALL_AT_STREAK + '회 정답 기준)';
+    masteryEl.textContent = mastered + ' of ' + items.length + ' learned ' +
+      '(' + Srs.RECALL_AT_STREAK + ' correct in a row)';
   }
 
   function startQuiz() {
@@ -118,9 +118,9 @@
 
   function renderQuestion(q, streak) {
     var mastered = Srs.masteredCount(state.pool, state.progress);
-    progressEl.textContent = q.subject + ' · ' + state.pool.length + '개 중 ' + mastered + '개 익힘';
-    labelEl.textContent = (q.selfCheck ? '떠올려서 답하기' : '고르기') +
-      (streak > 0 ? ' · 연속 ' + streak + '회 정답' : '');
+    progressEl.textContent = q.subject + ' — ' + mastered + ' of ' + state.pool.length + ' learned';
+    labelEl.textContent = (q.selfCheck ? 'Recall from memory' : 'Choose one') +
+      (streak > 0 ? '  ·  ' + streak + ' in a row' : '');
     promptEl.textContent = q.prompt;
 
     if (q.selfCheck) {
@@ -148,7 +148,7 @@
         b.classList.add('incorrect');
       }
     });
-    finish(choice.isCorrect, choice.isCorrect ? '정답!' : '오답');
+    finish(choice.isCorrect, choice.isCorrect ? 'Correct' : 'Incorrect');
   }
 
   function showModelAnswer() {
@@ -172,9 +172,9 @@
 
     var parts = [message];
     if (state.current.explanation) parts.push(state.current.explanation);
-    if (state.current.source) parts.push('출처: ' + state.current.source);
+    if (state.current.source) parts.push('Source: ' + state.current.source);
     var streak = Srs.stateFor(state.progress, state.current.itemId).streak;
-    parts.push(isCorrect ? '연속 ' + streak + '회 정답' : '연속 기록 초기화');
+    parts.push(isCorrect ? streak + ' in a row' : 'Streak reset');
     feedbackEl.textContent = parts.join(' / ');
     feedbackEl.hidden = false;
     nextBtn.hidden = false;
@@ -196,13 +196,13 @@
   gotItBtn.addEventListener('click', function () {
     if (state.answered) return;
     state.answered = true;
-    finish(true, '스스로 맞혔다고 표시함');
+    finish(true, 'Marked as correct');
   });
 
   missedBtn.addEventListener('click', function () {
     if (state.answered) return;
     state.answered = true;
-    finish(false, '스스로 놓쳤다고 표시함');
+    finish(false, 'Marked as missed');
   });
 
   nextBtn.addEventListener('click', nextQuestion);

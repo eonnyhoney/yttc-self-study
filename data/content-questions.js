@@ -1,296 +1,290 @@
 window.CONTENT_QUESTIONS = [
   {
     "id": "anat.essay.skeletal",
-    "subject": "아나토미",
-    "source": "p.94-97",
+    "subject": "Anatomy",
+    "source": "p.94-95",
     "type": "essay",
-    "question": "골격계(skeletal system)에 대해 아는 대로 서술하시오. (반페이지 분량)",
-    "modelAnswer": "골격계는 인체의 뼈대(frame)를 형성하고, 내부 장기를 보호하며, 외부 움직임과 자세를 담당하는 시스템임. 성인의 뼈는 총 206개로 구성되며, 뼈는 칼슘(체내 칼슘의 99%)과 인산염(약 80%)을 저장했다가 필요 시 혈류로 방출해 신경·근육 등 다른 시스템의 기능을 돕는 역할도 함. 골격계는 뼈 외에도 연골, 인대, 관절, 골수를 포함하며, 골수는 뼈 안쪽 공간에서 혈액세포를 생성함. 근육과 뼈를 연결하는 건(tendon)은 비탄력적이고, 뼈와 뼈를 연결하는 인대(ligament)는 탄력적임.\n\n관절은 두 뼈 사이의 연결부로, 활막관절(synovial joint)은 활막(synovial membrane)과 활액(synovial fluid)이 채워진 활액낭(synovial cavity)으로 구성되며, 연골 덕분에 뼈끼리 직접 마찰하지 않음. 관절의 기본 움직임은 굴곡·신전·내전·외전·회전 5가지이며, 관절의 형태는 구상관절(고관절), 중쇠관절(경추 1-2번), 안장관절(엄지), 경첩관절(무릎), 타원관절(손목), 평면관절(발) 등 6가지로 나뉨.\n\n척추는 총 33개의 척추뼈로 구성되며 경추 7개, 흉추 12개, 요추 5개, 천추 5개(고정), 미추 4개(고정)로 이루어짐. 나이가 들면서 활액 분비가 줄어 골관절염(osteoarthritis)이 생기거나 뼈 밀도가 낮아지는 골다공증(osteoporosis)이 발생할 수 있는 반면, 뼈는 골가소성(osteoplasticity)을 통해 재생될 수 있음.\n\n요가에서 아사나는 모든 관절의 회전을 사용해 골격계 전체를 활성화하고, 자세 개선과 골밀도 증가(골가소성 향상)에 도움을 줌. 아사나 간 전환은 관절 윤활을 돕고 유연성을 유지시켜 부상 위험을 낮춤.",
+    "question": "Describe the skeletal system. (about half a page)",
+    "modelAnswer": "The skeletal system's main function is to make the body's frame, protect vital organs, and enable external movement and posture. It is composed of 206 bones in the adult body, along with cartilage, ligaments, joints, and bone marrow.\n\nBones are living tissue that store minerals, holding about 99% of the body's calcium and roughly 80% of its phosphate, releasing them into the bloodstream as needed under hormonal regulation. Bone marrow, found inside bone cavities, produces blood cells. Bones connect to muscles through tendons (which are not flexible) and to each other through ligaments (which are flexible); cartilage is a strong, flexible connective tissue that cushions joints and absorbs shock.\n\nWhere two bones meet, they form a joint. In a synovial joint, a synovial cavity filled with synovial fluid separates the bones so they do not touch directly. Joints allow five basic movements: flexion, extension, abduction, adduction, and rotation, and are classified into six structural types (ball-and-socket, pivot, saddle, hinge, ellipsoid/condyloid, and plane), each permitting a different range of motion.\n\nThe spine itself contains 33 vertebrae arranged in five regions from top to bottom: 7 cervical, 12 thoracic, 5 lumbar, 5 sacral (immovable), and 4 coccygeal (immovable), with discs cushioning the spaces between the movable vertebrae.\n\nBone health can deteriorate with age or disuse: osteoarthritis occurs when worn cartilage lets bones rub together, and osteoporosis is a loss of bone mass and structural strength. Osteoplasticity, however, is the bone's ability to regenerate new bone cells, and this is one reason weight-bearing asana practice, which engages every bone and joint type in the body, can help improve posture, increase bone density, and even reverse some bone loss.",
     "keyPoints": [
-      "성인 뼈 206개, 기능(체형 유지·장기 보호·움직임)",
-      "뼈는 칼슘·인산염 저장고 역할",
-      "골격계 구성요소: 뼈, 연골, 인대, 관절, 골수",
-      "건(비탄력, 근육-뼈) vs 인대(탄력, 뼈-뼈) 구분",
-      "활막관절 구조(활막, 활액)",
-      "관절 5대 기본 움직임 (굴곡/신전/내전/외전/회전)",
-      "관절 6종류와 대표 부위",
-      "척추 33개 (경추7·흉추12·요추5·천추5·미추4)",
-      "골관절염/골다공증/골가소성 개념",
-      "요가와 골격계의 관계 (아사나가 골밀도·관절 가동성에 미치는 영향)"
+      "206 bones; functions are frame, protection, movement/posture",
+      "Bones store calcium (99%) and phosphate (~80%); marrow produces blood cells",
+      "Tendon (muscle-bone, not flexible) vs ligament (bone-bone, flexible) vs cartilage (cushions joints)",
+      "Synovial joint = synovial cavity + synovial fluid, bones don't touch",
+      "5 basic joint movements and 6 joint types",
+      "33 vertebrae in 5 regions (7 cervical, 12 thoracic, 5 lumbar, 5 sacral, 4 coccyx)",
+      "Osteoarthritis vs osteoporosis vs osteoplasticity",
+      "Yoga: asana improves osteoplasticity, posture, bone density"
     ]
   },
   {
     "id": "anat.essay.muscular",
-    "subject": "아나토미",
-    "source": "p.98-103",
+    "subject": "Anatomy",
+    "source": "p.98-99",
     "type": "essay",
-    "question": "근육계(muscular system)에 대해 아는 대로 서술하시오. (반페이지 분량)",
-    "modelAnswer": "근육계는 자세 유지와 외부 움직임을 돕고, 내부 움직임(소화·배뇨 등)을 조절하며, 당(글리코겐)을 저장하는 기능을 함. 근육은 골격근(뼈에 부착된 수의근, 소뇌가 조율), 평활근(불수의근, 소화·호흡 등 내장기관), 심근(심장벽을 구성)의 3가지로 나뉨. 골격근은 근섬유 다발(bulk)과 비탄력적 건(tendon)으로 구성되며, 근섬유는 근원섬유(myofibril)로, 근원섬유는 근절(sarcomere)이 이어져 이루어짐. 근절이 서로 가까워지면 수축, 멀어지면 이완임.\n\n하나의 움직임은 수축하는 주동근(agonist)과 늘어나는 길항근(antagonist)의 짝으로 일어남. 수축의 종류는 근육 길이가 줄며 움직임이 일어나는 등장성 수축(isotonic, 예: 짐 운동)과, 길이는 그대로인 채 근육이 단단해지는 등척성 수축(isometric, 예: 하타 요가의 아사나 유지)으로 나뉨.\n\n상체의 5대 근육군은 복근(4개), 대·소흉근, 삼각근, 승모근, 광배근이며, 하체의 5대 근육군은 둔근(3개, 대둔근은 인체 최대 근육), 내전근(5개), 대퇴사두근(4개), 햄스트링(3개), 종아리근(2개)임. 그 외 등의 능형근·척추기립근, 복부의 복직근·외/내복사근·복횡근, 엉덩이의 장요근 등이 주요 근육으로 꼽힘.\n\n요가에서 아사나 유지는 대표적인 등척성 운동으로, 근육에 산소를 공급하고 근력을 단단하게 강화함. 스트레칭은 20~30초 유지가 가장 효과적이며, 빈야사와 같은 동적 요가는 등장성 움직임으로 근긴장도와 근육량 향상에 도움을 줌.",
+    "question": "Describe the muscular system. (about half a page)",
+    "modelAnswer": "The muscular system helps the body adopt postures, produce external movement, store sugar, and generate internal movement such as digestion. There are three types of muscle: skeletal muscle (640 muscles, voluntary, attached to bone and coordinated by the cerebellum), smooth muscle (involuntary, found in internal organs such as the digestive and respiratory tracts), and cardiac muscle (involuntary, forming the wall of the heart).\n\nA skeletal muscle is made of a fleshy bulk plus a non-elastic tendon that attaches it to bone. The bulk is built from muscle fibers, which are made of myofibrils bundled into fascicles; myofibrils in turn are made of sarcomeres, the units that shorten when a muscle contracts and lengthen when it stretches. Skeletal muscle fibers come in three types suited to different tasks: Type I (slow oxidative) fibers for endurance, Type IIa (fast oxidative-glycolytic) fibers for power and speed, and Type IIx (fast glycolytic) fibers for short bursts of explosive power.\n\nEvery movement pairs one agonist (the muscle that contracts) with one antagonist (the muscle that stretches). Muscles can be stretched gently and slowly, as in Hatha yoga, or jerkily and quickly, as when catching a ball. Contraction itself is either isotonic, where the muscle shortens and blood supply to it is reduced (as in weight training), or isometric, where the muscle length stays the same, the muscle hardens, and blood supply is maintained, as when holding a yoga asana.\n\nMajor muscle groups are commonly grouped into the 'big 5' of the upper body (abdominals, pectorals, deltoids, trapezius, and latissimus dorsi) and the 'big 5' of the lower body (glutes, adductors, quadriceps, hamstrings, and calves). Holding an asana combines gentle stretching with isometric contraction, bringing oxygen to the muscle while hardening it; a 20-30 second hold is considered most effective, while dynamic styles such as Ashtanga or Vinyasa are more isotonic and build muscle tone and mass through continuous movement.",
     "keyPoints": [
-      "근육계 기능(자세·움직임·당 저장)",
-      "근육 3종류(골격근/평활근/심근) 특징",
-      "골격근 구조: 근섬유-근원섬유-근절",
-      "주동근(agonist) vs 길항근(antagonist)",
-      "등장성(isotonic) vs 등척성(isometric) 수축",
-      "상체 5대 근육군, 하체 5대 근육군 이름",
-      "대둔근 = 인체 최대 근육",
-      "주요 부위별 근육 예시(등, 복부, 팔, 다리)",
-      "요가와의 연관(아사나=등척성, 빈야사=등장성)"
+      "3 muscle types: skeletal (640, voluntary), smooth (involuntary), cardiac (involuntary)",
+      "Muscle structure: fiber > myofibril > sarcomere",
+      "3 fiber types: Type I (endurance), Type IIa (power/speed), Type IIx (explosive power)",
+      "Agonist (contracts) vs antagonist (stretches)",
+      "Isotonic (length reduced, gym) vs isometric (length same, holding asana) contraction",
+      "Big 5 upper body groups and big 5 lower body groups",
+      "Yoga: holding asana = isometric, dynamic styles = isotonic"
     ]
   },
   {
     "id": "anat.essay.digestive",
-    "subject": "아나토미",
-    "source": "p.82-85",
+    "subject": "Anatomy",
+    "source": "p.82-84",
     "type": "essay",
-    "question": "소화계(digestive system)에 대해 아는 대로 서술하시오. (반페이지 분량)",
-    "modelAnswer": "소화계의 핵심 기능은 음식물을 소화하고 대변을 배출하는 것임. 음식은 입-인두-식도-위-소장-대장-직장-항문의 경로를 거치며, 소화는 6가지 기본 영양소(단백질, 탄수화물, 지방, 물, 미네랄, 비타민)를 몸이 흡수 가능한 형태로 전환하는 과정임. 단백질은 아미노산으로(위와 소장에서 절반씩), 탄수화물은 단당류로(입에서 시작), 지방은 지방산·글리세롤로(소장에서) 분해되며, 물·미네랄·비타민은 별도 전환 없이 흡수됨.\n\n입은 씹기와 침(아밀라아제 포함)으로 탄수화물 소화를 시작하고, 위는 산과 효소(프로테아제)로 단백질을 분해하며, 소장은 탄수화물·단백질·지방을 모두 소화하고 영양소를 혈액으로 흡수하는 주요 장소임. 대장은 물과 미네랄을 흡수하고 남은 찌꺼기를 압축, 유익균을 보유함. 부속기관인 간(담즙 생성), 담낭(담즙 저장), 췌장(효소·중탄산염 분비)은 음식이 직접 지나가지 않지만 소화를 돕는 분비선을 제공함.\n\n동화작용(assimilation)은 흡수된 영양소를 세포 안에서 에너지·조직·효소로 전환하는 과정이며, 흡수(absorption)는 소장 벽에서 영양소가 혈류로 들어가는 과정임. 전체 소화에는 간단한 간식은 약 2시간, 일반 식사는 6시간, 과식은 8시간 정도 소요됨(위 약 3시간, 장 약 4시간).\n\n요가에서 전굴 아사나는 복부를 압박해 내장 기관의 수축·이완을 자극하고, 비틀기 아사나는 분비선 활동을 촉진하며, 후굴은 천골 신경절 혈류를 개선함. 다우티·나울리 같은 정화법(kriya)은 소화기관을 직접 자극해 소화와 변비 개선에 도움을 줌.",
+    "question": "Describe the digestive system. (about half a page)",
+    "modelAnswer": "The digestive system's main function is the digestion of food and the excretion of fecal matter. Food passes through the system along a fixed pathway: mouth, pharynx, esophagus, stomach, small intestine, large intestine, rectum, and anus. Full digestion takes roughly 2 hours for a small snack up to 8 hours for a heavy meal, averaging about 3 hours in the stomach and 4 hours in the intestines, with waste exiting through the rectum 24 to 48 hours after eating.\n\nSix basic food types are processed: protein is broken down into amino acids partly in the stomach and partly in the small intestine; carbohydrate is broken down into simple sugars starting in the mouth; fat is broken down into fatty acids and glycerol in the small intestine; and water, minerals, and vitamins require no chemical conversion at all. Fibre is not digested and passes straight to the colon to help form stools.\n\nAlong the way, glands secrete 6 to 8 liters of digestive juices daily: salivary glands in the mouth (containing amylase), gastric juice in the stomach (containing protease), and intestinal juice in the small and large intestine. Accessory organs that do not carry food themselves also contribute: the liver produces bile (stored in the gallbladder) to break down fats, and the pancreas releases enzymes and bicarbonate to neutralize stomach acid.\n\nAfter digestion, nutrients are assimilated, meaning the body uses absorbed glucose, amino acids, fats, minerals, and vitamins for energy, tissue building, and hormone or enzyme production; absorption happens when nutrients cross from the small intestine lining into the bloodstream. In yoga, forward bends compress and stimulate the abdominal organs, twists activate gland secretion, back bends improve blood supply to the sacral ganglia, and practices like dhauti and nauli directly cleanse and massage the digestive organs.",
     "keyPoints": [
-      "소화계 주기능(소화+배변)",
-      "소화 경로 8단계(입→항문)",
-      "6대 영양소와 전환 형태(단백질→아미노산 등)",
-      "각 기관의 역할(입/위/소장/대장)",
-      "부속기관(간·담낭·췌장)의 역할",
-      "동화(assimilation) vs 흡수(absorption) 구분",
-      "전체 소화 소요시간",
-      "요가 아사나·크리야가 소화계에 미치는 영향"
+      "Function: digestion of food + excretion of fecal matter",
+      "8-step pathway: mouth to anus",
+      "6 basic food types and their conversion (protein/carb/fat convert; water/minerals/vitamins do not)",
+      "Digestive juices/glands and where they act",
+      "Accessory organs: liver (bile), gallbladder (stores bile), pancreas (enzymes, bicarbonate)",
+      "Assimilation vs absorption",
+      "Yoga: forward bend, twist, back bend, dhauti, nauli"
     ]
   },
   {
     "id": "anat.essay.respiratory",
-    "subject": "아나토미",
-    "source": "p.86-89",
+    "subject": "Anatomy",
+    "source": "p.86-87",
     "type": "essay",
-    "question": "호흡계(respiratory system)에 대해 아는 대로 서술하시오. (반페이지 분량)",
-    "modelAnswer": "호흡계의 주요 기능은 산소를 몸에 공급하고 이산화탄소를 배출하며 체온을 조절하는 것임. 공기는 코-인두-후두-기관-기관지-기관지 나무-폐포의 경로를 지나며, 기관(trachea)은 두 개의 주기관지로 갈라져 각 폐로 들어가고, 다시 2차·3차 기관지로 세분화되어 세기관지(bronchiole)를 형성함. 폐포(alveoli)는 미세한 공기주머니로, 흡기 시 산소를 받아들이고 호기 시 이산화탄소를 배출하며, 이 가스교환 과정을 확산(diffusion)이라 함.\n\n횡격막은 우산 모양의 근육으로 흉골, 하부 늑골, 요추에 부착되어 있으며, 요가식 깊은 호흡 시 일반 호흡보다 최대 3배 더 크게 움직일 수 있음. 부비동(paranasal sinus)은 두개골 안의 4쌍의 공기주머니로 공기를 가습하고 먼지를 걸러내며 두개골 무게를 가볍게 함.\n\n폐활량과 관련해, 1회 호흡량(tidal volume)은 약 500ml이며, 잔기량 1200ml, 예비호기량 1200ml, 예비흡기량 3000ml로 총 폐용량은 약 6000ml(6리터)임. 즉 깊게 들이쉬면 평상시보다 최대 6배 더 많은 공기를 마실 수 있음. 한 번의 호흡 주기는 약 5초로, 1분에 약 12회, 하루 약 22,000회 호흡함.\n\n요가에서 호흡계는 주로 프라나야마로 활성화되며, 후굴·전굴·측굴 아사나는 흉곽과 근육의 탄력을 높여 흉곽 확장을 도움. 네티는 코 점막을 청결히 하고, 바만 다우티는 미주신경을 자극해 점액 배출을 촉진하며, 카팔바티는 폐 속 잔기·예비 공기를 배출·환기시키고, 웆자이는 늑골 호흡을 늘려 상부 폐의 잠재 용량을 사용하게 함.",
+    "question": "Describe the respiratory system. (about half a page)",
+    "modelAnswer": "The respiratory system's main function is to provide oxygen to the body, remove carbon dioxide, and help regulate body temperature. Air, which is about 80% nitrogen and 20% oxygen, travels along a fixed pathway: nose, pharynx, larynx, trachea, bronchi, bronchial tree, and finally the alveoli, tiny air sacs where gas exchange with the blood takes place through diffusion. One breathing cycle takes about 5 seconds, giving roughly 12 breaths a minute and over 22,000 breaths a day.\n\nThe trachea splits into two main bronchi, which branch further into secondary and tertiary bronchi and then into smaller bronchioles, together forming the bronchial tree. The diaphragm, an umbrella-shaped muscle attached to the sternum, lower ribs, and lumbar spine, drives inhalation and exhalation and can move three times further during deep yogic breathing than during normal breathing. The paranasal sinuses, four pairs of air-filled cavities in the skull, humidify air, trap germs and dust, help regulate temperature, and lighten the skull.\n\nLung capacity is measured in several volumes: a normal (tidal) breath moves about 500 ml of air, while the total lung capacity of an adult male averages 6,000 ml. Beyond a normal breath, the inspiratory reserve volume of about 3,000 ml can still be inhaled, meaning a deep breath can move up to six times as much air as a normal one.\n\nYoga activates the respiratory system mainly through pranayama, but also through asana and cleansing kriyas. Backward, forward, and side-bending asana broaden the chest by strengthening the bones and muscles of the rib cage; neti and vaman dhauti cleanse the nasal passages and airway; kapalbhati clears reserved residual air; and techniques like ujjayi expand the lungs' elastic tissue and train the respiratory centers to work in a slower, deeper, healthier rhythm.",
     "keyPoints": [
-      "호흡계 기능(산소공급/이산화탄소 배출/체온조절)",
-      "호흡 경로(코→폐포)",
-      "폐포에서의 확산(diffusion) 개념",
-      "횡격막의 부착 위치와 요가호흡 시 변화",
-      "부비동 4쌍과 기능",
-      "폐활량 구성(1회호흡량/잔기량/예비호기량/예비흡기량/총폐용량)",
-      "호흡주기(1회 약 5초, 분당 12회)",
-      "프라나야마 및 각 크리야(네티/바만다우티/카팔바티/웆자이)의 효과"
+      "Function: O2 to body, remove CO2, regulate temperature",
+      "7-step airway pathway: nose to alveoli",
+      "Alveoli and diffusion (gas exchange)",
+      "Diaphragm structure and attachment",
+      "Paranasal sinuses (4 pairs)",
+      "Lung volumes: tidal 500ml, total capacity 6,000ml",
+      "Yoga: pranayama, neti, vaman dhauti, kapalbhati, ujjayi"
     ]
   },
   {
     "id": "anat.essay.circulatory",
-    "subject": "아나토미",
-    "source": "p.90-93",
+    "subject": "Anatomy",
+    "source": "p.90-91",
     "type": "essay",
-    "question": "순환계(circulatory system)에 대해 아는 대로 서술하시오. (반페이지 분량)",
-    "modelAnswer": "순환계는 세포에 영양소·산소·호르몬을 운반하고 세포로부터 노폐물과 이산화탄소를 제거하는 시스템으로, 심장·혈관·혈액으로 구성된 심혈관계와 면역을 담당하는 림프계를 포함함. 성인의 혈액량은 약 5리터이며, 1회 심박출량은 약 70ml, 분당 약 70회 박동으로 1분마다 전체 혈액이 순환함. 혈액은 혈장(55%, 물·호르몬·영양소·효소·노폐물)과 혈구(45%, 혈소판·적혈구·백혈구)로 구성되며, 적혈구는 산소를 운반하고 백혈구는 면역을 담당함.\n\n심장은 상부 2개의 심방(atrium)과 하부 2개의 심실(ventricle)로 이루어진 4개의 독립된 챔버를 가진 근육 구조로, 스스로 전기 자극을 생성함. 심장박동(심장주기)은 수축기(systole)와 이완기(diastole)로 구성되며, 부교감신경계의 조절을 받음. 체순환(systemic circulation)은 좌심실에서 산소화된 혈액이 동맥을 통해 전신 세포로 가고, 세포에서 정맥을 통해 우심방으로 돌아오는 흐름이며, 폐순환(pulmonary circulation)은 우심실에서 폐동맥을 통해 폐로, 폐에서 폐정맥을 통해 좌심방으로 돌아오는 흐름임.\n\n림프계는 정맥과 나란히 흐르며 혈장에서 새어나온 림프액(노폐물)을 림프관이 모아 림프절에서 걸러낸 뒤 쇄골 부근의 정맥으로 되돌려 보내는 면역 시스템임. 말초저항(peripheral resistance)은 동맥의 탄력성·직경, 혈액의 점도에 의해 결정되며, 저항이 커지면 고혈압(hypertension)으로 이어질 수 있음.\n\n요가에서 전굴은 복부·골반 혈류를, 후굴은 척추 혈류를, 역자세는 뇌·안면 혈류를 개선하며, 명상과 프라나야마는 부교감신경을 우세하게 만들어 심박을 안정시키고 심근의 효율을 높임.",
+    "question": "Describe the circulatory system. (about half a page)",
+    "modelAnswer": "The circulatory system's main function is to transport nutrients, oxygen, and hormones to cells and to carry waste and carbon dioxide away from them. It includes the cardiovascular system (heart, blood, blood vessels) and the lymphatic system, which drains lymph fluid for immune defense. The adult body holds about 5 liters of blood, made up of plasma (55%, mostly water carrying hormones, nutrients, enzymes, and waste) and blood cells (45%: platelets for clotting, red blood cells that carry oxygen, and white blood cells that support immunity).\n\nThe heart has four independent chambers: two upper atria and two lower ventricles, with no mixing of blood between them. Systemic circulation moves oxygenated blood from the left ventricle through arteries to the body's cells, and returns de-oxygenated blood from the cells through veins into the right atrium. Pulmonary circulation moves de-oxygenated blood from the right ventricle through the pulmonary artery to the lungs, and returns oxygenated blood through the pulmonary veins into the left atrium. Each heartbeat consists of a systole (contraction) and a diastole (dilation) of each chamber, and the heart generates its own electrical impulses, controlled by the parasympathetic system.\n\nThe lymphatic system runs parallel to the veins; lymph fluid, which leaks from blood plasma, is collected by lymphatic capillaries, filtered through lymph nodes, and returned to the bloodstream near the collarbones. Blood pressure is the force needed to overcome peripheral resistance, which is created by artery elasticity, artery diameter, and blood viscosity; too much resistance leads to hypertension.\n\nYoga supports the circulatory system mainly through asana. Forward bends improve circulation to the abdominal and pelvic organs, back bends improve circulation along the spine, and inverted poses direct blood flow toward the head, neck, and brain. Pranayama and meditation calm the mind and sustain parasympathetic dominance, which restores the heart's resting rhythm and lowers overall metabolic strain on the system.",
     "keyPoints": [
-      "순환계 기능(영양소/산소/호르몬 운반, 노폐물 제거)",
-      "심혈관계+림프계 구성",
-      "혈액량(5L), 혈장(55%) vs 혈구(45%) 구성",
-      "심장 4챔버(심방/심실), 수축기/이완기",
-      "체순환 vs 폐순환 경로",
-      "림프계 역할과 흐름",
-      "말초저항과 고혈압의 관계",
-      "요가(아사나/프라나야마/명상)가 순환계에 미치는 영향"
+      "Function: transport nutrients/O2/hormones to cells, waste/CO2 away",
+      "5 liters of blood; plasma (55%) vs blood cells (45%: platelets/RBC/WBC)",
+      "4 independent heart chambers (2 atria, 2 ventricles)",
+      "Systemic circulation vs pulmonary circulation",
+      "Systole (contraction) and diastole (dilation)",
+      "Lymphatic system (lymph, lymph nodes)",
+      "Peripheral resistance and blood pressure/hypertension",
+      "Yoga: forward bend, back bend, inverted pose, pranayama/meditation"
     ]
   },
   {
     "id": "anat.essay.nervous",
-    "subject": "아나토미",
-    "source": "p.106-109",
+    "subject": "Anatomy",
+    "source": "p.106-108",
     "type": "essay",
-    "question": "신경계(nervous system)에 대해 아는 대로 서술하시오. (반페이지 분량)",
-    "modelAnswer": "신경계는 감각·지각·인지·정서 반응을 담당하며 다른 모든 신체 시스템의 기능을 조절함. 크게 뇌와 척수로 구성된 중추신경계(CNS)와, 몸 전체로 뻗어나가는 신경으로 구성된 말초신경계(PNS)로 나뉘며, CNS가 정보를 처리하면 PNS가 신호를 전달함. 신경계의 기본 단위는 뉴런(신경세포)으로, 뉴런 간 접합부는 시냅스, 신호를 전달하는 부분은 축삭(axon)이라 함. 신경교세포(glia)는 신경세포를 보호하며, 뇌는 회백질(신경세포체, 인지·운동 담당, 40%)과 백질(축삭 다발, 정보 처리를 도움, 60%)로 구성됨.\n\n뇌는 크게 대뇌(피질, 지능·인지·학습), 소뇌(균형·협응·근육조절·언어·기억), 뇌간(호흡·심박·체온, 중뇌 포함)으로 나뉨. 대뇌는 전두엽(사고·언어·기억·움직임), 후두엽(시각), 측두엽(청각·학습·감정), 두정엽(언어·촉각)의 4개 엽으로 구성됨. 전두엽(이성)은 시상하부·편도체와 대화하며, 편도체(amygdala)는 고통·공포·감정을 담당하고 변연계(limbic system, 편도체+중격핵 등)는 본능·기분·동기를 조절함.\n\n말초신경계는 자율신경계(ANS, 불수의)와 체성신경계(SNS, 수의)로 나뉘며, ANS는 다시 교감신경(위험·투쟁-도피 시 활성화, 대사 증가)과 부교감신경(휴식·소화, 명상·프라나야마 시 활성화, 대사 감소)으로 나뉨. 뇌 제어는 지적(전두엽, 제어 가능) - 정서적(변연계, 때로 제어 가능) - 자율적(시상하부, 제어 불가) 3단계로 나눌 수 있음.\n\n요가는 야마·니야마로 전두엽-변연계 신경 경로를 강화하고, 아사나는 대뇌-소뇌 경로를 개선해 운동 협응을 돕고, 프라나야마는 자율신경계를 안정시켜 부교감신경 우위를 유도하며, 명상은 전전두피질(주의 영역)을 강화하고 각성 영역(뇌교·소뇌)의 활동을 낮춰 뇌 가소성을 향상시킴.",
+    "question": "Describe the nervous system. (about half a page)",
+    "modelAnswer": "The nervous system controls sensation, perception, cognition, and emotional response, and most importantly, it controls the function of every other body system. It is divided into the central nervous system (CNS), made of the brain and spinal cord, which processes information, and the peripheral nervous system (PNS), the nerves that transmit signals between the CNS and the rest of the body.\n\nThe basic unit of the nervous system is the neuron, which communicates with other neurons across a junction called a synapse; neuroglia (glia cells) protect and support neurons. Grey matter, made of nerve cell bodies, and white matter, made of bundled axons, together process and transmit information. The brain has three main parts: the cerebrum (cortex), responsible for intellect, cognition, and learning; the cerebellum, responsible for balance, coordination, and muscle control; and the brain stem, which regulates automatic functions like breathing and heart rate. The cerebrum itself is divided into four lobes: frontal (thinking, speaking, movement), occipital (vision), temporal (hearing, learning, feeling), and parietal (language, touch). The limbic system, the brain's emotional center, is made up of structures such as the amygdala (fear/pain) and septal nuclei (pleasure), and works closely with the hypothalamus, which governs automatic functions like body temperature, hunger, and sleep.\n\nThe peripheral nervous system splits into the somatic nervous system, which controls voluntary movement and sensation, and the autonomic nervous system (ANS), which controls involuntary functions and glands. The ANS itself splits into the sympathetic branch (the 'fight and flight' response, triggered by stress, that raises the metabolic rate) and the parasympathetic branch (the 'rest and digest' response, triggered by relaxation, that lowers the metabolic rate), both controlled by the hypothalamus.\n\nYoga practices work directly on the nervous system: asana improve motor coordination through the cortico-cerebellar pathway, pranayama calms the nervous system and strengthens parasympathetic dominance, and meditation builds brain plasticity by reinforcing attentional areas of the prefrontal cortex while quieting arousal centers, helping practitioners shift from chronic sympathetic activation into a restful, parasympathetic-dominant state.",
     "keyPoints": [
-      "신경계 기능 및 CNS/PNS 구분",
-      "뉴런 구조(시냅스, 축삭), 회백질/백질",
-      "뇌의 3대 구조(대뇌/소뇌/뇌간)와 4개 엽",
-      "편도체·변연계의 역할",
-      "ANS = 교감/부교감 신경, 특징 비교",
-      "뇌 제어 3단계(지적/정서적/자율적)",
-      "요가(야마니야마/아사나/프라나야마/명상)의 신경계 작용"
+      "CNS (brain + spinal cord) vs PNS (nerves)",
+      "Neuron, synapse, neuroglia; grey matter vs white matter",
+      "3 main brain parts: cerebrum, cerebellum, brain stem",
+      "4 lobes of the cerebrum: frontal, occipital, temporal, parietal",
+      "Limbic system (amygdala, septal nuclei) and hypothalamus",
+      "ANS: sympathetic (fight/flight) vs parasympathetic (rest/digest)",
+      "Yoga: asana (coordination), pranayama (calms ANS), meditation (brain plasticity)"
     ]
   },
   {
-    "id": "anat.mc.glycemic-index",
-    "subject": "아나토미",
-    "source": "p.82",
+    "id": "anat.mc.urinary-organ",
+    "subject": "Anatomy",
+    "source": "p.81",
     "type": "mc",
-    "question": "혈당지수(Glycemic Index)에 대한 설명으로 옳은 것은?",
+    "question": "Which of the following organs belongs to the urinary system?",
     "choices": [
-      "혈당지수가 높을수록 췌장이 분비하는 인슐린 양이 적어진다",
-      "혈당지수는 음식이 혈당을 얼마나 빠르게 올리는지를 1~100 척도로 나타내며, 정제 탄수화물은 60 이상으로 높은 편이다",
-      "혈당지수 30 미만 음식은 정제 탄수화물이 대표적이다",
-      "혈당지수는 소화계가 아닌 내분비계에서만 사용하는 개념이다"
+      "Kidney",
+      "Pancreas",
+      "Larynx",
+      "Femur"
     ],
-    "answerIndex": 1,
-    "explanation": "혈당지수는 음식이 혈당을 얼마나 빨리 올리는지 1~100 척도로 나타낸 것으로, 채소 등은 30 미만(낮음), 정제 탄수화물은 60 이상(높음)이며 수치가 높을수록 췌장의 인슐린 분비 부담이 커짐."
+    "answerIndex": 0,
+    "explanation": "The urinary system's organs are the kidney, bladder, ureter, and urethra; the others belong to the endocrine, respiratory, and skeletal systems."
   },
   {
-    "id": "anat.mc.sinuses",
-    "subject": "아나토미",
-    "source": "p.86",
-    "type": "mc",
-    "question": "부비동(paranasal sinus)에 대한 설명으로 옳은 것은?",
-    "choices": [
-      "두개골 안에 3쌍 존재하며 청각을 담당한다",
-      "두개골 안에 4쌍의 공기주머니로, 점액을 분비해 공기를 가습하고 먼지를 거르며 두개골 무게를 가볍게 한다",
-      "폐 안에 위치하며 산소와 이산화탄소를 교환한다",
-      "기관지 나무의 말단 구조로 가스교환을 담당한다"
-    ],
-    "answerIndex": 1,
-    "explanation": "부비동은 두개골 안에 있는 4쌍의 공기주머니로, 공기를 가습하고 먼지·세균을 거르며 두개골을 가볍게 하고 음성 공명을 돕는다."
-  },
-  {
-    "id": "anat.ox.heart-control",
-    "subject": "아나토미",
-    "source": "p.91",
-    "type": "ox",
-    "question": "심장은 자율신경계 중 부교감신경계에 의해 조절된다.",
-    "answer": true,
-    "explanation": "심장은 스스로 전기 자극을 생성하는 근육 구조이며, 부교감신경계의 조절을 받는다고 설명됨."
-  },
-  {
-    "id": "anat.ox.superficial-back-line",
-    "subject": "아나토미",
+    "id": "anat.ox.fascia-definition",
+    "subject": "Anatomy",
     "source": "p.110",
     "type": "ox",
-    "question": "얕은 뒤쪽 라인(Superficial Back Line)은 우따나아사나(전굴, Uttanasana)에서 스트레칭된다.",
+    "question": "Fascia is a continuous connective tissue network that surrounds and interpenetrates every structure in the body, including muscles, bones, nerves, organs, and vessels.",
     "answer": true,
-    "explanation": "발바닥-종아리-햄스트링-천결절인대-척추기립근-두피근막으로 이어지는 얕은 뒤쪽 라인은 전굴 자세에서 스트레칭된다고 명시됨."
+    "explanation": "This is the manual's definition of fascia, which provides support, communication, and proprioception throughout the body."
+  },
+  {
+    "id": "anat.mc.transverse-plane",
+    "subject": "Anatomy",
+    "source": "p.114",
+    "type": "mc",
+    "question": "A rotational movement, such as in Parivrtta Trikonasana (Revolved Triangle), occurs mainly in which plane of movement?",
+    "choices": [
+      "Sagittal Plane",
+      "Coronal Plane",
+      "Transverse Plane",
+      "Frontal Plane"
+    ],
+    "answerIndex": 2,
+    "explanation": "The transverse plane governs rotational movement, unlike the sagittal (forward/backward) and coronal (side-to-side) planes."
+  },
+  {
+    "id": "anat.ox.cell-regeneration",
+    "subject": "Anatomy",
+    "source": "p.80",
+    "type": "ox",
+    "question": "It takes between 7 and 10 years for all the cells in the human body to be regenerated.",
+    "answer": true,
+    "explanation": "Individual cells live from hours to months, but the manual states it takes 7 to 10 years for the full-body cell population to turn over."
   },
   {
     "id": "asana.cue.tadasana",
-    "subject": "아사나",
+    "subject": "Asana",
     "source": "p.155",
     "type": "essay",
-    "question": "타다아사나(Tadasana/Samasthiti, 산 자세)를 처음 배우는 수강생에게 어떻게 큐 하겠는가? 순서대로 서술하시오.",
-    "modelAnswer": "발과 다리를 모아 서게 하고, 발가락을 펼쳐 엄지발가락 볼록살과 발 바깥날을 바닥에 고르게 눌러 뿌리내리게 안내한다. 무릎뼈를 들어 올리고 허벅지를 조이도록 큐 하여 다리를 활성화시킨다. 골반을 중립으로 두고 꼬리뼈를 살짝 말아 넣어 갈비뼈가 골반 위에 쌓이도록 정렬시킨다. 어깨를 뒤로 젖혀 내리며(외회전) 쇄골을 넓히고, 팔은 옆으로 늘어뜨려 손가락을 펼치고 손바닥은 몸 안쪽을 향하게 한다. 마지막으로 정수리를 길게 늘여 올리라고 큐 하며 마무리한다. 길이를 먼저 만든 뒤 갈비뼈 힘을 부드럽게 푸는 순서(length first, then soften ribs)로 안내하는 것이 팁이다.",
+    "question": "How would you cue Tadasana/Samasthiti (Mountain Pose) for a first-time student? Give your cues in order.",
+    "modelAnswer": "Start by having the student join their legs and feet together. Ask them to make the legs active: lift the kneecaps, engage the thighs. Cue a neutral pelvis with the tailbone tucked in and the ribs stacked directly over the pelvis. Bring the shoulders back and down into external rotation, keep the collarbones broad, arms resting by the sides with fingers spread and palms facing in. Finish by lifting through the crown of the head. To help them find their base, tell them to spread their toes and root through the big-toe mound and the outer foot; keep the hips and thighs engaged for lower-body activation. Cue length in the spine first, then invite them to soften the ribs.",
     "keyPoints": [
-      "발가락을 펼쳐 엄지발가락 볼록살과 바깥날 뿌리내리기",
-      "무릎뼈 들어올리고 허벅지 활성화",
-      "골반 중립, 꼬리뼈 살짝 말아넣기",
-      "갈비뼈를 골반 위에 정렬",
-      "어깨 외회전으로 뒤로 젖혀 내리기, 쇄골 넓히기",
-      "정수리로 길게 늘이기 (length first, then soften ribs)"
+      "Legs and feet joined together",
+      "Legs active: kneecaps lift, thighs engage",
+      "Neutral pelvis, tailbone tucked in, ribs stacked over pelvis",
+      "Shoulders roll back and down (external rotation), collarbones broad",
+      "Crown of the head lifts",
+      "Root through big-toe mound and outer foot"
     ]
   },
   {
-    "id": "asana.cue.vrikshasana",
-    "subject": "아사나",
-    "source": "p.148",
+    "id": "asana.cue.virabhadrasana-ii",
+    "subject": "Asana",
+    "source": "p.151",
     "type": "essay",
-    "question": "브릭샤아사나(Vrikshasana, 나무 자세)를 균형이 흔들리는 수강생에게 어떻게 큐 하겠는가?",
-    "modelAnswer": "타다아사나로 서서 한쪽 다리로 체중을 옮기게 한다. 시선을 한 점에 고정하는 드리스티를 잡고 꼬리뼈를 말아 넣도록 큐 한다. 한쪽 다리를 들어 무릎을 구부려 발을 반대쪽 허벅지 안쪽(사타구니 부근)에 붙이게 하고, 발과 안쪽 다리를 서로 눌러 중심선을 활성화하도록 큐 한다. 양 손바닥을 가슴 중앙에서 합장(안잘리 무드라)하게 하고, 균형이 잡히면 팔을 머리 위로 들어 정수리를 길게 늘이며 뻗도록 안내한다. 흔들리면 벽을 짚거나 발끝을 바닥에 대는 옵션을 제시한다.",
+    "question": "How would you cue Virabhadrasana II (Warrior II) for a student, from setup to exit?",
+    "modelAnswer": "From Tadasana, cue the student to step the right leg back 4-5 feet, lining the front heel up with the middle of the back foot's arch. The back leg stays straight and active, back foot turned out 90 degrees, rooting the outer back heel into the mat. Bend the front knee over the ankle, tracking the second toe. Open the arms to shoulder height with external rotation, collarbones broad, and set the gaze (drsti) over the front middle finger. Have them breathe for 5-6 cycles with even weight, then press through the back leg to exit and bring the feet parallel. Cue pressing into the outer feet, opening the pelvis and hips to the side, and engaging the core for stability.",
     "keyPoints": [
-      "타다아사나에서 체중을 한쪽 다리로 이동",
-      "드리스티(응시점) 고정, 꼬리뼈 말아넣기",
-      "발을 반대쪽 허벅지 안쪽/사타구니에 붙이기",
-      "발과 안쪽 다리를 서로 눌러 중심선 활성화",
-      "가슴 중앙에서 합장 후 균형 잡히면 팔을 머리 위로",
-      "흔들리면 벽 짚기/발끝 바닥 대기 옵션 제공"
+      "Step back leg 4-5 feet, front heel to back arch in one line",
+      "Back foot 90 degrees, outer back heel rooted",
+      "Front knee bends over ankle, tracks second toe",
+      "Arms open to shoulder height, external rotation, collarbones broad",
+      "Gaze (drsti) over front middle finger",
+      "Press into outer feet, open pelvis sideways, engage core"
     ]
   },
   {
-    "id": "asana.cue.vakrasana",
-    "subject": "아사나",
-    "source": "p.177",
+    "id": "asana.cue.adho-mukha-svanasana",
+    "subject": "Asana",
+    "source": "p.161",
     "type": "essay",
-    "question": "바크라아사나(Vakrasana, 좌식 척추 비틀기)를 어떻게 큐 하겠는가? 안전 포인트를 포함해 서술하시오.",
-    "modelAnswer": "단다아사나로 앉게 한 뒤, 오른쪽 무릎을 세워 오른발을 왼쪽 무릎 바깥(또는 옆)에 놓게 한다. 오른손은 엉덩이 뒤 바닥을 짚어 몸을 지지하고, 왼손은 오른쪽 다리를 감싸거나 오른발을 잡게 한다. 들이쉬며 척추를 위로 길게 늘이고, 내쉬며 허리부터 시작해 위쪽으로 오른쪽 회전을 이어가도록 큐 한다. 이때 양쪽 좌골은 계속 매트에 무겁게 눌러 고정하도록 안내한다. 목만 돌리지 말고 요추와 흉추부터 회전하라고 강조하며, 무릎에 무리가 가면 발을 무릎 옆에 놓게 하고, 뻗은 다리는 발을 세워 활성화하도록 큐 한다.",
+    "question": "How would you cue Adho Mukha Svanasana (Downward Facing Dog) from table top?",
+    "modelAnswer": "Bring the student to table top and cue hands shoulder-width apart, fingers spread with the index finger pointing forward. Have them tuck their toes and lift the knees, pushing the hips back and up. Cue an extended spine, pressing the floor away, with external rotation in the shoulders. Tell them to keep the knees soft at first, lengthen the spine, then gradually ease the heels toward the floor. Remind them to prioritize spine length over getting the heels down, to actively push the mat away with the hands, and to micro-bend the knees if the heels don't reach the mat.",
     "keyPoints": [
-      "단다아사나에서 시작",
-      "오른발을 왼쪽 무릎 바깥/옆에 놓기",
-      "뒤쪽 손은 바닥 지지, 반대 손은 다리를 감싸거나 발 잡기",
-      "들숨에 척추 늘이고 날숨에 회전",
-      "좌골을 매트에 무겁게 고정",
-      "목이 아닌 요추/흉추부터 회전, 무릎 편안한 옵션 제공"
-    ]
-  },
-  {
-    "id": "asana.cue.sirsasana",
-    "subject": "아사나",
-    "source": "p.167",
-    "type": "essay",
-    "question": "시르사아사나(Sirsasana, 머리서기)를 처음 시도하는 수강생에게 안전을 우선하여 어떻게 큐 하겠는가?",
-    "modelAnswer": "테이블탑 자세에서 시작해 팔뚝을 바닥에 내리고 손가락을 깍지 껴 팔꿈치를 어깨너비로 벌리게 하고, 엄지손가락으로 뒤통수를 받치도록 큐 한다. 정수리를 바닥에 대고 뒤통수를 손으로 감싸 지지하게 한다. 발끝을 세워 무릎을 들고 걸어 들어와 엉덩이가 어깨 위로 쌓이도록(1단계) 안내한 뒤, 한 발씩 들어 엉덩이 가까이 붙이게 한다(2단계). 그다음 다리를 한쪽씩 천천히 펴 올려 완전히 세우고(3단계), 발끝은 천장을 향해 뻗어 다리를 활성화하도록 큐 한다. 이 과정 내내 무게 중심은 머리나 목이 아닌 팔뚝에 두어야 한다고 반드시 강조하며, 둔근을 조이고 허벅지·종아리를 활성화하고 코어를 잡아 자세를 안정적으로 유지하도록 큐 한다. 처음 배우는 수강생에게는 벽을 이용해 걸어 들어오는 단계부터 연습시키는 것이 안전하다.",
-    "keyPoints": [
-      "테이블탑에서 팔뚝 내리고 깍지, 엄지로 뒤통수 지지",
-      "정수리를 바닥에, 뒤통수는 손으로 감싸기",
-      "무게중심은 머리/목이 아닌 팔뚝에 두기 (핵심 안전 큐)",
-      "1단계: 걸어 들어와 엉덩이를 어깨 위로 쌓기",
-      "2단계: 한 발씩 들어 엉덩이 쪽으로, 3단계: 다리 하나씩 펴 올리기",
-      "둔근·허벅지·종아리·코어 활성화로 유지, 초보자는 벽 활용해 걸어 들어오기부터"
-    ]
-  },
-  {
-    "id": "asana.cue.paschimottanasana",
-    "subject": "아사나",
-    "source": "p.176",
-    "type": "essay",
-    "question": "파스치모타나아사나(Paschimottanasana, 좌식 전굴)를 허리와 햄스트링이 뻣뻣한 수강생에게 어떻게 큐 하겠는가?",
-    "modelAnswer": "단다아사나로 앉아 다리와 발을 모으고 손바닥을 허벅지 옆에 두어 척추를 곧게 세우게 한다. 발은 발등 쪽으로 당기고(플렉스) 안쪽 허벅지를 살짝 안으로 말아 넣도록 큐 한다. 들이쉬며 척추를 길게 늘이고 팔을 위로 들어 올린 뒤, 고관절에서부터 접어(힙 힌지) 상체를 다리 위로 숙이게 한다. 손은 발목이나 발가락 마운트, 혹은 발 바깥날을 잡게 하고, 팔꿈치는 옆으로 굽혀 가슴을 열어주도록 큐 한다. 최종 자세에서는 목을 길게 유지한 채 이마를 무릎이나 정강이 쪽으로 내리도록 안내한다. 힙 힌지와 척추 길이를 우선시하고, 허리나 햄스트링이 뻣뻣하면 무릎을 살짝 굽히는 옵션을 주며, 대퇴사두근을 써서 햄스트링 이완을 돕도록 큐 한다.",
-    "keyPoints": [
-      "단다아사나로 앉아 다리/발 모으고 척추 세우기",
-      "발 플렉스, 안쪽 허벅지 살짝 내회전",
-      "들숨에 척추 늘이고 팔 올리기, 고관절부터 힙힌지로 접기",
-      "손은 발목/발가락/발바깥날 잡고 팔꿈치는 옆으로 벌려 가슴 열기",
-      "목 길게 유지하며 이마를 무릎/정강이로",
-      "힙힌지와 척추 길이 우선, 뻣뻣하면 무릎 살짝 굽히기, 대퇴사두근 활용"
+      "Table top: hands shoulder-width, fingers spread, index finger forward",
+      "Tuck toes, lift knees, push hips back and up",
+      "Extended spine, press floor away, external rotation of shoulders",
+      "Knees soft first, lengthen spine, then ease heels toward floor",
+      "Prioritize spine length over heels-down",
+      "Micro-bend knee if heels don't reach mat"
     ]
   },
   {
     "id": "asana.cue.ustrasana",
-    "subject": "아사나",
+    "subject": "Asana",
     "source": "p.164",
     "type": "essay",
-    "question": "우스트라아사나(Ustrasana, 낙타 자세)를 큐 할 때 후굴 안전 원칙을 포함하여 순서대로 서술하시오.",
-    "modelAnswer": "타다아사나에서 무릎을 꿇어 엉덩이 너비로 벌리고 허벅지를 수직으로 세우게 하며, 발끝은 세우거나(초보자는 발등을 바닥에 대는 옵션) 두게 한다. 양손을 천골(허리 뒤)에 대고 척추를 길게 늘이며 꼬리뼈는 길게, 갈비뼈는 부드럽게 유지하도록 큐 한다. 흉골을 들어 올려 윗가슴을 확장시키고, 골반은 무릎 바로 위에 유지하도록 안내한다. 뒤로 젖히기 전에 반드시 위로 먼저 길게 늘이라고(lengthen up before you go back) 강조한 뒤, 한쪽 팔을 들어 뒤로 돌려 한쪽 발꿈치를 잡게 하고, 이어서 반대쪽 팔로 나머지 발꿈치를 지지하며 머리는 뒤로 편안히 이완시키도록 큐 한다. 허리에 무리가 가지 않도록 안쪽 허벅지를 살짝 안으로 말고 앞쪽 갈비뼈 힘을 부드럽게 풀어주라고 안내한다.",
+    "question": "How would you cue Ustrasana (Camel Pose), including how to guide a student into reaching for the heels safely?",
+    "modelAnswer": "From Tadasana, have the student kneel and open the knees hip-width apart with thighs vertical, toes out or tops of the feet down. Cue hands to the sacrum, lengthening the spine, tailbone long, ribs soft. Have them lift the sternum and expand the upper chest, keeping the pelvis stacked over the knees. If going deeper, cue lifting one arm up and rolling over to grab one heel, then the other arm to the other heel, letting the head lean back and down to rest. Remind them to lengthen up before going back, and to roll the inner thighs slightly in with the front ribs soft to avoid jamming the lower back.",
     "keyPoints": [
-      "무릎 꿇고 엉덩이 너비로, 허벅지 수직",
-      "손을 천골에 대고 척추 늘이기, 꼬리뼈 길게 갈비뼈 부드럽게",
-      "흉골 들어올려 윗가슴 확장, 골반은 무릎 위 유지",
-      "뒤로 젖히기 전 위로 먼저 늘이기 (핵심 안전 큐)",
-      "한 팔씩 순서대로 발꿈치 잡기, 머리는 뒤로 편안히",
-      "안쪽 허벅지 살짝 내회전, 앞갈비뼈 부드럽게 하여 요추 압박 방지"
+      "Kneel, knees hip-width, thighs vertical",
+      "Hands to sacrum, lengthen spine, tail long, ribs soft",
+      "Lift sternum, expand upper chest, pelvis over knees",
+      "Reach for heels one arm at a time, head leans back and down",
+      "Lengthen up before going back",
+      "Roll inner thighs in, keep front ribs soft to protect lower back"
     ]
   },
   {
-    "id": "asana.cue.savasana",
-    "subject": "아사나",
-    "source": "p.181",
+    "id": "asana.cue.bhujangasana",
+    "subject": "Asana",
+    "source": "p.171",
     "type": "essay",
-    "question": "사바아사나(Savasana, 송장 자세)를 수업 마무리에 어떻게 큐 하겠는가?",
-    "modelAnswer": "바로 누운 자세(수파인)로 다리를 길게 뻗고 발이 자연스럽게 양옆으로 벌어지게 둔다. 팔은 몸통에서 몇 센티미터 떨어뜨려 벌리고 손바닥은 천장을 향하게 하도록 큐 한다. 몸 뒷면 전체(등, 엉덩이, 다리 뒷면)를 이완시키고 턱과 혀의 긴장도 풀도록 안내한다. 눈을 감게 하고 자연스러운 호흡으로 정착시키며, 몸이 매트 위에 무겁게 가라앉듯 완전히 이완하도록 큐 한다. 따뜻하고 조용한 환경을 만들어주고 타이머를 설정해 완전히 내려놓을 수 있게 해주는 것이 팁이며, 허리 통증이 있거나 임신 후기인 경우 무릎 사이에 베개를 끼운 옆으로 눕는 자세를 대안으로 제시한다.",
+    "question": "How would you cue Bhujangasana (Cobra Pose), with attention to protecting the lower back?",
+    "modelAnswer": "Have the student lie prone with the legs and feet joined, big toes touching. Cue hands under the shoulders with the elbows squeezed in and the shoulder blades sliding down. On an inhale, cue them to lengthen the spine, press the pubis and toes down, and lift the sternum forward and up. Keep the lower ribs on the mat at first, neck long, gaze slightly forward. The key safety cue here is to pull the chest forward as much as up, using the upper back muscles to lift rather than the lower back, and engaging the glutes and the whole lower body for a better, safer lift.",
     "keyPoints": [
-      "다리 길게 뻗고 발은 자연스럽게 벌어지게",
-      "팔은 몸에서 살짝 떨어뜨려 손바닥 천장 향하게",
-      "몸 뒷면 전체 이완, 턱/혀 힘 풀기",
-      "눈 감고 자연호흡, 몸 무겁게 이완",
-      "따뜻하고 조용한 환경, 타이머 활용",
-      "허리 통증/임신 후기는 무릎 사이 베개 끼운 옆누움 대안 제시"
+      "Prone, legs and feet joined, big toes touching",
+      "Hands under shoulders, elbows squeezed in, shoulder blades slide down",
+      "Inhale: lengthen spine, press pubis and toes, lift sternum forward-up",
+      "Lower ribs stay on mat initially, neck long",
+      "Pull chest forward as much as up to avoid lumbar jam",
+      "Lift with upper back muscles, engage glutes and lower body"
     ]
   },
   {
-    "id": "asana.cue.vajrasana",
-    "subject": "아사나",
-    "source": "p.162",
+    "id": "asana.cue.paschimottanasana",
+    "subject": "Asana",
+    "source": "p.176",
     "type": "essay",
-    "question": "바즈라아사나(Vajrasana, 번개 자세)를 명상/호흡 준비 좌법으로 어떻게 큐 하겠는가?",
-    "modelAnswer": "무릎을 꿇은 자세로 들어와 무릎을 모으고 발등을 바닥에 대며 엄지발가락끼리 닿게 한다. 엉덩이를 뒤꿈치 위로 앉게 하고(불편하면 발꿈치 사이에 블록을 끼우는 옵션), 골반은 중립으로 두고 꼬리뼈는 길게 늘이며 가슴을 들어 올리고 갈비뼈 힘은 부드럽게 풀도록 큐 한다. 손은 허벅지 위에 올리고 쇄골을 넓히며 시선은 부드럽게 두도록 안내한다. 무릎이나 발목이 아프면 접은 매트나 쿠션 같은 지지물 위에 앉게 하고, 뒤로 기대기보다 척추를 곧게 위로 늘이는 데 집중하도록 큐 한다. 명상이나 호흡, 만트라 수련의 안정적인 좌법으로 안내하며, 발가락 스트레칭을 원하면 발끝을 세우는 변형을 짧게 유지하도록 제안한다.",
+    "question": "How would you cue Paschimottanasana (Seated Forward Bend) for a student with tight hamstrings?",
+    "modelAnswer": "Seat the student in Dandasana with legs and feet together, palms beside the thighs, spine straight. Cue feet flexed and inner thighs rolling slightly in. On an inhale, lengthen the spine and lift the arms up, then hinge from the hips over the legs. Bring the hands to the ankles, the mounds of the toes, or the outer arches of the feet, with elbows bent out to the sides to keep the chest open. Keep the neck long, and in the final pose, press the forehead down toward the knee or the shin. Prioritize the hip hinge and a long spine over depth, micro-bending the knees if the low back or hamstrings are tight, and engaging the quadriceps to help the hamstrings release.",
     "keyPoints": [
-      "무릎 꿇고 무릎 모으기, 발등 바닥, 엄지발가락 맞닿기",
-      "엉덩이를 뒤꿈치 위로 앉기 (불편하면 블록 사용)",
-      "골반 중립, 꼬리뼈 길게, 가슴 들어올리고 갈비뼈 부드럽게",
-      "손은 허벅지 위, 쇄골 넓히기, 시선 부드럽게",
-      "무릎/발목 불편하면 쿠션 지지, 뒤로 기대지 않고 척추를 위로 늘이기",
-      "호흡·명상·만트라를 위한 안정적 좌법으로 활용"
+      "Dandasana: legs/feet together, spine straight",
+      "Feet flexed, inner thighs roll in",
+      "Inhale, lengthen spine, hinge from hips (not the low back)",
+      "Hands to ankles/toes/outer feet, elbows out to keep chest open",
+      "Neck long, forehead toward shin in final pose",
+      "Micro-bend knees if hamstrings/low back are tight; engage quads to release hamstrings"
+    ]
+  },
+  {
+    "id": "asana.cue.setu-bandha-asana",
+    "subject": "Asana",
+    "source": "p.182",
+    "type": "essay",
+    "question": "How would you cue Setu Bandha Asana (Bridge Pose) from lying down to lifting the pelvis?",
+    "modelAnswer": "Have the student lie supine, bend the knees and draw the heels close to the hips, feet hip-width apart directly under the knees. Arms rest alongside the body, palms down, neck neutral, gaze up. On an inhale, cue them to press the feet and arms down and lift the pelvis, ribs, and chest. Have them walk the shoulders underneath (external rotation) and interlace the hands, or hold blocks or a strap. Cue the knees to track forward with the shins vertical, breathe for 5-8 breaths, then roll down slowly. Key safety cues: root through the heels and big-toe mounds to keep the knees from splaying, reach the knees forward to lift higher, and roll the shoulders 'under the chest.'",
+    "keyPoints": [
+      "Supine, knees bent, heels close to hips, feet hip-width under knees",
+      "Inhale: press feet/arms down, lift pelvis, ribs, chest",
+      "Walk shoulders under (external rotation), interlace hands or hold strap",
+      "Knees track forward, shins vertical",
+      "Root heels and big-toe mounds, prevent knees splaying",
+      "Roll shoulders 'under the chest,' roll down slowly to exit"
+    ]
+  },
+  {
+    "id": "asana.cue.sirsasana",
+    "subject": "Asana",
+    "source": "p.167",
+    "type": "essay",
+    "question": "How would you cue Sirsasana (Headstand) for a beginner, step by step, with the necessary safety cues?",
+    "modelAnswer": "Start the student in table top and cue the forearms down with the fingers interlaced, elbows shoulder-width apart, thumbs lifted to support the back of the head. Have them place the crown of the head on the floor, cradled by the hands and supported by the thumbs. Tuck the toes, lift the knees, and walk in to stack the hips over the shoulders as the first step. Second step: lift one foot, then the other, up to the hip. Third step: lift the legs up one by one to straighten fully, toes pointing to the ceiling to activate the legs. Cue them to squeeze the glutes, activate the thighs and calves, and engage the core for a longer, steadier hold. The critical safety cue throughout is that most of the weight stays in the forearms, not the head or neck, with the shoulders set up and the ribs wide; for beginners, use the wall and build the walk-in stack before attempting small floats.",
+    "keyPoints": [
+      "Table top: forearms down, fingers interlaced, elbows shoulder-width, thumbs support back of head",
+      "Crown of head on floor, cradled by hands",
+      "Step 1: walk in, stack hips over shoulders",
+      "Step 2: lift feet to hips one at a time",
+      "Step 3: straighten legs up one by one, toes point to ceiling",
+      "Most weight stays in forearms, not head/neck; use wall to build the stack first"
     ]
   },
   {
     "id": "asana.mc.level-of-activity",
-    "subject": "아사나",
+    "subject": "Asana",
     "source": "p.133",
     "type": "mc",
-    "question": "다음 중 Level of Activity 분류에 해당하지 않는 것은?",
+    "question": "Which of the following is NOT part of the Level of Activity classification?",
     "choices": [
       "Cultural asanas",
       "Meditative asanas",
@@ -298,54 +292,54 @@ window.CONTENT_QUESTIONS = [
       "Balancing asanas"
     ],
     "answerIndex": 3,
-    "explanation": "Balancing asanas는 Types of Poses 분류에 속하는 항목이며, Level of Activity는 Cultural/Meditative/Relaxative 세 가지로 구성된다."
+    "explanation": "Balancing belongs to the Types of Poses classification, not Level of Activity (which is Cultural / Meditative / Relaxative)."
   },
   {
-    "id": "asana.mc.body-posture",
-    "subject": "아사나",
+    "id": "asana.mc.kneeling-prone",
+    "subject": "Asana",
     "source": "p.133",
     "type": "mc",
-    "question": "다음 중 Body Posture 분류 체계에 포함되지 않는 것은?",
+    "question": "According to the ASANA CLASSIFICATION page, Kneeling / Semi-prone asanas are commonly included under which Body Posture category?",
     "choices": [
-      "Standing asanas",
-      "Twisting asanas",
-      "Seating asanas",
-      "Supine asanas"
+      "Standing",
+      "Seating",
+      "Prone",
+      "Supine"
     ],
-    "answerIndex": 1,
-    "explanation": "Twisting asanas는 Types of Poses 분류에 속하며, Body Posture는 Standing/Seating/Prone/Supine(및 Kneeling/Semi-prone)으로 구성된다."
+    "answerIndex": 2,
+    "explanation": "The manual notes that Kneeling / Semi-prone asanas are commonly included in the Prone category."
   },
   {
-    "id": "asana.ox.supta-matsyendrasana-twist",
-    "subject": "아사나",
-    "source": "p.184",
-    "type": "ox",
-    "question": "숩타 마첸드라아사나(Supta Matsyendrasana, 누운 척추 비틀기)는 매뉴얼 포즈 카드의 CLASSIFICATION에서 Twisting으로 표기되어 있다.",
-    "answer": false,
-    "explanation": "동작은 척추 비틀기이지만 매뉴얼 포즈 카드의 CLASSIFICATION 표기는 'Supine & Relaxation'이며 Twisting이 아니다."
-  },
-  {
-    "id": "asana.ox.kneeling-prone",
-    "subject": "아사나",
-    "source": "p.133",
-    "type": "ox",
-    "question": "ASANA CLASSIFICATION 페이지에 따르면 Kneeling/Semi-prone 자세는 일반적으로 Prone 범주에 포함되는 것으로 설명된다.",
-    "answer": true,
-    "explanation": "분류 페이지 원문에 '(Kneeling / Semi-prone asanas) – commonly included in Prone category'라고 명시되어 있다."
-  },
-  {
-    "id": "asana.mc.sarvangasana-classification",
-    "subject": "아사나",
+    "id": "asana.ox.sarvangasana",
+    "subject": "Asana",
     "source": "p.185",
+    "type": "ox",
+    "question": "Sarvangasana (Shoulder Stand) is classified on its pose card as Supine & Inversion.",
+    "answer": true,
+    "explanation": "Its CLASSIFICATION field reads 'Supine & Inversion.'"
+  },
+  {
+    "id": "asana.ox.types-of-poses-count",
+    "subject": "Asana",
+    "source": "p.133",
+    "type": "ox",
+    "question": "The Types of Poses classification lists exactly seven categories: Balancing, Twisting, Inversion, Forward Bend, Backbend, Relaxation, and Meditation.",
+    "answer": true,
+    "explanation": "This matches the seven bullet points listed under 'TYPES OF POSES' on the classification page."
+  },
+  {
+    "id": "asana.mc.ashwa-sanchalanasana",
+    "subject": "Asana",
+    "source": "p.159",
     "type": "mc",
-    "question": "사르방가아사나(Sarvangasana, 어깨서기)의 CLASSIFICATION으로 포즈 카드에 표기된 것은?",
+    "question": "Ashwa Sanchalanasana (Equestrian Pose), used twice in Surya Namaskar, is classified on its pose card under which Body Posture?",
     "choices": [
-      "Supine & Backbend",
-      "Supine & Inversion",
-      "Kneeling & Balancing",
-      "Standing & Balancing"
+      "Standing",
+      "Kneeling",
+      "Prone",
+      "Supine"
     ],
     "answerIndex": 1,
-    "explanation": "포즈 카드 원문에 CLASSIFICATION이 'SUPINE & INVERSION'으로 표기되어 있다."
+    "explanation": "Its CLASSIFICATION field simply reads 'Kneeling.'"
   }
 ];

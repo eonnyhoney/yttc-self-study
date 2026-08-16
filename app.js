@@ -98,12 +98,12 @@ window.showSection = function (id) {
     var categoryPool = state.categoryPool[entry.category] || state.pool;
     state.currentQuestion = Quiz.generateQuestion(entry, categoryPool, window.VOCAB, state.lang);
     renderQuestion(state.currentQuestion);
-    progressEl.textContent = '남은 오답 노트: ' + Storage.wrongIds(state.progress).length + '개';
+    progressEl.textContent = Storage.wrongIds(state.progress).length + ' in your missed list';
   }
 
   var QUESTION_LABELS = {
-    'term-to-desc': '다음 단어의 뜻은?',
-    'desc-to-term': '다음 설명에 해당하는 단어는?'
+    'term-to-desc': 'What does this term mean?',
+    'desc-to-term': 'Which term matches this description?'
   };
 
   function renderQuestion(q) {
@@ -140,11 +140,11 @@ window.showSection = function (id) {
 
     var entry = state.currentQuestion.entry;
     var lines = [
-      choice.isCorrect ? '정답!' : '오답',
-      '산스크리트: ' + (entry.sanskrit || '-'),
-      '발음기호: ' + (entry.pronunciation || '-'),
-      '동의어: ' + (entry.synonyms || '-'),
-      '페이지: ' + (entry.page || '-')
+      choice.isCorrect ? 'Correct' : 'Incorrect',
+      'Sanskrit: ' + (entry.sanskrit || '-'),
+      'Pronunciation: ' + (entry.pronunciation || '-'),
+      'Synonyms: ' + (entry.synonyms || '-'),
+      'Page: ' + (entry.page || '-')
     ];
     feedbackEl.textContent = lines.join(' / ');
     feedbackEl.hidden = false;
