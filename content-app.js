@@ -8,10 +8,12 @@
     progress: {},
     current: null,
     answered: false,
-    // Subjects are worked one at a time rather than shuffled together.
-    sections: [],
-    sectionIndex: 0,
-    askedInSection: 0,
+    // A session is a fixed queue rather than an endless stream, so it can end
+    // and be scored. Subjects stay in blocks rather than interleaving.
+    queue: [],
+    index: 0,
+    results: [],
+    lastSubjects: [],
     perSection: 10
   };
 
@@ -28,16 +30,6 @@
   var promptEl = document.getElementById('content-prompt');
   var choicesEl = document.getElementById('content-choices');
 
-  var selfCheckEl = document.getElementById('content-selfcheck');
-  var noteEl = document.getElementById('content-note');
-  var answerEl = document.getElementById('content-answer');
-  var revealBtn = document.getElementById('content-reveal-btn');
-
-  var modelEl = document.getElementById('content-model');
-  var modelAnswerEl = document.getElementById('content-model-answer');
-  var keyPointsEl = document.getElementById('content-keypoints');
-  var gotItBtn = document.getElementById('content-got-it-btn');
-  var missedBtn = document.getElementById('content-missed-btn');
 
   var feedbackEl = document.getElementById('content-feedback');
   var nextBtn = document.getElementById('content-next-btn');
@@ -94,14 +86,34 @@
     state.questions = picked.questions;
     state.pool = allItems();
     if (state.pool.length === 0) return;
+    state.lastSubjects = subjects;
     state.perSection = readPerSection();
-    state.sections = SUBJECTS.filter(function (s) {
-      return state.pool.some(function (item) { return item.subject === s; });
-    });
-    state.sectionIndex = 0;
-    state.askedInSection = 0;
+    state.queue = buildQueue(state.pool, state.perSection);
+    state.index = 0;
+    state.results = [];
+    if (state.queue.length === 0) return;
     window.showSection('content-quiz');
     nextQuestion();
+  }
+
+  // Each subject contributes up to `perSection` items, drawn without
+  // replacement so a small subject (there are only a handful of cue items)
+  // cannot repeat the same question back to back.
+  function buildQueue(pool, perSection) {
+    var sections = SUBJECTS.filter(function (s) {
+      return pool.some(function (item) { return item.subject === s; });
+    });
+    var queue = [];
+    sections.forEach(function (section) {
+      var remaining = pool.filter(function (item) { return item.subject === section; });
+      var take = Math.min(perSection, remaining.length);
+      for (var i = 0; i < take; i++) {
+        var picked = Srs.pickWeighted(remaining, state.progress);
+        queue.push(picked);
+        remaining = remaining.filter(function (item) { return item.id !== picked.id; });
+      }
+    });
+    return queue;
   }
 
   function readPerSection() {
@@ -109,35 +121,25 @@
     return (isNaN(n) || n < 1) ? 10 : n;
   }
 
-  function currentSectionPool() {
-    var section = state.sections[state.sectionIndex];
-    return state.pool.filter(function (item) { return item.subject === section; });
-  }
-
   function nextQuestion() {
+    if (state.index >= state.queue.length) {
+      showResults();
+      return;
+    }
     state.answered = false;
     feedbackEl.hidden = true;
     nextBtn.hidden = true;
-    modelEl.hidden = true;
-    selfCheckEl.hidden = true;
-    answerEl.value = '';
-    revealBtn.disabled = false;
     choicesEl.innerHTML = '';
 
-    if (state.askedInSection >= state.perSection && state.sections.length > 1) {
-      state.sectionIndex = (state.sectionIndex + 1) % state.sections.length;
-      state.askedInSection = 0;
-    }
-    var item = Srs.pickWeighted(currentSectionPool(), state.progress);
-    state.askedInSection++;
+    var item = state.queue[state.index];
     var streak = Srs.stateFor(state.progress, item.id).streak;
 
     var q;
-    if (item.type === 'mc' || item.type === 'ox' || item.type === 'essay') {
+    if (item.type === 'mc' || item.type === 'ox') {
       q = ContentQuiz.fromAuthored(item);
     } else {
-      var pool = state.units.filter(function (u) { return u.subject === item.subject; });
-      q = ContentQuiz.generate(item, pool.length > 1 ? pool : state.units, Srs.tierFor(streak));
+      var pool = window.KNOWLEDGE_UNITS.filter(function (u) { return u.subject === item.subject; });
+      q = ContentQuiz.generate(item, pool, window.KNOWLEDGE_UNITS, Srs.tierFor(streak));
     }
     if (!q) return;
     state.current = q;
@@ -169,6 +171,10 @@
 
   function renderMeta(q) {
     metaEl.innerHTML = '';
+    var mode = document.createElement('span');
+    mode.className = 'mode-chip';
+    mode.textContent = 'Content';
+    metaEl.appendChild(mode);
     var tag = document.createElement('span');
     tag.className = 'section-tag';
     tag.textContent = q.subject;
@@ -183,22 +189,12 @@
 
   function renderQuestion(q, streak) {
     renderMeta(q);
-    var parts = [];
-    if (state.sections.length > 1) {
-      parts.push('Section ' + (state.sectionIndex + 1) + ' of ' + state.sections.length);
-    }
-    parts.push(state.askedInSection + ' / ' + state.perSection + ' in this section');
+    var parts = [(state.index + 1) + ' of ' + state.queue.length];
     if (streak > 0) parts.push(streak + ' in a row');
     progressEl.textContent = parts.join('  ·  ');
-    labelEl.textContent = FORMAT_LABELS[q.format] ||
-      (q.selfCheck ? 'Recall from memory' : 'Choose one');
+    labelEl.textContent = FORMAT_LABELS[q.format] || 'Choose one';
     promptEl.textContent = q.prompt;
 
-    if (q.selfCheck) {
-      noteEl.textContent = q.note || '';
-      selfCheckEl.hidden = false;
-      return;
-    }
     q.choices.forEach(function (choice) {
       var btn = document.createElement('button');
       btn.textContent = choice.text;
@@ -222,32 +218,85 @@
     finish(choice.isCorrect, choice.isCorrect ? 'Correct' : 'Incorrect');
   }
 
-  function showModelAnswer() {
-    modelAnswerEl.textContent = state.current.modelAnswer;
-    keyPointsEl.innerHTML = '';
-    state.current.keyPoints.forEach(function (point) {
-      var label = document.createElement('label');
-      var input = document.createElement('input');
-      input.type = 'checkbox';
-      label.appendChild(input);
-      label.appendChild(document.createTextNode(' ' + point));
-      keyPointsEl.appendChild(label);
+  function renderExplanationInto(container, q) {
+    if (q.explanation) {
+      var p = document.createElement('p');
+      p.className = 'explain-line';
+      p.textContent = q.explanation;
+      container.appendChild(p);
+    }
+    var meta = [];
+    if (q.topic) meta.push(q.topic);
+    if (q.source) meta.push(q.source);
+    if (meta.length) {
+      var m = document.createElement('p');
+      m.className = 'explain-meta';
+      m.textContent = meta.join('  \u00b7  ');
+      container.appendChild(m);
+    }
+  }
+
+  function recordResult(q, isCorrect) {
+    var correct = null;
+    (q.choices || []).forEach(function (c) { if (c.isCorrect) correct = c.text; });
+    state.results.push({
+      id: q.itemId,
+      section: q.subject,
+      correct: isCorrect,
+      prompt: q.prompt,
+      render: function (container) {
+        if (correct) {
+          var a = document.createElement('p');
+          a.className = 'missed-answer';
+          a.textContent = 'Answer: ' + correct;
+          container.appendChild(a);
+        }
+        renderExplanationInto(container, q);
+      }
     });
-    modelEl.hidden = false;
-    revealBtn.disabled = true;
+  }
+
+  function showResults() {
+    window.Results.show(
+      state.results,
+      function () {
+        var missed = {};
+        state.results.forEach(function (r) { if (!r.correct) missed[r.id] = true; });
+        state.queue = state.pool.filter(function (item) { return missed[item.id]; });
+        state.index = 0;
+        state.results = [];
+        if (state.queue.length === 0) return;
+        window.showSection('content-quiz');
+        nextQuestion();
+      },
+      function () { startQuiz(); },
+      function () {
+        window.showSection('content-setup');
+        refreshSetup();
+      }
+    );
   }
 
   function finish(isCorrect, message) {
     state.progress = Srs.record(state.progress, state.current.itemId, isCorrect);
     Storage.save(window.localStorage, state.progress, Storage.CONTENT_KEY);
 
-    var parts = [message];
-    if (state.current.explanation) parts.push(state.current.explanation);
-    if (state.current.source) parts.push('Source: ' + state.current.source);
+    feedbackEl.innerHTML = '';
+    var verdict = document.createElement('p');
+    verdict.className = 'verdict ' + (isCorrect ? 'is-correct' : 'is-incorrect');
     var streak = Srs.stateFor(state.progress, state.current.itemId).streak;
-    parts.push(isCorrect ? streak + ' in a row' : 'Streak reset');
-    feedbackEl.textContent = parts.join(' / ');
+    verdict.textContent = message +
+      (isCorrect ? '  \u00b7  ' + streak + ' in a row' : '  \u00b7  streak reset');
+    feedbackEl.appendChild(verdict);
+    renderExplanationInto(feedbackEl, state.current);
     feedbackEl.hidden = false;
+
+    recordResult(state.current, isCorrect);
+    state.index++;
+    if (state.index >= state.queue.length) {
+      showResults();
+      return;
+    }
     nextBtn.hidden = false;
   }
 
@@ -262,23 +311,13 @@
 
   startBtn.addEventListener('click', startQuiz);
 
-  revealBtn.addEventListener('click', showModelAnswer);
-
-  gotItBtn.addEventListener('click', function () {
-    if (state.answered) return;
-    state.answered = true;
-    finish(true, 'Marked as correct');
-  });
-
-  missedBtn.addEventListener('click', function () {
-    if (state.answered) return;
-    state.answered = true;
-    finish(false, 'Marked as missed');
-  });
-
   nextBtn.addEventListener('click', nextQuestion);
 
   quitBtn.addEventListener('click', function () {
+    if (state.results.length > 0) {
+      showResults();
+      return;
+    }
     window.showSection('content-setup');
     refreshSetup();
   });

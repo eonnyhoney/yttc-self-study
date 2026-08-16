@@ -621,7 +621,7 @@ window.VOCAB = [
     "term": "attributed",
     "sanskrit": "",
     "pronunciation": "/əˈtrɪb.jə.tɪd/",
-    "contextMeaning": "\\~에 기인하다",
+    "contextMeaning": "~에 기인하다",
     "description": "하타 요가 발전의 유래",
     "synonyms": "",
     "page": "p.47",
@@ -1461,7 +1461,7 @@ window.VOCAB = [
     "term": "devoid",
     "sanskrit": "",
     "pronunciation": "/dɪˈvɔɪd/",
-    "contextMeaning": "결여된, \\~이 없는",
+    "contextMeaning": "결여된, ~이 없는",
     "description": "삼매에서 대상이 형태를 잃음",
     "synonyms": "",
     "page": "p.40",
@@ -6474,7 +6474,7 @@ window.VOCAB = [
     "sanskrit": "सूर्य नमस्कार",
     "pronunciation": "/ˈsʊr.jə ˌnʌ.məˈskɑːr/",
     "contextMeaning": "수리야 나마스카라(태양경배자세)",
-    "description": "워밍업과 자세 유지 사이를 이어주는 전통적인 태양경배 시퀀스로, 호흡과 동작을 맞춰 수행하는 12개 자세(7개 고유 자세)로 구성된 역동적 시퀀스이며 보통 2\\~4회 반복한다. 전통적으로 클래식 하타요가에는 포함되지 않았던 워밍업 시퀀스이다.",
+    "description": "워밍업과 자세 유지 사이를 이어주는 전통적인 태양경배 시퀀스로, 호흡과 동작을 맞춰 수행하는 12개 자세(7개 고유 자세)로 구성된 역동적 시퀀스이며 보통 2~4회 반복한다. 전통적으로 클래식 하타요가에는 포함되지 않았던 워밍업 시퀀스이다.",
     "synonyms": "Sun Salutation",
     "page": "p.124",
     "descriptionEn": "The traditional Sun Salutation sequence, performed for a few rounds (2 or 4) to transition between the warm-up and the pose-holding portion of a Hatha Yoga class.",
@@ -10743,7 +10743,7 @@ window.VOCAB = [
     "term": "susceptible",
     "sanskrit": "",
     "pronunciation": "/səˈsep.tə.bəl/",
-    "contextMeaning": "\\~에 취약한",
+    "contextMeaning": "~에 취약한",
     "description": "무릎 부상 취약성 설명",
     "synonyms": "",
     "page": "p.95",
@@ -11466,9 +11466,9 @@ window.VOCAB = [
     "kind": "phrase"
   },
   {
-    "id": "큐::hip hinge / hinge (큐 동사)",
+    "id": "큐::hip hinge / hinge (cue verb)",
     "category": "큐",
-    "term": "hip hinge / hinge (큐 동사)",
+    "term": "hip hinge / hinge (cue verb)",
     "sanskrit": "",
     "pronunciation": "/hɪp hɪndʒ, hɪndʒ/",
     "contextMeaning": "고관절부터 접으며(힌지)",
@@ -11480,9 +11480,9 @@ window.VOCAB = [
     "kind": "phrase"
   },
   {
-    "id": "큐::lengthen (큐 동사)",
+    "id": "큐::lengthen (cue verb)",
     "category": "큐",
-    "term": "lengthen (큐 동사)",
+    "term": "lengthen (cue verb)",
     "sanskrit": "",
     "pronunciation": "/ˈleŋk.θən/",
     "contextMeaning": "길게 늘이며",
@@ -11508,9 +11508,9 @@ window.VOCAB = [
     "kind": "phrase"
   },
   {
-    "id": "큐::reach (큐 동사)",
+    "id": "큐::reach (cue verb)",
     "category": "큐",
-    "term": "reach (큐 동사)",
+    "term": "reach (cue verb)",
     "sanskrit": "",
     "pronunciation": "/riːtʃ/",
     "contextMeaning": "쭉 뻗으며",
@@ -11522,9 +11522,9 @@ window.VOCAB = [
     "kind": "phrase"
   },
   {
-    "id": "큐::root (큐 동사)",
+    "id": "큐::root (cue verb)",
     "category": "큐",
-    "term": "root (큐 동사)",
+    "term": "root (cue verb)",
     "sanskrit": "",
     "pronunciation": "/ruːt/",
     "contextMeaning": "지그시 누르며",
@@ -11536,9 +11536,9 @@ window.VOCAB = [
     "kind": "phrase"
   },
   {
-    "id": "큐::square (큐 동사)",
+    "id": "큐::square (cue verb)",
     "category": "큐",
-    "term": "square (큐 동사)",
+    "term": "square (cue verb)",
     "sanskrit": "",
     "pronunciation": "/skwer/",
     "contextMeaning": "골반을 정면으로 스퀘어하게",
@@ -11550,9 +11550,9 @@ window.VOCAB = [
     "kind": "phrase"
   },
   {
-    "id": "큐::stack (큐 동사)",
+    "id": "큐::stack (cue verb)",
     "category": "큐",
-    "term": "stack (큐 동사)",
+    "term": "stack (cue verb)",
     "sanskrit": "",
     "pronunciation": "/stæk/",
     "contextMeaning": "정렬하며 쌓듯이",
@@ -11564,9 +11564,9 @@ window.VOCAB = [
     "kind": "phrase"
   },
   {
-    "id": "큐::track (큐 동사)",
+    "id": "큐::track (cue verb)",
     "category": "큐",
-    "term": "track (큐 동사)",
+    "term": "track (cue verb)",
     "sanskrit": "",
     "pronunciation": "/træk/",
     "contextMeaning": "정렬을 맞추며",
@@ -11578,9 +11578,9 @@ window.VOCAB = [
     "kind": "phrase"
   },
   {
-    "id": "큐::tuck (큐 동사)",
+    "id": "큐::tuck (cue verb)",
     "category": "큐",
-    "term": "tuck (큐 동사)",
+    "term": "tuck (cue verb)",
     "sanskrit": "",
     "pronunciation": "/tʌk/",
     "contextMeaning": "말아 넣으며",
@@ -11919,7 +11919,7 @@ window.VOCAB = [
     "term": "Do This / So That (cue)",
     "sanskrit": "",
     "pronunciation": "/duː ðɪs soʊ ðæt/",
-    "contextMeaning": "목적형 큐 (\\~하세요, \\~하기 위해서)",
+    "contextMeaning": "목적형 큐 (~하세요, ~하기 위해서)",
     "description": "예: \"백벤드를 고르게 분산시키기 위해 가슴을 앞으로 뻗으세요\"처럼 동작의 목적을 함께 전달하는 큐 구조",
     "synonyms": "Purpose cue",
     "page": "p.118",
@@ -12157,7 +12157,7 @@ window.VOCAB = [
     "term": "If / Then (cue)",
     "sanskrit": "",
     "pronunciation": "/ɪf ðen/",
-    "contextMeaning": "조건형 큐 (만약 \\~하다면, \\~하세요)",
+    "contextMeaning": "조건형 큐 (만약 ~하다면, ~하세요)",
     "description": "예: \"호흡이 얕아지면 손을 블록 위에 놓으세요\"처럼 원인과 결과를 이해시키는 큐 구조",
     "synonyms": "Conditional cue",
     "page": "p.118",

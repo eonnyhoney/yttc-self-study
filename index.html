@@ -70,25 +70,20 @@
     <p id="content-prompt"></p>
     <div id="content-choices"></div>
 
-    <div id="content-selfcheck" hidden>
-      <p id="content-note"></p>
-      <textarea id="content-answer" rows="5" placeholder="Write your answer here (not saved)"></textarea>
-      <button id="content-reveal-btn">Show model answer</button>
-    </div>
-
-    <div id="content-model" hidden>
-      <h3>Model answer</h3>
-      <pre id="content-model-answer"></pre>
-      <h3>Checklist</h3>
-      <div id="content-keypoints"></div>
-      <p class="selfgrade-question">How did you do?</p>
-      <button id="content-got-it-btn">Got it</button>
-      <button id="content-missed-btn" class="ghost">Missed it</button>
-    </div>
-
     <div id="content-feedback" hidden></div>
     <button id="content-next-btn" hidden>Next</button>
     <button id="content-quit-btn">Finish</button>
+  </section>
+
+  <section id="results" hidden>
+    <h2>Session results</h2>
+    <p id="results-score"></p>
+    <div id="results-breakdown"></div>
+    <h3 id="results-missed-title" hidden>Review these</h3>
+    <div id="results-missed"></div>
+    <button id="results-retry-btn">Retry missed</button>
+    <button id="results-again-btn">New session</button>
+    <button id="results-back-btn" class="ghost">← Back</button>
   </section>
 
   <script src="data/vocab.js"></script>

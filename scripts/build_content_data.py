@@ -118,12 +118,16 @@ def main():
         raise SystemExit('validation failed with %d error(s)' % len(errors))
 
     write_js(UNITS_OUT, 'KNOWLEDGE_UNITS', units)
-    write_js(QUESTIONS_OUT, 'CONTENT_QUESTIONS', questions)
+    # Essays need a grader the site does not have yet, so they are kept in the
+    # source but not shipped to the quiz. Removing the filter re-enables them.
+    askable = [q for q in questions if q['type'] != 'essay']
+    write_js(QUESTIONS_OUT, 'CONTENT_QUESTIONS', askable)
 
     from collections import Counter
     print('units: %d %s' % (len(units), dict(Counter(u['type'] for u in units))))
     print('by subject: %s' % dict(Counter(u['subject'] for u in units)))
-    print('questions: %d %s' % (len(questions), dict(Counter(q['type'] for q in questions))))
+    print('questions: %d in source %s' % (len(questions), dict(Counter(q['type'] for q in questions))))
+    print('questions: %d shipped %s' % (len(askable), dict(Counter(q['type'] for q in askable))))
 
 
 if __name__ == '__main__':

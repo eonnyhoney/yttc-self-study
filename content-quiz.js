@@ -92,6 +92,66 @@ var ContentQuiz = (function (Quiz) {
     return same.concat(other);
   }
 
+  // Candidate option texts of a given kind, gathered from any unit. A table
+  // with three rows or a subject holding a single pair cannot fill four
+  // options from its own unit alone, so the search widens to its neighbours.
+  function harvest(units, kind, exclude) {
+    var out = [];
+    units.forEach(function (u) {
+      if (exclude && u.id === exclude) return;
+      if (kind === 'item' && (u.type === 'set' || u.type === 'ordered-list')) {
+        (u.items || []).forEach(function (it) { out.push(itemText(it)); });
+      } else if (kind === 'rowId' && u.type === 'table') {
+        (u.rows || []).forEach(function (r) { out.push(r[0]); });
+      } else if (kind === 'cell' && u.type === 'table') {
+        (u.rows || []).forEach(function (r) {
+          for (var c = 1; c < u.columns.length; c++) {
+            if (!isPlaceholder(r[c])) out.push(r[c]);
+          }
+        });
+      } else if (kind === 'answer' && u.type === 'fact') {
+        out.push(u.answer);
+      } else if (kind === 'pairLeft' && u.type === 'pair') {
+        out.push(itemText(u.left));
+      } else if (kind === 'pairRight' && u.type === 'pair') {
+        out.push(itemText(u.right));
+      }
+    });
+    return out;
+  }
+
+  // Orders candidates so the ones shaped like the answer come first, then
+  // appends the wider pool's candidates behind them.
+  function rankedCandidates(likeText, near, far) {
+    var want = shapeOf(likeText);
+    function sort(list) {
+      var same = [], rest = [];
+      list.forEach(function (t) { (shapeOf(t) === want ? same : rest).push(t); });
+      return same.concat(rest);
+    }
+    return sort(near).concat(sort(far));
+  }
+
+  // What the manual actually says about this unit, shown after answering so a
+  // wrong answer teaches something instead of just being marked wrong.
+  function explain(unit) {
+    if (unit.type === 'cloze') return unit.text;
+    if (unit.type === 'fact') return unit.prompt + ' \u2014 ' + unit.answer;
+    if (unit.type === 'pair') {
+      return itemText(unit.left) + ' = ' + itemText(unit.right);
+    }
+    if (unit.type === 'set' || unit.type === 'ordered-list') {
+      var ordered = unit.type === 'ordered-list';
+      return unit.topic + ' (' + unit.items.length + '): ' +
+        (ordered ? numberedText(unit.items).split('\n').join('  ') : listText(unit.items));
+    }
+    if (unit.type === 'table') {
+      return unit.topic + ' \u2014 ' + unit.columns.join(' | ') + '\n' +
+        unit.rows.map(function (r) { return r.join(' | '); }).join('\n');
+    }
+    return '';
+  }
+
   function base(unit, format) {
     return {
       itemId: unit.id,
@@ -101,6 +161,7 @@ var ContentQuiz = (function (Quiz) {
       format: format,
       selfCheck: false,
       choices: null,
+      explanation: explain(unit),
       modelAnswer: '',
       keyPoints: []
     };
@@ -149,7 +210,7 @@ var ContentQuiz = (function (Quiz) {
     return new RegExp('\\b' + unit.items.length + '\\b').test(unit.topic);
   }
 
-  function setRecognition(unit, pool, rng) {
+  function setRecognition(unit, pool, all, rng) {
     if ((rng || Math.random)() < 0.5 && !topicStatesCount(unit)) {
       var counts = numericChoices(unit.items.length, rng);
       if (counts) {
@@ -162,7 +223,9 @@ var ContentQuiz = (function (Quiz) {
     var correct = itemText(pick(unit.items, rng));
     var mine = {};
     unit.items.forEach(function (it) { mine[itemText(it)] = true; });
-    var foreign = foreignItemTexts(unit, pool, rng, correct).filter(function (t) { return !mine[t]; });
+    var foreign = rankedCandidates(correct,
+      harvest(pool, 'item', unit.id), harvest(all, 'item', unit.id)
+    ).filter(function (t) { return !mine[t]; });
     var choices = buildChoices(correct, foreign, rng);
     if (!choices) return null;
     var q2 = base(unit, 'which-belongs');
@@ -171,11 +234,12 @@ var ContentQuiz = (function (Quiz) {
     return q2;
   }
 
-  function oddOneOut(unit, pool, rng) {
+  function oddOneOut(unit, pool, all, rng) {
     var mine = {};
     unit.items.forEach(function (it) { mine[itemText(it)] = true; });
-    var foreign = foreignItemTexts(unit, pool, rng, itemText(unit.items[0]))
-      .filter(function (t) { return !mine[t]; });
+    var foreign = rankedCandidates(itemText(unit.items[0]),
+      harvest(pool, 'item', unit.id), harvest(all, 'item', unit.id)
+    ).filter(function (t) { return !mine[t]; });
     if (foreign.length === 0) return null;
     var members = shuffle(unit.items, rng).slice(0, 3).map(itemText);
     if (members.length < 3) return null;
@@ -206,32 +270,75 @@ var ContentQuiz = (function (Quiz) {
     return v === '' || v === '-' || v === '--' || v.toLowerCase() === 'n/a';
   }
 
-  // Picks a (row, column) whose cell carries real content.
-  function pickCell(unit, rng) {
+  // Picks a (row, column) whose cell carries real content. `avoid` lets the
+  // caller skip cells whose value is already printed in the topic, which would
+  // otherwise hand the answer over.
+  function pickCell(unit, rng, avoid) {
     var candidates = [];
     unit.rows.forEach(function (row, r) {
       for (var c = 1; c < unit.columns.length; c++) {
-        if (!isPlaceholder(row[c])) candidates.push({ r: r, c: c });
+        if (isPlaceholder(row[c])) continue;
+        if (avoid && avoid(row, r, c)) continue;
+        candidates.push({ r: r, c: c });
       }
     });
     if (candidates.length === 0) return null;
     return pick(candidates, rng);
   }
 
-  function tableRecognition(unit, rng) {
+  // True when `value` already appears in `text` as a whole word, meaning a
+  // question built around it would print its own answer.
+  function shownIn(text, value) {
+    if (!value || !text) return false;
+    var body = String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp('\\b' + body + '\\b').test(text);
+  }
+
+  function tableRecognition(unit, pool, all, rng) {
     var rows = unit.rows;
-    var at = pickCell(unit, rng);
+    var at = pickCell(unit, rng, function (row, r, c) {
+      return shownIn(unit.topic, row[c]) || shownIn(unit.columns[c], row[c]);
+    });
     if (!at) return null;
     var colIdx = at.c;
     var rowIdx = at.r;
     var correct = rows[rowIdx][colIdx];
-    var others = rows.filter(function (_, i) { return i !== rowIdx; })
+    var sameColumn = rows.filter(function (_, i) { return i !== rowIdx; })
       .map(function (r) { return r[colIdx]; })
       .filter(function (v) { return !isPlaceholder(v); });
-    var choices = buildChoices(correct, shuffle(others, rng), rng);
+    var others = rankedCandidates(correct,
+      shuffle(sameColumn, rng),
+      harvest(pool, 'cell', unit.id).concat(harvest(all, 'cell', unit.id))
+    );
+    var choices = buildChoices(correct, others, rng);
     if (!choices) return null;
     var q = base(unit, 'cell-lookup');
-    q.prompt = 'In "' + unit.topic + '", what is the ' + unit.columns[colIdx].toLowerCase() + ' of ' + rows[rowIdx][0] + '?';
+    q.prompt = 'In "' + unit.topic + '", which of these is the "' +
+      unit.columns[colIdx] + '" of ' + rows[rowIdx][0] + '?';
+    q.choices = choices;
+    return q;
+  }
+
+  // Reads the table backwards: given an attribute value, name the row it
+  // belongs to. Harder than looking the value up, and still multiple choice.
+  function tableReverse(unit, pool, all, rng) {
+    var rows = unit.rows;
+    var at = pickCell(unit, rng, function (row, r, c) {
+      return shownIn(unit.topic, row[0]) || shownIn(unit.columns[c], row[0]);
+    });
+    if (!at) return null;
+    var correct = rows[at.r][0];
+    var sameTable = rows.filter(function (_, i) { return i !== at.r; })
+      .map(function (r) { return r[0]; });
+    var others = rankedCandidates(correct,
+      shuffle(sameTable, rng),
+      harvest(pool, 'rowId', unit.id).concat(harvest(all, 'rowId', unit.id))
+    );
+    var choices = buildChoices(correct, others, rng);
+    if (!choices) return null;
+    var q = base(unit, 'reverse-lookup');
+    q.prompt = 'In "' + unit.topic + '", which one has "' + unit.columns[at.c] +
+      '" = "' + rows[at.r][at.c] + '"?';
     q.choices = choices;
     return q;
   }
@@ -248,8 +355,8 @@ var ContentQuiz = (function (Quiz) {
       var choices = buildChoices(rows[rowIdx][0], shuffle(others, rng), rng);
       if (choices) {
         var q = base(unit, 'reverse-lookup');
-        q.prompt = 'In "' + unit.topic + '", which one has ' + unit.columns[colIdx].toLowerCase() +
-          ' "' + rows[rowIdx][colIdx] + '"?';
+        q.prompt = 'In "' + unit.topic + '", which one has "' + unit.columns[colIdx] +
+          '" = "' + rows[rowIdx][colIdx] + '"?';
         q.choices = choices;
         return q;
       }
@@ -272,14 +379,12 @@ var ContentQuiz = (function (Quiz) {
     );
   }
 
-  function factRecognition(unit, pool, rng) {
-    var others = shuffle(pool, rng)
-      .filter(function (u) { return u.type === 'fact' && u.id !== unit.id; })
-      .map(function (u) { return u.answer; });
-    var want = shapeOf(unit.answer);
-    var same = [], rest = [];
-    others.forEach(function (t) { (shapeOf(t) === want ? same : rest).push(t); });
-    var choices = buildChoices(unit.answer, same.concat(rest), rng);
+  function factRecognition(unit, pool, all, rng) {
+    var others = rankedCandidates(unit.answer,
+      shuffle(harvest(pool, 'answer', unit.id), rng),
+      shuffle(harvest(all, 'answer', unit.id), rng)
+    );
+    var choices = buildChoices(unit.answer, others, rng);
     if (!choices) return null;
     var q = base(unit, 'fact-mc');
     q.prompt = unit.prompt;
@@ -291,18 +396,30 @@ var ContentQuiz = (function (Quiz) {
     return selfCheckQuestion(unit, 'fact-recall', unit.prompt, unit.answer, [unit.answer]);
   }
 
-  function pairRecognition(unit, pool, rng) {
-    var others = shuffle(pool, rng)
-      .filter(function (u) { return u.type === 'pair' && u.id !== unit.id; })
-      .map(function (u) { return itemText(u.right); });
+  function pairRecognition(unit, pool, all, rng) {
     var target = itemText(unit.right);
-    var want = shapeOf(target);
-    var same = [], rest = [];
-    others.forEach(function (t) { (shapeOf(t) === want ? same : rest).push(t); });
-    var choices = buildChoices(target, same.concat(rest), rng);
+    var others = rankedCandidates(target,
+      harvest(pool, 'pairRight', unit.id).concat(harvest(pool, 'answer', unit.id)),
+      harvest(all, 'pairRight', unit.id).concat(harvest(all, 'cell', unit.id))
+    );
+    var choices = buildChoices(target, others, rng);
     if (!choices) return null;
     var q = base(unit, 'pair-forward');
     q.prompt = 'What does ' + itemText(unit.left) + ' mean?';
+    q.choices = choices;
+    return q;
+  }
+
+  function pairBackward(unit, pool, all, rng) {
+    var target = itemText(unit.left);
+    var others = rankedCandidates(target,
+      harvest(pool, 'pairLeft', unit.id).concat(harvest(pool, 'item', unit.id)),
+      harvest(all, 'pairLeft', unit.id).concat(harvest(all, 'rowId', unit.id))
+    );
+    var choices = buildChoices(target, others, rng);
+    if (!choices) return null;
+    var q = base(unit, 'pair-backward');
+    q.prompt = 'Which term means "' + itemText(unit.right) + '"?';
     q.choices = choices;
     return q;
   }
@@ -330,20 +447,20 @@ var ContentQuiz = (function (Quiz) {
     };
   }
 
-  function clozeRecognition(unit, pool, rng) {
+  function clozeRecognition(unit, pool, all, rng) {
     var made = clozeBlank(unit, rng);
     // Distractors are other manual blanks of comparable shape, so the gap
     // cannot be filled by grammar or length alone.
-    var want = shapeOf(made.blank);
-    var same = [];
-    var rest = [];
-    shuffle(pool, rng).forEach(function (u) {
-      if (u.type !== 'cloze' || u.id === unit.id) return;
-      (u.blanks || []).forEach(function (b) {
-        (shapeOf(b) === want ? same : rest).push(b);
+    function blanksFrom(units) {
+      var out = [];
+      shuffle(units, rng).forEach(function (u) {
+        if (u.type !== 'cloze' || u.id === unit.id) return;
+        (u.blanks || []).forEach(function (b) { out.push(b); });
       });
-    });
-    var choices = buildChoices(made.blank, same.concat(rest), rng);
+      return out;
+    }
+    var others = rankedCandidates(made.blank, blanksFrom(pool), blanksFrom(all));
+    var choices = buildChoices(made.blank, others, rng);
     if (!choices) return null;
     var q = base(unit, 'cloze-mc');
     q.prompt = made.text;
@@ -362,30 +479,32 @@ var ContentQuiz = (function (Quiz) {
   // Tries the tier's generators, then falls back to the other tier, so a unit
   // whose shape cannot support a given format still produces a question rather
   // than dropping out of the rotation.
-  function generate(unit, pool, tier, rng) {
+  function generate(unit, pool, all, tier, rng) {
+    all = all || pool;
     var recognition = [];
     var recall = [];
 
+    // Every format is multiple choice. The tiers differ by how much work the
+    // question makes you do: naming a member versus spotting the intruder,
+    // reading a table forwards versus backwards.
     if (unit.type === 'ordered-list') {
       recognition.push(function () { return orderedListRecognition(unit, pool, rng); });
-      recall.push(function () { return listRecall(unit, rng); });
-      recall.push(function () { return oddOneOut(unit, pool, rng); });
+      recall.push(function () { return oddOneOut(unit, pool, all, rng); });
     } else if (unit.type === 'set') {
-      recognition.push(function () { return setRecognition(unit, pool, rng); });
-      recall.push(function () { return listRecall(unit, rng); });
-      recall.push(function () { return oddOneOut(unit, pool, rng); });
+      recognition.push(function () { return setRecognition(unit, pool, all, rng); });
+      recall.push(function () { return oddOneOut(unit, pool, all, rng); });
     } else if (unit.type === 'table') {
-      recognition.push(function () { return tableRecognition(unit, rng); });
-      recall.push(function () { return tableRecall(unit, rng); });
+      recognition.push(function () { return tableRecognition(unit, pool, all, rng); });
+      recall.push(function () { return tableReverse(unit, pool, all, rng); });
     } else if (unit.type === 'fact') {
-      recognition.push(function () { return factRecognition(unit, pool, rng); });
-      recall.push(function () { return factRecall(unit); });
+      recognition.push(function () { return factRecognition(unit, pool, all, rng); });
+      recall.push(function () { return factRecognition(unit, pool, all, rng); });
     } else if (unit.type === 'pair') {
-      recognition.push(function () { return pairRecognition(unit, pool, rng); });
-      recall.push(function () { return pairRecall(unit, rng); });
+      recognition.push(function () { return pairRecognition(unit, pool, all, rng); });
+      recall.push(function () { return pairBackward(unit, pool, all, rng); });
     } else if (unit.type === 'cloze') {
-      recognition.push(function () { return clozeRecognition(unit, pool, rng); });
-      recall.push(function () { return clozeRecall(unit, rng); });
+      recognition.push(function () { return clozeRecognition(unit, pool, all, rng); });
+      recall.push(function () { return clozeRecognition(unit, pool, all, rng); });
     }
 
     var primary = tier === 'recall' ? recall : recognition;

@@ -8,6 +8,26 @@ OUT_PATH = os.path.join(BASE, 'data', 'vocab.js')
 TAB_NAMES = ['철학', '기법', '아사나', '해부생리', '큐', '티칭']
 
 
+# The sheet arrives as markdown, so characters that are markdown syntax come
+# through backslash-escaped ("2\~4회"). Nothing downstream renders markdown.
+MD_ESCAPE = re.compile(r'\\([~*_`\[\]()#+\-.!])')
+
+# A handful of headwords carry a Korean part-of-speech note from the sheet.
+# The exam is in English, so the note is given in English.
+TERM_NOTES = {
+    '큐 동사': 'cue verb',
+}
+
+
+def clean_text(value):
+    if not value:
+        return value
+    out = MD_ESCAPE.sub(r'\1', value)
+    for ko, en in TERM_NOTES.items():
+        out = out.replace('(' + ko + ')', '(' + en + ')')
+    return out
+
+
 def parse_row(line):
     line = line.strip()
     assert line.startswith('|') and line.endswith('|'), 'not a table row: %r' % line
@@ -44,6 +64,7 @@ def build_entries(tab_name, block, seen_ids):
             padded = (cells + [''] * 6)[:6]
             term, pron, ctx, desc, syn, page = padded
             sanskrit = ''
+        term = clean_text(term)
         if not term:
             continue
         base_id = tab_name + '::' + term
@@ -54,12 +75,12 @@ def build_entries(tab_name, block, seen_ids):
             'id': entry_id,
             'category': tab_name,
             'term': term,
-            'sanskrit': sanskrit,
-            'pronunciation': pron,
-            'contextMeaning': ctx,
-            'description': desc,
-            'synonyms': syn,
-            'page': page,
+            'sanskrit': clean_text(sanskrit),
+            'pronunciation': clean_text(pron),
+            'contextMeaning': clean_text(ctx),
+            'description': clean_text(desc),
+            'synonyms': clean_text(syn),
+            'page': clean_text(page),
         })
     return entries
 

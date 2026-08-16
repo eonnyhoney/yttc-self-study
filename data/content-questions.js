@@ -1,109 +1,5 @@
 window.CONTENT_QUESTIONS = [
   {
-    "id": "anat.essay.skeletal",
-    "subject": "Anatomy",
-    "source": "p.94-95",
-    "type": "essay",
-    "question": "Describe the skeletal system. (about half a page)",
-    "modelAnswer": "The skeletal system's main function is to make the body's frame, protect vital organs, and enable external movement and posture. It is composed of 206 bones in the adult body, along with cartilage, ligaments, joints, and bone marrow.\n\nBones are living tissue that store minerals, holding about 99% of the body's calcium and roughly 80% of its phosphate, releasing them into the bloodstream as needed under hormonal regulation. Bone marrow, found inside bone cavities, produces blood cells. Bones connect to muscles through tendons (which are not flexible) and to each other through ligaments (which are flexible); cartilage is a strong, flexible connective tissue that cushions joints and absorbs shock.\n\nWhere two bones meet, they form a joint. In a synovial joint, a synovial cavity filled with synovial fluid separates the bones so they do not touch directly. Joints allow five basic movements: flexion, extension, abduction, adduction, and rotation, and are classified into six structural types (ball-and-socket, pivot, saddle, hinge, ellipsoid/condyloid, and plane), each permitting a different range of motion.\n\nThe spine itself contains 33 vertebrae arranged in five regions from top to bottom: 7 cervical, 12 thoracic, 5 lumbar, 5 sacral (immovable), and 4 coccygeal (immovable), with discs cushioning the spaces between the movable vertebrae.\n\nBone health can deteriorate with age or disuse: osteoarthritis occurs when worn cartilage lets bones rub together, and osteoporosis is a loss of bone mass and structural strength. Osteoplasticity, however, is the bone's ability to regenerate new bone cells, and this is one reason weight-bearing asana practice, which engages every bone and joint type in the body, can help improve posture, increase bone density, and even reverse some bone loss.",
-    "keyPoints": [
-      "206 bones; functions are frame, protection, movement/posture",
-      "Bones store calcium (99%) and phosphate (~80%); marrow produces blood cells",
-      "Tendon (muscle-bone, not flexible) vs ligament (bone-bone, flexible) vs cartilage (cushions joints)",
-      "Synovial joint = synovial cavity + synovial fluid, bones don't touch",
-      "5 basic joint movements and 6 joint types",
-      "33 vertebrae in 5 regions (7 cervical, 12 thoracic, 5 lumbar, 5 sacral, 4 coccyx)",
-      "Osteoarthritis vs osteoporosis vs osteoplasticity",
-      "Yoga: asana improves osteoplasticity, posture, bone density"
-    ]
-  },
-  {
-    "id": "anat.essay.muscular",
-    "subject": "Anatomy",
-    "source": "p.98-99",
-    "type": "essay",
-    "question": "Describe the muscular system. (about half a page)",
-    "modelAnswer": "The muscular system helps the body adopt postures, produce external movement, store sugar, and generate internal movement such as digestion. There are three types of muscle: skeletal muscle (640 muscles, voluntary, attached to bone and coordinated by the cerebellum), smooth muscle (involuntary, found in internal organs such as the digestive and respiratory tracts), and cardiac muscle (involuntary, forming the wall of the heart).\n\nA skeletal muscle is made of a fleshy bulk plus a non-elastic tendon that attaches it to bone. The bulk is built from muscle fibers, which are made of myofibrils bundled into fascicles; myofibrils in turn are made of sarcomeres, the units that shorten when a muscle contracts and lengthen when it stretches. Skeletal muscle fibers come in three types suited to different tasks: Type I (slow oxidative) fibers for endurance, Type IIa (fast oxidative-glycolytic) fibers for power and speed, and Type IIx (fast glycolytic) fibers for short bursts of explosive power.\n\nEvery movement pairs one agonist (the muscle that contracts) with one antagonist (the muscle that stretches). Muscles can be stretched gently and slowly, as in Hatha yoga, or jerkily and quickly, as when catching a ball. Contraction itself is either isotonic, where the muscle shortens and blood supply to it is reduced (as in weight training), or isometric, where the muscle length stays the same, the muscle hardens, and blood supply is maintained, as when holding a yoga asana.\n\nMajor muscle groups are commonly grouped into the 'big 5' of the upper body (abdominals, pectorals, deltoids, trapezius, and latissimus dorsi) and the 'big 5' of the lower body (glutes, adductors, quadriceps, hamstrings, and calves). Holding an asana combines gentle stretching with isometric contraction, bringing oxygen to the muscle while hardening it; a 20-30 second hold is considered most effective, while dynamic styles such as Ashtanga or Vinyasa are more isotonic and build muscle tone and mass through continuous movement.",
-    "keyPoints": [
-      "3 muscle types: skeletal (640, voluntary), smooth (involuntary), cardiac (involuntary)",
-      "Muscle structure: fiber > myofibril > sarcomere",
-      "3 fiber types: Type I (endurance), Type IIa (power/speed), Type IIx (explosive power)",
-      "Agonist (contracts) vs antagonist (stretches)",
-      "Isotonic (length reduced, gym) vs isometric (length same, holding asana) contraction",
-      "Big 5 upper body groups and big 5 lower body groups",
-      "Yoga: holding asana = isometric, dynamic styles = isotonic"
-    ]
-  },
-  {
-    "id": "anat.essay.digestive",
-    "subject": "Anatomy",
-    "source": "p.82-84",
-    "type": "essay",
-    "question": "Describe the digestive system. (about half a page)",
-    "modelAnswer": "The digestive system's main function is the digestion of food and the excretion of fecal matter. Food passes through the system along a fixed pathway: mouth, pharynx, esophagus, stomach, small intestine, large intestine, rectum, and anus. Full digestion takes roughly 2 hours for a small snack up to 8 hours for a heavy meal, averaging about 3 hours in the stomach and 4 hours in the intestines, with waste exiting through the rectum 24 to 48 hours after eating.\n\nSix basic food types are processed: protein is broken down into amino acids partly in the stomach and partly in the small intestine; carbohydrate is broken down into simple sugars starting in the mouth; fat is broken down into fatty acids and glycerol in the small intestine; and water, minerals, and vitamins require no chemical conversion at all. Fibre is not digested and passes straight to the colon to help form stools.\n\nAlong the way, glands secrete 6 to 8 liters of digestive juices daily: salivary glands in the mouth (containing amylase), gastric juice in the stomach (containing protease), and intestinal juice in the small and large intestine. Accessory organs that do not carry food themselves also contribute: the liver produces bile (stored in the gallbladder) to break down fats, and the pancreas releases enzymes and bicarbonate to neutralize stomach acid.\n\nAfter digestion, nutrients are assimilated, meaning the body uses absorbed glucose, amino acids, fats, minerals, and vitamins for energy, tissue building, and hormone or enzyme production; absorption happens when nutrients cross from the small intestine lining into the bloodstream. In yoga, forward bends compress and stimulate the abdominal organs, twists activate gland secretion, back bends improve blood supply to the sacral ganglia, and practices like dhauti and nauli directly cleanse and massage the digestive organs.",
-    "keyPoints": [
-      "Function: digestion of food + excretion of fecal matter",
-      "8-step pathway: mouth to anus",
-      "6 basic food types and their conversion (protein/carb/fat convert; water/minerals/vitamins do not)",
-      "Digestive juices/glands and where they act",
-      "Accessory organs: liver (bile), gallbladder (stores bile), pancreas (enzymes, bicarbonate)",
-      "Assimilation vs absorption",
-      "Yoga: forward bend, twist, back bend, dhauti, nauli"
-    ]
-  },
-  {
-    "id": "anat.essay.respiratory",
-    "subject": "Anatomy",
-    "source": "p.86-87",
-    "type": "essay",
-    "question": "Describe the respiratory system. (about half a page)",
-    "modelAnswer": "The respiratory system's main function is to provide oxygen to the body, remove carbon dioxide, and help regulate body temperature. Air, which is about 80% nitrogen and 20% oxygen, travels along a fixed pathway: nose, pharynx, larynx, trachea, bronchi, bronchial tree, and finally the alveoli, tiny air sacs where gas exchange with the blood takes place through diffusion. One breathing cycle takes about 5 seconds, giving roughly 12 breaths a minute and over 22,000 breaths a day.\n\nThe trachea splits into two main bronchi, which branch further into secondary and tertiary bronchi and then into smaller bronchioles, together forming the bronchial tree. The diaphragm, an umbrella-shaped muscle attached to the sternum, lower ribs, and lumbar spine, drives inhalation and exhalation and can move three times further during deep yogic breathing than during normal breathing. The paranasal sinuses, four pairs of air-filled cavities in the skull, humidify air, trap germs and dust, help regulate temperature, and lighten the skull.\n\nLung capacity is measured in several volumes: a normal (tidal) breath moves about 500 ml of air, while the total lung capacity of an adult male averages 6,000 ml. Beyond a normal breath, the inspiratory reserve volume of about 3,000 ml can still be inhaled, meaning a deep breath can move up to six times as much air as a normal one.\n\nYoga activates the respiratory system mainly through pranayama, but also through asana and cleansing kriyas. Backward, forward, and side-bending asana broaden the chest by strengthening the bones and muscles of the rib cage; neti and vaman dhauti cleanse the nasal passages and airway; kapalbhati clears reserved residual air; and techniques like ujjayi expand the lungs' elastic tissue and train the respiratory centers to work in a slower, deeper, healthier rhythm.",
-    "keyPoints": [
-      "Function: O2 to body, remove CO2, regulate temperature",
-      "7-step airway pathway: nose to alveoli",
-      "Alveoli and diffusion (gas exchange)",
-      "Diaphragm structure and attachment",
-      "Paranasal sinuses (4 pairs)",
-      "Lung volumes: tidal 500ml, total capacity 6,000ml",
-      "Yoga: pranayama, neti, vaman dhauti, kapalbhati, ujjayi"
-    ]
-  },
-  {
-    "id": "anat.essay.circulatory",
-    "subject": "Anatomy",
-    "source": "p.90-91",
-    "type": "essay",
-    "question": "Describe the circulatory system. (about half a page)",
-    "modelAnswer": "The circulatory system's main function is to transport nutrients, oxygen, and hormones to cells and to carry waste and carbon dioxide away from them. It includes the cardiovascular system (heart, blood, blood vessels) and the lymphatic system, which drains lymph fluid for immune defense. The adult body holds about 5 liters of blood, made up of plasma (55%, mostly water carrying hormones, nutrients, enzymes, and waste) and blood cells (45%: platelets for clotting, red blood cells that carry oxygen, and white blood cells that support immunity).\n\nThe heart has four independent chambers: two upper atria and two lower ventricles, with no mixing of blood between them. Systemic circulation moves oxygenated blood from the left ventricle through arteries to the body's cells, and returns de-oxygenated blood from the cells through veins into the right atrium. Pulmonary circulation moves de-oxygenated blood from the right ventricle through the pulmonary artery to the lungs, and returns oxygenated blood through the pulmonary veins into the left atrium. Each heartbeat consists of a systole (contraction) and a diastole (dilation) of each chamber, and the heart generates its own electrical impulses, controlled by the parasympathetic system.\n\nThe lymphatic system runs parallel to the veins; lymph fluid, which leaks from blood plasma, is collected by lymphatic capillaries, filtered through lymph nodes, and returned to the bloodstream near the collarbones. Blood pressure is the force needed to overcome peripheral resistance, which is created by artery elasticity, artery diameter, and blood viscosity; too much resistance leads to hypertension.\n\nYoga supports the circulatory system mainly through asana. Forward bends improve circulation to the abdominal and pelvic organs, back bends improve circulation along the spine, and inverted poses direct blood flow toward the head, neck, and brain. Pranayama and meditation calm the mind and sustain parasympathetic dominance, which restores the heart's resting rhythm and lowers overall metabolic strain on the system.",
-    "keyPoints": [
-      "Function: transport nutrients/O2/hormones to cells, waste/CO2 away",
-      "5 liters of blood; plasma (55%) vs blood cells (45%: platelets/RBC/WBC)",
-      "4 independent heart chambers (2 atria, 2 ventricles)",
-      "Systemic circulation vs pulmonary circulation",
-      "Systole (contraction) and diastole (dilation)",
-      "Lymphatic system (lymph, lymph nodes)",
-      "Peripheral resistance and blood pressure/hypertension",
-      "Yoga: forward bend, back bend, inverted pose, pranayama/meditation"
-    ]
-  },
-  {
-    "id": "anat.essay.nervous",
-    "subject": "Anatomy",
-    "source": "p.106-108",
-    "type": "essay",
-    "question": "Describe the nervous system. (about half a page)",
-    "modelAnswer": "The nervous system controls sensation, perception, cognition, and emotional response, and most importantly, it controls the function of every other body system. It is divided into the central nervous system (CNS), made of the brain and spinal cord, which processes information, and the peripheral nervous system (PNS), the nerves that transmit signals between the CNS and the rest of the body.\n\nThe basic unit of the nervous system is the neuron, which communicates with other neurons across a junction called a synapse; neuroglia (glia cells) protect and support neurons. Grey matter, made of nerve cell bodies, and white matter, made of bundled axons, together process and transmit information. The brain has three main parts: the cerebrum (cortex), responsible for intellect, cognition, and learning; the cerebellum, responsible for balance, coordination, and muscle control; and the brain stem, which regulates automatic functions like breathing and heart rate. The cerebrum itself is divided into four lobes: frontal (thinking, speaking, movement), occipital (vision), temporal (hearing, learning, feeling), and parietal (language, touch). The limbic system, the brain's emotional center, is made up of structures such as the amygdala (fear/pain) and septal nuclei (pleasure), and works closely with the hypothalamus, which governs automatic functions like body temperature, hunger, and sleep.\n\nThe peripheral nervous system splits into the somatic nervous system, which controls voluntary movement and sensation, and the autonomic nervous system (ANS), which controls involuntary functions and glands. The ANS itself splits into the sympathetic branch (the 'fight and flight' response, triggered by stress, that raises the metabolic rate) and the parasympathetic branch (the 'rest and digest' response, triggered by relaxation, that lowers the metabolic rate), both controlled by the hypothalamus.\n\nYoga practices work directly on the nervous system: asana improve motor coordination through the cortico-cerebellar pathway, pranayama calms the nervous system and strengthens parasympathetic dominance, and meditation builds brain plasticity by reinforcing attentional areas of the prefrontal cortex while quieting arousal centers, helping practitioners shift from chronic sympathetic activation into a restful, parasympathetic-dominant state.",
-    "keyPoints": [
-      "CNS (brain + spinal cord) vs PNS (nerves)",
-      "Neuron, synapse, neuroglia; grey matter vs white matter",
-      "3 main brain parts: cerebrum, cerebellum, brain stem",
-      "4 lobes of the cerebrum: frontal, occipital, temporal, parietal",
-      "Limbic system (amygdala, septal nuclei) and hypothalamus",
-      "ANS: sympathetic (fight/flight) vs parasympathetic (rest/digest)",
-      "Yoga: asana (coordination), pranayama (calms ANS), meditation (brain plasticity)"
-    ]
-  },
-  {
     "id": "anat.mc.urinary-organ",
     "subject": "Anatomy",
     "source": "p.81",
@@ -150,134 +46,6 @@ window.CONTENT_QUESTIONS = [
     "question": "It takes between 7 and 10 years for all the cells in the human body to be regenerated.",
     "answer": true,
     "explanation": "Individual cells live from hours to months, but the manual states it takes 7 to 10 years for the full-body cell population to turn over."
-  },
-  {
-    "id": "asana.cue.tadasana",
-    "subject": "Asana",
-    "source": "p.155",
-    "type": "essay",
-    "question": "How would you cue Tadasana/Samasthiti (Mountain Pose) for a first-time student? Give your cues in order.",
-    "modelAnswer": "Start by having the student join their legs and feet together. Ask them to make the legs active: lift the kneecaps, engage the thighs. Cue a neutral pelvis with the tailbone tucked in and the ribs stacked directly over the pelvis. Bring the shoulders back and down into external rotation, keep the collarbones broad, arms resting by the sides with fingers spread and palms facing in. Finish by lifting through the crown of the head. To help them find their base, tell them to spread their toes and root through the big-toe mound and the outer foot; keep the hips and thighs engaged for lower-body activation. Cue length in the spine first, then invite them to soften the ribs.",
-    "keyPoints": [
-      "Legs and feet joined together",
-      "Legs active: kneecaps lift, thighs engage",
-      "Neutral pelvis, tailbone tucked in, ribs stacked over pelvis",
-      "Shoulders roll back and down (external rotation), collarbones broad",
-      "Crown of the head lifts",
-      "Root through big-toe mound and outer foot"
-    ]
-  },
-  {
-    "id": "asana.cue.virabhadrasana-ii",
-    "subject": "Asana",
-    "source": "p.151",
-    "type": "essay",
-    "question": "How would you cue Virabhadrasana II (Warrior II) for a student, from setup to exit?",
-    "modelAnswer": "From Tadasana, cue the student to step the right leg back 4-5 feet, lining the front heel up with the middle of the back foot's arch. The back leg stays straight and active, back foot turned out 90 degrees, rooting the outer back heel into the mat. Bend the front knee over the ankle, tracking the second toe. Open the arms to shoulder height with external rotation, collarbones broad, and set the gaze (drsti) over the front middle finger. Have them breathe for 5-6 cycles with even weight, then press through the back leg to exit and bring the feet parallel. Cue pressing into the outer feet, opening the pelvis and hips to the side, and engaging the core for stability.",
-    "keyPoints": [
-      "Step back leg 4-5 feet, front heel to back arch in one line",
-      "Back foot 90 degrees, outer back heel rooted",
-      "Front knee bends over ankle, tracks second toe",
-      "Arms open to shoulder height, external rotation, collarbones broad",
-      "Gaze (drsti) over front middle finger",
-      "Press into outer feet, open pelvis sideways, engage core"
-    ]
-  },
-  {
-    "id": "asana.cue.adho-mukha-svanasana",
-    "subject": "Asana",
-    "source": "p.161",
-    "type": "essay",
-    "question": "How would you cue Adho Mukha Svanasana (Downward Facing Dog) from table top?",
-    "modelAnswer": "Bring the student to table top and cue hands shoulder-width apart, fingers spread with the index finger pointing forward. Have them tuck their toes and lift the knees, pushing the hips back and up. Cue an extended spine, pressing the floor away, with external rotation in the shoulders. Tell them to keep the knees soft at first, lengthen the spine, then gradually ease the heels toward the floor. Remind them to prioritize spine length over getting the heels down, to actively push the mat away with the hands, and to micro-bend the knees if the heels don't reach the mat.",
-    "keyPoints": [
-      "Table top: hands shoulder-width, fingers spread, index finger forward",
-      "Tuck toes, lift knees, push hips back and up",
-      "Extended spine, press floor away, external rotation of shoulders",
-      "Knees soft first, lengthen spine, then ease heels toward floor",
-      "Prioritize spine length over heels-down",
-      "Micro-bend knee if heels don't reach mat"
-    ]
-  },
-  {
-    "id": "asana.cue.ustrasana",
-    "subject": "Asana",
-    "source": "p.164",
-    "type": "essay",
-    "question": "How would you cue Ustrasana (Camel Pose), including how to guide a student into reaching for the heels safely?",
-    "modelAnswer": "From Tadasana, have the student kneel and open the knees hip-width apart with thighs vertical, toes out or tops of the feet down. Cue hands to the sacrum, lengthening the spine, tailbone long, ribs soft. Have them lift the sternum and expand the upper chest, keeping the pelvis stacked over the knees. If going deeper, cue lifting one arm up and rolling over to grab one heel, then the other arm to the other heel, letting the head lean back and down to rest. Remind them to lengthen up before going back, and to roll the inner thighs slightly in with the front ribs soft to avoid jamming the lower back.",
-    "keyPoints": [
-      "Kneel, knees hip-width, thighs vertical",
-      "Hands to sacrum, lengthen spine, tail long, ribs soft",
-      "Lift sternum, expand upper chest, pelvis over knees",
-      "Reach for heels one arm at a time, head leans back and down",
-      "Lengthen up before going back",
-      "Roll inner thighs in, keep front ribs soft to protect lower back"
-    ]
-  },
-  {
-    "id": "asana.cue.bhujangasana",
-    "subject": "Asana",
-    "source": "p.171",
-    "type": "essay",
-    "question": "How would you cue Bhujangasana (Cobra Pose), with attention to protecting the lower back?",
-    "modelAnswer": "Have the student lie prone with the legs and feet joined, big toes touching. Cue hands under the shoulders with the elbows squeezed in and the shoulder blades sliding down. On an inhale, cue them to lengthen the spine, press the pubis and toes down, and lift the sternum forward and up. Keep the lower ribs on the mat at first, neck long, gaze slightly forward. The key safety cue here is to pull the chest forward as much as up, using the upper back muscles to lift rather than the lower back, and engaging the glutes and the whole lower body for a better, safer lift.",
-    "keyPoints": [
-      "Prone, legs and feet joined, big toes touching",
-      "Hands under shoulders, elbows squeezed in, shoulder blades slide down",
-      "Inhale: lengthen spine, press pubis and toes, lift sternum forward-up",
-      "Lower ribs stay on mat initially, neck long",
-      "Pull chest forward as much as up to avoid lumbar jam",
-      "Lift with upper back muscles, engage glutes and lower body"
-    ]
-  },
-  {
-    "id": "asana.cue.paschimottanasana",
-    "subject": "Asana",
-    "source": "p.176",
-    "type": "essay",
-    "question": "How would you cue Paschimottanasana (Seated Forward Bend) for a student with tight hamstrings?",
-    "modelAnswer": "Seat the student in Dandasana with legs and feet together, palms beside the thighs, spine straight. Cue feet flexed and inner thighs rolling slightly in. On an inhale, lengthen the spine and lift the arms up, then hinge from the hips over the legs. Bring the hands to the ankles, the mounds of the toes, or the outer arches of the feet, with elbows bent out to the sides to keep the chest open. Keep the neck long, and in the final pose, press the forehead down toward the knee or the shin. Prioritize the hip hinge and a long spine over depth, micro-bending the knees if the low back or hamstrings are tight, and engaging the quadriceps to help the hamstrings release.",
-    "keyPoints": [
-      "Dandasana: legs/feet together, spine straight",
-      "Feet flexed, inner thighs roll in",
-      "Inhale, lengthen spine, hinge from hips (not the low back)",
-      "Hands to ankles/toes/outer feet, elbows out to keep chest open",
-      "Neck long, forehead toward shin in final pose",
-      "Micro-bend knees if hamstrings/low back are tight; engage quads to release hamstrings"
-    ]
-  },
-  {
-    "id": "asana.cue.setu-bandha-asana",
-    "subject": "Asana",
-    "source": "p.182",
-    "type": "essay",
-    "question": "How would you cue Setu Bandha Asana (Bridge Pose) from lying down to lifting the pelvis?",
-    "modelAnswer": "Have the student lie supine, bend the knees and draw the heels close to the hips, feet hip-width apart directly under the knees. Arms rest alongside the body, palms down, neck neutral, gaze up. On an inhale, cue them to press the feet and arms down and lift the pelvis, ribs, and chest. Have them walk the shoulders underneath (external rotation) and interlace the hands, or hold blocks or a strap. Cue the knees to track forward with the shins vertical, breathe for 5-8 breaths, then roll down slowly. Key safety cues: root through the heels and big-toe mounds to keep the knees from splaying, reach the knees forward to lift higher, and roll the shoulders 'under the chest.'",
-    "keyPoints": [
-      "Supine, knees bent, heels close to hips, feet hip-width under knees",
-      "Inhale: press feet/arms down, lift pelvis, ribs, chest",
-      "Walk shoulders under (external rotation), interlace hands or hold strap",
-      "Knees track forward, shins vertical",
-      "Root heels and big-toe mounds, prevent knees splaying",
-      "Roll shoulders 'under the chest,' roll down slowly to exit"
-    ]
-  },
-  {
-    "id": "asana.cue.sirsasana",
-    "subject": "Asana",
-    "source": "p.167",
-    "type": "essay",
-    "question": "How would you cue Sirsasana (Headstand) for a beginner, step by step, with the necessary safety cues?",
-    "modelAnswer": "Start the student in table top and cue the forearms down with the fingers interlaced, elbows shoulder-width apart, thumbs lifted to support the back of the head. Have them place the crown of the head on the floor, cradled by the hands and supported by the thumbs. Tuck the toes, lift the knees, and walk in to stack the hips over the shoulders as the first step. Second step: lift one foot, then the other, up to the hip. Third step: lift the legs up one by one to straighten fully, toes pointing to the ceiling to activate the legs. Cue them to squeeze the glutes, activate the thighs and calves, and engage the core for a longer, steadier hold. The critical safety cue throughout is that most of the weight stays in the forearms, not the head or neck, with the shoulders set up and the ribs wide; for beginners, use the wall and build the walk-in stack before attempting small floats.",
-    "keyPoints": [
-      "Table top: forearms down, fingers interlaced, elbows shoulder-width, thumbs support back of head",
-      "Crown of head on floor, cradled by hands",
-      "Step 1: walk in, stack hips over shoulders",
-      "Step 2: lift feet to hips one at a time",
-      "Step 3: straighten legs up one by one, toes point to ceiling",
-      "Most weight stays in forearms, not head/neck; use wall to build the stack first"
-    ]
   },
   {
     "id": "asana.mc.level-of-activity",
@@ -341,5 +109,869 @@ window.CONTENT_QUESTIONS = [
     ],
     "answerIndex": 1,
     "explanation": "Its CLASSIFICATION field simply reads 'Kneeling.'"
+  },
+  {
+    "id": "asana.mc.vrikshasana-benefit",
+    "subject": "Asana",
+    "source": "p.148",
+    "type": "mc",
+    "topic": "Vrikshasana — Benefits",
+    "question": "Which of the following is a benefit of Vrkshasana (Tree Pose) as described in the manual?",
+    "choices": [
+      "Improves balance and proprioception",
+      "Improves thoracic rotation and postural organization",
+      "Eases low-back tension and sacral decompression",
+      "Opens the outer-hip and posterior capsule"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual lists improved balance and proprioception, plus hip-knee-foot stability, as core benefits of Tree Pose. The other options describe benefits of Vakrasana, Pavanmuktasana, and Kapotasana respectively."
+  },
+  {
+    "id": "asana.mc.vrikshasana-contraindication",
+    "subject": "Asana",
+    "source": "p.148",
+    "type": "mc",
+    "topic": "Vrikshasana — Contraindications",
+    "question": "According to the manual, which of the following is a contraindication for Vrkshasana (Tree Pose)?",
+    "choices": [
+      "Cervical spondylitis",
+      "Throat or ear infection",
+      "Arthritis in the hips or knees",
+      "Peptic ulcer"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual lists acute ankle/knee/hip injury on the standing side, arthritis in the hips or knees, and vertigo as contraindications. The other conditions are contraindications listed for other poses (Trikonasana, Sarvangasana, and Mandukasana)."
+  },
+  {
+    "id": "asana.mc.natarajasana-benefit",
+    "subject": "Asana",
+    "source": "p.149",
+    "type": "mc",
+    "topic": "Natarajasana — Benefits",
+    "question": "Which benefit does the manual list for Natarajasana (Dancer Pose)?",
+    "choices": [
+      "Stimulates abdominal organs",
+      "Opens hip flexors, chest, shoulders",
+      "Mobilizes the ankles and knees",
+      "Improves frontal-plane hip mobility and groin flexibility"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual credits Dancer Pose with improving balance and focus, opening the hip flexors, chest, and shoulders, and strengthening the posterior chain and standing leg. The other choices are benefits listed for Paschimottanasana, Mandukasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.natarajasana-cueing",
+    "subject": "Asana",
+    "source": "p.149",
+    "type": "mc",
+    "topic": "Natarajasana — Cueing",
+    "question": "In the manual's cueing for Natarajasana (Dancer Pose), what tip is given to help lift the raised leg?",
+    "choices": [
+      "Prioritize hip hinge and long spine before depth",
+      "Set shoulders up and wide ribs to activate the lower body",
+      "Kick the foot into the hand to lift",
+      "Push the floor away and keep ribs from sagging"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual's tips for Dancer Pose say to kick the foot into the hand to lift, keep the pelvis neutral, and lift from the chest. The other tips belong to Parsvottanasana, Sirsasana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.garudasana-contraindication",
+    "subject": "Asana",
+    "source": "p.150",
+    "type": "mc",
+    "topic": "Garudasana — Contraindications",
+    "question": "Which of the following is listed as a contraindication for Garudasana (Eagle Pose)?",
+    "choices": [
+      "Uncontrolled reflux/sinus pressure",
+      "Shoulder pain, impingement",
+      "Cervical spondylitis",
+      "Proximal hamstring tendinopathy"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual lists painful knee or ankle conditions, injuries at legs/hips/lower back, shoulder pain or impingement, and balance issues as contraindications for Eagle Pose. The other options belong to Balasana, Trikonasana, and Paschimottanasana."
+  },
+  {
+    "id": "asana.mc.garudasana-cueing",
+    "subject": "Asana",
+    "source": "p.150",
+    "type": "mc",
+    "topic": "Garudasana — Cueing",
+    "question": "What alignment tip does the manual give for the knees in Garudasana (Eagle Pose)?",
+    "choices": [
+      "Keep knees approximately hip-width apart",
+      "Track the front knee over the ankle toward the 2nd toe",
+      "Knees track forward with shins vertical",
+      "Knees point forward, not to the side"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual's tip for Eagle Pose is to keep the knees pointing forward rather than to the side, and to hug the thighs to the midline. The other cues belong to Dhanurasana, the Warrior poses, and Setu Bandha Asana."
+  },
+  {
+    "id": "asana.mc.virabhadrasana-ii-cueing",
+    "subject": "Asana",
+    "source": "p.151",
+    "type": "mc",
+    "topic": "Virabhadrasana II — Cueing",
+    "question": "According to the manual's instructions for Virabhadrasana II (Warrior II), where should the gaze be directed?",
+    "choices": [
+      "Toward the big toes",
+      "Downward toward the floor",
+      "Softly, with eyes closed",
+      "Over the front middle fingers (drsti)"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual instructs the practitioner to open the arms to shoulder length and gaze over the front middle fingers (drsti) while breathing 5-6 cycles. The other gaze cues belong to Navasana, Padahastasana, and Pranamasana."
+  },
+  {
+    "id": "asana.mc.virabhadrasana-i-benefit",
+    "subject": "Asana",
+    "source": "p.152",
+    "type": "mc",
+    "topic": "Virabhadrasana I — Benefits",
+    "question": "Which benefit is attributed to Virabhadrasana I (Warrior I) in the manual?",
+    "choices": [
+      "Trains scapular control for arm balances and inversions",
+      "Builds single-leg strength and pelvic stability",
+      "Improves thoracic rotation and postural organization",
+      "Decompresses the spine, increasing spinal flexibility"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual states Warrior I builds single-leg strength and pelvic stability, and increases flexibility in the hips while toning the legs, ankles, and feet. The other choices are benefits listed for Kakasana, Vakrasana, and Padahastasana."
+  },
+  {
+    "id": "asana.mc.padahastasana-contraindication",
+    "subject": "Asana",
+    "source": "p.153",
+    "type": "mc",
+    "topic": "Padahastasana — Contraindications",
+    "question": "Which condition is listed as a contraindication for Padahastasana (Standing Forward Fold)?",
+    "choices": [
+      "Throat or ear infection",
+      "Carpal tunnel syndrome",
+      "Acute adductor or hamstring strain",
+      "Acute low-back/disc pain"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual lists acute low-back/disc pain, recent abdominal surgery or hernia, and neck or spinal injury as contraindications for Standing Forward Fold. The other options belong to Sarvangasana, Phalakasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.padahastasana-cueing",
+    "subject": "Asana",
+    "source": "p.153",
+    "type": "mc",
+    "topic": "Padahastasana — Cueing",
+    "question": "The manual's tip for Padahastasana (Standing Forward Fold) suggests which action if you notice hyperextension in the knees?",
+    "choices": [
+      "Root the outer back heel firmly",
+      "Micro bend the knee",
+      "Widen the stance and posteriorly tilt the pelvis",
+      "Tuck the toes for stability"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual's tips for this pose say to micro-bend the knee in case of hyperextension and engage the quads to help the hamstrings release. The other tips belong to the Warrior poses, Makarasana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.trikonasana-benefit",
+    "subject": "Asana",
+    "source": "p.154",
+    "type": "mc",
+    "topic": "Trikonasana — Benefits",
+    "question": "Which of the following benefits is described for Trikonasana (Triangle Pose)?",
+    "choices": [
+      "Deep stretch of the intercostal muscles, increasing elasticity of the diaphragm",
+      "Restorative venous and lymph return with the legs above the heart",
+      "Down-regulates and encourages diaphragmatic breathing",
+      "Trains pelvic control and knee tracking under abduction"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual states Triangle Pose gives an extended lateral stretch of the spine and a deep stretch of the intercostal muscles that increases diaphragm elasticity. The other choices are benefits of Sarvangasana, Mandukasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.trikonasana-contraindication",
+    "subject": "Asana",
+    "source": "p.154",
+    "type": "mc",
+    "topic": "Trikonasana — Contraindications",
+    "question": "According to the manual, which of the following is a contraindication for Trikonasana (Triangle Pose)?",
+    "choices": [
+      "Glaucoma or serious eye pressure conditions",
+      "Cervical spondylitis",
+      "Throat or ear infection",
+      "Carpal tunnel syndrome"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual lists acute hamstring or low-back pain, cervical spondylitis, surgery or pain in the spine/abdomen, and vertigo as contraindications for Triangle Pose. The other choices belong to Adho Mukha Svanasana, Sarvangasana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.tadasana-cueing",
+    "subject": "Asana",
+    "source": "p.155",
+    "type": "mc",
+    "topic": "Tadasana — Cueing",
+    "question": "In the manual's instructions for Tadasana/Samasthiti (Mountain Pose), how should the shoulders be positioned?",
+    "choices": [
+      "Shrugged up toward the ears",
+      "Protracted forward with shoulder blades spread wide",
+      "Rolled back and down (external rotation)",
+      "Internally rotated with palms facing back"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual instructs practitioners to roll the shoulders back and down in external rotation, with broad collarbones and palms facing inside. The other options describe the opposite of the intended alignment or cues used for Plank Pose."
+  },
+  {
+    "id": "asana.mc.parsvottanasana-contraindication",
+    "subject": "Asana",
+    "source": "p.156",
+    "type": "mc",
+    "topic": "Parsvottanasana — Contraindications",
+    "question": "Which of the following is listed as a contraindication for Parsvottanasana (Pyramid Pose)?",
+    "choices": [
+      "Uncontrolled reflux/sinus pressure",
+      "Throat or ear infection",
+      "Acute low-back, spinal disorders or hamstring tendinopathy",
+      "Acute adductor or hamstring strain, groin pain"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual lists acute low-back, spinal disorders or hamstring tendinopathy, plus shoulder pain, injury, or recent surgery, as contraindications for Pyramid Pose. The other options belong to Balasana, Sarvangasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.hasta-uttanasana-benefit",
+    "subject": "Asana",
+    "source": "p.157",
+    "type": "mc",
+    "topic": "Hasta Uttanasana — Benefits",
+    "question": "Which benefit does the manual give for Hasta Uttanasana (Raised Arms Pose)?",
+    "choices": [
+      "Builds core and hip-flexor strength with postural control",
+      "Brings lengthening in the spine",
+      "Improves frontal-plane hip mobility and groin flexibility",
+      "Trains scapular control for arm balances"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual states Raised Arms Pose opens the upper front body and overhead line, brings lengthening in the spine, and helps restore the spine's natural flexibility. The other options are benefits of Navasana, Samakonasana, and Kakasana."
+  },
+  {
+    "id": "asana.mc.pranamasana-contraindication",
+    "subject": "Asana",
+    "source": "p.158",
+    "type": "mc",
+    "topic": "Pranamasana — Contraindications",
+    "question": "According to the manual, which of the following is a contraindication for Pranamasana (Prayer Pose)?",
+    "choices": [
+      "Cervical spondylitis",
+      "Peptic ulcer",
+      "Carpal tunnel syndrome",
+      "Chronic arthritis"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual lists injury or surgery to the legs, knees, feet, and ankles, chronic arthritis, and vertigo as contraindications for Prayer Pose. The other options belong to Trikonasana, Mandukasana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.ashwa-sanchalanasana-cueing",
+    "subject": "Asana",
+    "source": "p.159",
+    "type": "mc",
+    "topic": "Ashwa Sanchalanasana — Cueing",
+    "question": "In the manual's instructions for Ashwa Sanchalanasana (Equestrian Pose), what should happen to the pelvis?",
+    "choices": [
+      "Anterior pelvic tilt with the tailbone lifting",
+      "Square the pelvis toward the front",
+      "Posterior pelvic tilt (tuck in)",
+      "Neutralize the pelvic tilt"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual instructs a posterior pelvic tilt (tuck in) while lifting the chest and softening the ribs. The other cues belong to Cow Pose, Virabhadrasana I, and Sarvangasana."
+  },
+  {
+    "id": "asana.mc.phalakasana-benefit",
+    "subject": "Asana",
+    "source": "p.160",
+    "type": "mc",
+    "topic": "Phalakasana — Benefits",
+    "question": "Which benefit is listed for Phalakasana (Plank Pose)?",
+    "choices": [
+      "Trains scapular control for Chaturanga and inversions",
+      "Restorative venous and lymph return with the legs above the heart",
+      "Eases hip and glute tension and broadens the rib cage",
+      "Improves frontal-plane hip mobility and groin flexibility"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual states Plank Pose builds integrated core-shoulder stability and trains scapular control for Chaturanga and inversions. The other options are benefits of Sarvangasana, Supta Matsyendrasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.adho-mukha-svanasana-contraindication",
+    "subject": "Asana",
+    "source": "p.161",
+    "type": "mc",
+    "topic": "Adho Mukha Svanasana — Contraindications",
+    "question": "Which of the following is a contraindication for Adho Mukha Svanasana (Downward Facing Dog) according to the manual?",
+    "choices": [
+      "Chronic arthritis",
+      "Acute adductor or hamstring strain",
+      "Glaucoma or serious eye pressure conditions",
+      "Cervical spondylitis"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual notes that head-down positions like Downward Dog aggravate glaucoma or serious eye pressure conditions, alongside acute wrist/shoulder pain and high blood pressure or late pregnancy. The other options belong to Pranamasana, Samakonasana, and Trikonasana."
+  },
+  {
+    "id": "asana.mc.adho-mukha-svanasana-cueing",
+    "subject": "Asana",
+    "source": "p.161",
+    "type": "mc",
+    "topic": "Adho Mukha Svanasana — Cueing",
+    "question": "What cueing tip does the manual give for Adho Mukha Svanasana (Downward Facing Dog) regarding the heels?",
+    "choices": [
+      "Root the heels and big-toe mounds firmly",
+      "Keep the heels close to the sitting bones",
+      "Prioritize spine length over heel-down",
+      "Heels in, toes out"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual's tip is to prioritize spine length over getting the heels down, and to micro-bend the knee if the heels don't reach the mat. The other tips belong to Setu Bandha Asana, Chakrasana, and Makarasana."
+  },
+  {
+    "id": "asana.mc.vajrasana-benefit",
+    "subject": "Asana",
+    "source": "p.162",
+    "type": "mc",
+    "topic": "Vajrasana — Benefits",
+    "question": "Which benefit does the manual attribute to Vajrasana (Thunderbolt Pose)?",
+    "choices": [
+      "Stable seat for breath, mantra, meditation",
+      "Deep stretch of the intercostal muscles",
+      "Trains scapular control for arm balances",
+      "Restorative venous and lymph return"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual describes Thunderbolt Pose as a stable seat for breath, mantra, and meditation that encourages upright posture and calm focus. The other options are benefits listed for Trikonasana, Kakasana, and Sarvangasana."
+  },
+  {
+    "id": "asana.mc.balasana-contraindication",
+    "subject": "Asana",
+    "source": "p.163",
+    "type": "mc",
+    "topic": "Balasana — Contraindications",
+    "question": "Which of the following is listed as a contraindication for Balasana (Child Pose)?",
+    "choices": [
+      "Acute adductor or hamstring strain",
+      "Uncontrolled reflux/sinus pressure",
+      "Carpal tunnel syndrome",
+      "Cervical spondylitis"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual lists acute knee pain/injury, doing a restorative version in pregnancy, and uncontrolled reflux/sinus pressure as contraindications for Child Pose. The other options belong to Samakonasana, Phalakasana, and Trikonasana."
+  },
+  {
+    "id": "asana.mc.balasana-cueing",
+    "subject": "Asana",
+    "source": "p.163",
+    "type": "mc",
+    "topic": "Balasana — Cueing",
+    "question": "What modification does the manual suggest in Balasana (Child Pose) if the hips don't meet the heels?",
+    "choices": [
+      "Micro bend the knee",
+      "Widen the feet and posteriorly tilt",
+      "Place a support under the hip",
+      "Add a bolster or blanket"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual's tip states that if the hips don't meet the heels, a bolster or blanket should be added, and the knees can be widened for belly/low-back space. The other tips belong to Padahastasana, Makarasana, and Kapotasana."
+  },
+  {
+    "id": "asana.mc.ustrasana-contraindication",
+    "subject": "Asana",
+    "source": "p.164",
+    "type": "mc",
+    "topic": "Ustrasana — Contraindications",
+    "question": "Which of the following groups is specifically named as a contraindication for Ustrasana (Camel Pose)?",
+    "choices": [
+      "Senior citizens, pregnant women, postnatal women, women during menstrual cramps",
+      "Chronic arthritis sufferers",
+      "Those with throat or ear infection",
+      "Those with acute adductor or hamstring strain"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual names senior citizens, pregnant women, postnatal women, and women during menstrual cramps as populations who should avoid Camel Pose, alongside knee/neck/spine injuries and dizziness. The other options belong to Pranamasana, Sarvangasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.ustrasana-cueing",
+    "subject": "Asana",
+    "source": "p.164",
+    "type": "mc",
+    "topic": "Ustrasana — Cueing",
+    "question": "What tip does the manual give to avoid lumbar jamming in Ustrasana (Camel Pose)?",
+    "choices": [
+      "Roll the inner thighs slightly in, keep the front ribs soft",
+      "Prioritize hip hinge and long spine before depth",
+      "Push the floor away and keep ribs from sagging",
+      "Root heels and big-toe mounds, keep knees from splaying"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual's tip for Camel Pose is to lengthen up before going back, and roll the inner thighs slightly in with soft front ribs to avoid lumbar jam. The other tips belong to Parsvottanasana, Phalakasana, and Setu Bandha Asana."
+  },
+  {
+    "id": "asana.mc.marjariasana-bitilasana-cueing",
+    "subject": "Asana",
+    "source": "p.165",
+    "type": "mc",
+    "topic": "Marjariasana/Bitilasana — Cueing",
+    "question": "According to the manual's instructions for Marjariasana/Bitilasana (Cat Pose/Cow Pose), which action pairs with the inhale (Cow)?",
+    "choices": [
+      "Tailbone tucks, navel lifts, shoulder blades protract",
+      "Tailbone lifts, belly softens, chest forward, shoulder blades retract",
+      "Hips push back and up, spine extends",
+      "Knees track forward, shins vertical"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual pairs the inhale with Cow: tailbone lifts, belly softens, chest moves forward, and shoulder blades retract. The first option describes the exhale/Cat action, and the others belong to Downward Dog and Setu Bandha Asana."
+  },
+  {
+    "id": "asana.mc.kakasana-benefit",
+    "subject": "Asana",
+    "source": "p.166",
+    "type": "mc",
+    "topic": "Kakasana — Benefits",
+    "question": "Which benefit is listed for Kakasana (Crow Pose)?",
+    "choices": [
+      "Restorative venous and lymph return with legs above the heart",
+      "Deep stretch of the intercostal muscles",
+      "Trains scapular control (protraction) for arm balances/inversions",
+      "Eases low-back tension and sacral decompression"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual states Crow Pose builds shoulder-core integration and trains scapular control (protraction) for arm balances and inversions. The other choices belong to Sarvangasana, Trikonasana, and Pavanmuktasana."
+  },
+  {
+    "id": "asana.mc.kakasana-cueing",
+    "subject": "Asana",
+    "source": "p.166",
+    "type": "mc",
+    "topic": "Kakasana — Cueing",
+    "question": "What tip does the manual give regarding gaze direction in Kakasana (Crow Pose)?",
+    "choices": [
+      "Gaze softly with the eyes closed",
+      "Gaze over the front middle fingers",
+      "Gaze downward",
+      "Gaze forward (not down)"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual's tip for Crow Pose is to gaze forward, not down, while squeezing the knees into the arms for stability. The other gaze cues belong to Pranamasana, Virabhadrasana II, and Padahastasana."
+  },
+  {
+    "id": "asana.mc.sirsasana-contraindication",
+    "subject": "Asana",
+    "source": "p.167",
+    "type": "mc",
+    "topic": "Sirsasana — Contraindications",
+    "question": "Which of the following is listed as a contraindication for Sirsasana (Headstand)?",
+    "choices": [
+      "Peptic ulcer",
+      "Acute adductor or hamstring strain",
+      "Carpal tunnel syndrome",
+      "Glaucoma/retinal issues"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual lists vertigo, severe headache, migraine, and glaucoma/retinal issues among the contraindications for Headstand, along with pregnancy and hypertension. The other options belong to Mandukasana, Samakonasana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.sirsasana-benefit",
+    "subject": "Asana",
+    "source": "p.167",
+    "type": "mc",
+    "topic": "Sirsasana — Benefits",
+    "question": "Which benefit does the manual attribute to Sirsasana (Headstand)?",
+    "choices": [
+      "Down-regulates and encourages diaphragmatic breathing",
+      "Eases hip and glute tension and broadens the rib cage",
+      "Brings the best blood circulation all over the body, especially to vital organs",
+      "Trains pelvic control and knee tracking under abduction"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual credits Headstand with bringing the best blood circulation to the whole body, especially vital organs, and stimulating the glandular systems. The other choices are benefits of Mandukasana, Supta Matsyendrasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.kapotasana-cueing",
+    "subject": "Asana",
+    "source": "p.168",
+    "type": "mc",
+    "topic": "Kapotasana — Cueing",
+    "question": "In the manual's instructions for Kapotasana (Pigeon Pose), where should the front knee be placed?",
+    "choices": [
+      "Behind the hip, with the top of the foot down",
+      "Stacked directly over the ankle",
+      "In the center between the palms",
+      "Wide of the hip, with toes pointing out"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual instructs stepping the front leg forward, bending the knee, and placing it in the center between the palms, with the back leg sliding straight behind. The other placements describe Anjaneyasana, the Warrior poses, and Mandukasana."
+  },
+  {
+    "id": "asana.mc.anjaneyasana-benefit",
+    "subject": "Asana",
+    "source": "p.169",
+    "type": "mc",
+    "topic": "Anjaneyasana — Benefits",
+    "question": "Which benefit is listed for Anjaneyasana (Low Lunge/Crescent Moon Pose)?",
+    "choices": [
+      "Trains rib-pelvis organization for safer backbends",
+      "Trains scapular control for arm balances",
+      "Eases low-back tension and sacral decompression",
+      "Restorative venous and lymph return"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual states Low Lunge opens the hip flexors, builds single-leg stability, and trains rib-pelvis organization for safer backbends. The other choices are benefits of Kakasana, Pavanmuktasana, and Sarvangasana."
+  },
+  {
+    "id": "asana.mc.ashtanga-namaskar-contraindication",
+    "subject": "Asana",
+    "source": "p.170",
+    "type": "mc",
+    "topic": "Ashtanga Namaskar — Contraindications",
+    "question": "Which of the following is a contraindication for Ashtanga Namaskar (Eight-Limbed Pose)?",
+    "choices": [
+      "Acute adductor or hamstring strain",
+      "Peptic ulcer",
+      "Symptomatic low-back/spondylolisthesis",
+      "Throat or ear infection"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual lists shoulder impingement, elbow tendinopathy or wrist pain, symptomatic low-back/spondylolisthesis, and cervical issues as contraindications for Eight-Limbed Pose. The other options belong to Samakonasana, Mandukasana, and Sarvangasana."
+  },
+  {
+    "id": "asana.mc.bhujangasana-cueing",
+    "subject": "Asana",
+    "source": "p.171",
+    "type": "mc",
+    "topic": "Bhujangasana — Cueing",
+    "question": "What tip does the manual give to avoid lumbar jamming in Bhujangasana (Cobra Pose)?",
+    "choices": [
+      "Kick more than you pull",
+      "Root heels and big-toe mounds, keep knees from splaying",
+      "Push the floor away and keep ribs from sagging",
+      "Use upper back muscles to lift, not the lower back"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual's tip for Cobra Pose is to pull the chest forward as much as up, using the upper back muscles to lift rather than the lower back. The other tips belong to Dhanurasana, Setu Bandha Asana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.dhanurasana-benefit",
+    "subject": "Asana",
+    "source": "p.172",
+    "type": "mc",
+    "topic": "Dhanurasana — Benefits",
+    "question": "Which benefit does the manual list for Dhanurasana (Bow Pose)?",
+    "choices": [
+      "Strengthens the back line",
+      "Trains pelvic control and knee tracking under abduction",
+      "Restorative venous and lymph return",
+      "Down-regulates and encourages diaphragmatic breathing"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual states Bow Pose strengthens the back line, opens the hip flexors and chest, and improves thoracic extension and posture. The other options are benefits of Samakonasana, Sarvangasana, and Mandukasana."
+  },
+  {
+    "id": "asana.mc.dhanurasana-contraindication",
+    "subject": "Asana",
+    "source": "p.172",
+    "type": "mc",
+    "topic": "Dhanurasana — Contraindications",
+    "question": "Which of the following is a contraindication for Dhanurasana (Bow Pose)?",
+    "choices": [
+      "Carpal tunnel syndrome",
+      "Throat or ear infection",
+      "Acute adductor or hamstring strain",
+      "Severe sciatica"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual lists symptomatic low-back/SI pain, spondylolisthesis, hernia, and severe sciatica as contraindications for Bow Pose, along with quad tendinopathy and recent surgery. The other options belong to Phalakasana, Sarvangasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.mandukasana-benefit",
+    "subject": "Asana",
+    "source": "p.173",
+    "type": "mc",
+    "topic": "Mandukasana — Benefits",
+    "question": "Which benefit is listed for Mandukasana (Frog Pose)?",
+    "choices": [
+      "Gentle visceral massage that supports digestion and relieves gas/bloating",
+      "Restorative venous and lymph return",
+      "Trains scapular control for arm balances",
+      "Deep stretch of the intercostal muscles"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual describes Frog Pose as providing a gentle visceral massage that supports digestion and relieves gas or bloating, and encourages diaphragmatic breathing. The other choices are benefits of Sarvangasana, Kakasana, and Trikonasana."
+  },
+  {
+    "id": "asana.mc.makarasana-contraindication",
+    "subject": "Asana",
+    "source": "p.174",
+    "type": "mc",
+    "topic": "Makarasana — Contraindications",
+    "question": "Which of the following is a contraindication for Makarasana (Crocodile Pose)?",
+    "choices": [
+      "Cervical spondylitis",
+      "Sinus congestion/reflux",
+      "Carpal tunnel syndrome",
+      "Acute adductor or hamstring strain"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual lists pregnancy or recent abdominal surgery/hernia, acute shoulder pain, and sinus congestion/reflux as contraindications for Crocodile Pose. The other options belong to Trikonasana, Phalakasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.gomukhasana-cueing",
+    "subject": "Asana",
+    "source": "p.175",
+    "type": "mc",
+    "topic": "Gomukhasana — Cueing",
+    "question": "What tip does the manual give for Gomukhasana (Cow Face Pose)?",
+    "choices": [
+      "Root the outer back heel well on the mat",
+      "Push the floor away and keep ribs from sagging",
+      "Prioritize knee comfort; option to choose half Gomukhasana",
+      "Gaze forward, not down"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual's tip for Cow Face Pose is to prioritize knee comfort and consider the half variation, while keeping the spine tall before deepening the shoulder or hip stretch. The other tips belong to the Warrior poses, Phalakasana, and Kakasana."
+  },
+  {
+    "id": "asana.mc.paschimottanasana-contraindication",
+    "subject": "Asana",
+    "source": "p.176",
+    "type": "mc",
+    "topic": "Paschimottanasana — Contraindications",
+    "question": "Which of the following is a contraindication for Paschimottanasana (Sitting Forward Bend)?",
+    "choices": [
+      "Carpal tunnel syndrome",
+      "Sinus congestion/reflux",
+      "Proximal hamstring tendinopathy",
+      "Cervical spondylitis"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual lists slipped discs, sciatica, advanced spondylitis, hernia, and proximal hamstring tendinopathy as contraindications for Sitting Forward Bend. The other options belong to Phalakasana, Makarasana, and Trikonasana."
+  },
+  {
+    "id": "asana.mc.paschimottanasana-benefit",
+    "subject": "Asana",
+    "source": "p.176",
+    "type": "mc",
+    "topic": "Paschimottanasana — Benefits",
+    "question": "Which benefit does the manual attribute to Paschimottanasana (Sitting Forward Bend)?",
+    "choices": [
+      "Restorative venous and lymph return",
+      "Stimulates abdominal organs",
+      "Trains scapular control for arm balances",
+      "Deep stretch of intercostal muscles, increasing diaphragm elasticity"
+    ],
+    "answerIndex": 1,
+    "explanation": "The manual credits Sitting Forward Bend with lengthening the posterior chain, increasing spinal flexibility, and stimulating the abdominal organs. The other options are benefits of Sarvangasana, Kakasana, and Trikonasana."
+  },
+  {
+    "id": "asana.mc.vakrasana-cueing",
+    "subject": "Asana",
+    "source": "p.177",
+    "type": "mc",
+    "topic": "Vakrasana — Cueing",
+    "question": "In the manual's tips for Vakrasana (Sitting Spinal Twist), what should come before the twist itself?",
+    "choices": [
+      "A posterior pelvic tilt",
+      "Rolling the shoulders under the chest",
+      "Length, turning from the lumbar and thoracic spine, not just the neck",
+      "A deep exhale followed by a forward hinge"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual's tip for Sitting Spinal Twist is to establish length before twisting, turning from the lumbar and thoracic spine rather than just the neck. The other tips belong to Ashwa Sanchalanasana, Setu Bandha Asana, and Paschimottanasana."
+  },
+  {
+    "id": "asana.mc.samakonasana-contraindication",
+    "subject": "Asana",
+    "source": "p.178",
+    "type": "mc",
+    "topic": "Samakonasana — Contraindications",
+    "question": "Which of the following is a contraindication for Samakonasana (Side Split)?",
+    "choices": [
+      "Throat or ear infection",
+      "Cervical spondylitis",
+      "Knee instability/medial knee pain",
+      "Carpal tunnel syndrome"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual lists acute adductor or hamstring strain, knee instability or medial knee pain, and lumbar pain or spine injury as contraindications for Side Split. The other options belong to Sarvangasana, Trikonasana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.navasana-benefit",
+    "subject": "Asana",
+    "source": "p.179",
+    "type": "mc",
+    "topic": "Navasana — Benefits",
+    "question": "Which benefit is listed for Navasana/Naukasana (Boat Pose)?",
+    "choices": [
+      "Deep stretch of the intercostal muscles",
+      "Down-regulates and encourages diaphragmatic breathing",
+      "Opens the outer-hip and posterior capsule",
+      "Prepares for arm balances/inversions via midline integration"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual states Boat Pose builds core and hip-flexor strength, trains lumbopelvic stability, and prepares the body for arm balances and inversions through midline integration. The other choices are benefits of Trikonasana, Mandukasana, and Kapotasana."
+  },
+  {
+    "id": "asana.mc.navasana-cueing",
+    "subject": "Asana",
+    "source": "p.179",
+    "type": "mc",
+    "topic": "Navasana — Cueing",
+    "question": "What cue does the manual give to help balance in Navasana/Naukasana (Boat Pose)?",
+    "choices": [
+      "Root the heels and big-toe mounds firmly",
+      "Push the floor away and keep ribs from sagging",
+      "Think 'sternum forward, sternum heavy' to balance on the sit bones",
+      "Gaze forward, not down"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual's tip for Boat Pose is to think 'sternum forward, sternum heavy' to help balance on the sit bones, and to lengthen up before lifting the legs. The other tips belong to Setu Bandha Asana, Phalakasana, and Kakasana."
+  },
+  {
+    "id": "asana.mc.matsyasana-contraindication",
+    "subject": "Asana",
+    "source": "p.180",
+    "type": "mc",
+    "topic": "Matsyasana — Contraindications",
+    "question": "Which of the following is a contraindication for Matsyasana (Fish Pose)?",
+    "choices": [
+      "Sinus congestion/reflux",
+      "Carpal tunnel syndrome",
+      "Glaucoma, vertigo, headache, migraine, nausea",
+      "Acute adductor or hamstring strain"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual lists injury at the neck/head/shoulders/ribcage, symptomatic low back or shoulder impingement, and glaucoma, vertigo, headache, migraine, or nausea as contraindications for Fish Pose. The other options belong to Makarasana, Phalakasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.savasana-benefit",
+    "subject": "Asana",
+    "source": "p.181",
+    "type": "mc",
+    "topic": "Savasana — Benefits",
+    "question": "Which benefit is listed for Savasana (Corpse Pose)?",
+    "choices": [
+      "Reduces heart/respiratory rate, improves recovery",
+      "Trains scapular control for arm balances",
+      "Deep stretch of the intercostal muscles",
+      "Improves frontal-plane hip mobility and groin flexibility"
+    ],
+    "answerIndex": 0,
+    "explanation": "The manual states Corpse Pose down-regulates the nervous system, reduces heart and respiratory rate, and improves recovery. The other choices are benefits of Kakasana, Trikonasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.savasana-contraindication",
+    "subject": "Asana",
+    "source": "p.181",
+    "type": "mc",
+    "topic": "Savasana — Contraindications",
+    "question": "Which of the following is listed as a contraindication for Savasana (Corpse Pose)?",
+    "choices": [
+      "Peptic ulcer",
+      "Cervical spondylitis",
+      "Back injury or recent abdominal surgery",
+      "Carpal tunnel syndrome"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual's only listed contraindication for Corpse Pose is back injury or having undergone recent abdominal surgery. The other options belong to Mandukasana, Trikonasana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.setu-bandha-asana-cueing",
+    "subject": "Asana",
+    "source": "p.182",
+    "type": "mc",
+    "topic": "Setu Bandha Asana — Cueing",
+    "question": "According to the manual's instructions for Setu Bandha Asana (Bridge Pose), how should the shoulders move?",
+    "choices": [
+      "Set the shoulders up with wide ribs",
+      "Protract the shoulder blades and look down",
+      "Roll the shoulders back and down",
+      "Walk the shoulders under (external rotation), interlace hands or hold blocks/strap"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual instructs walking the shoulders under in external rotation and interlacing the hands or holding blocks/strap once the pelvis and chest are lifted. The other cues belong to Sirsasana, Phalakasana, and Tadasana."
+  },
+  {
+    "id": "asana.mc.pavanmuktasana-benefit",
+    "subject": "Asana",
+    "source": "p.183",
+    "type": "mc",
+    "topic": "Pavanmuktasana — Benefits",
+    "question": "Which benefit is listed for Pavanmuktasana (Wind Releasing Pose)?",
+    "choices": [
+      "Trains scapular control for arm balances",
+      "Restorative venous and lymph return",
+      "Deep stretch of the intercostal muscles",
+      "Helps relieving headaches and migraines"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual credits Wind Releasing Pose with easing low-back tension, supporting digestion, and helping relieve headaches and migraines. The other choices are benefits of Kakasana, Sarvangasana, and Trikonasana."
+  },
+  {
+    "id": "asana.mc.supta-matsyendrasana-contraindication",
+    "subject": "Asana",
+    "source": "p.184",
+    "type": "mc",
+    "topic": "Supta Matsyendrasana — Contraindications",
+    "question": "Which of the following is a contraindication for Supta Matsyendrasana (Supine Spinal Twist)?",
+    "choices": [
+      "Sinus congestion/reflux",
+      "Cervical spondylitis",
+      "Acute disc herniation or sharp sciatic pain",
+      "Carpal tunnel syndrome"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual lists acute disc herniation or sharp sciatic pain, pregnancy in the second/third trimester, and recent abdominal or spinal surgery as contraindications for the Supine Spinal Twist. The other options belong to Makarasana, Trikonasana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.sarvangasana-cueing",
+    "subject": "Asana",
+    "source": "p.185",
+    "type": "mc",
+    "topic": "Sarvangasana — Cueing",
+    "question": "What tip does the manual give to protect the neck in Sarvangasana (Shoulder Stand)?",
+    "choices": [
+      "Prioritize spine length over heel-down",
+      "Root the heels and big-toe mounds firmly",
+      "Most weight on the upper arms/shoulders, not the neck",
+      "Push the floor away and keep ribs from sagging"
+    ],
+    "answerIndex": 2,
+    "explanation": "The manual's tip for Shoulder Stand is to keep most of the weight on the upper arms and shoulders, not the neck, and to keep the elbows hugged in. The other tips belong to Adho Mukha Svanasana, Setu Bandha Asana, and Phalakasana."
+  },
+  {
+    "id": "asana.mc.sarvangasana-contraindication",
+    "subject": "Asana",
+    "source": "p.185",
+    "type": "mc",
+    "topic": "Sarvangasana — Contraindications",
+    "question": "Which of the following is a contraindication for Sarvangasana (Shoulder Stand)?",
+    "choices": [
+      "Sinus congestion/reflux",
+      "Carpal tunnel syndrome",
+      "Acute adductor or hamstring strain",
+      "Throat or ear infection"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual lists cervical spine issues, glaucoma/retinal problems, uncontrolled hypertension, and throat or ear infection as contraindications for Shoulder Stand. The other options belong to Makarasana, Phalakasana, and Samakonasana."
+  },
+  {
+    "id": "asana.mc.chakrasana-benefit",
+    "subject": "Asana",
+    "source": "p.186",
+    "type": "mc",
+    "topic": "Chakrasana — Benefits",
+    "question": "Which benefit does the manual attribute to Chakrasana (Wheel Pose)?",
+    "choices": [
+      "Deep stretch of the intercostal muscles",
+      "Down-regulates and encourages diaphragmatic breathing",
+      "Restorative venous and lymph return",
+      "Builds shoulder-core integration and spinal extension control"
+    ],
+    "answerIndex": 3,
+    "explanation": "The manual states Wheel Pose opens the front body, builds shoulder-core integration and spinal extension control, and counters prolonged sitting or kyphotic posture. The other choices are benefits of Trikonasana, Mandukasana, and Sarvangasana."
   }
 ];
