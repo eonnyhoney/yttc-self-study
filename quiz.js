@@ -102,9 +102,34 @@ var Quiz = (function () {
     return shuffle(candidates, rng).slice(0, 3);
   }
 
+  // Exam-importance weighting (see scripts/build_importance.py). Terms that
+  // actually appear in the exam scope come up most often; plain English reading
+  // vocabulary still appears, just less. Entries with no tier weigh 1.
+  var IMPORTANCE_WEIGHT = {
+    core: 4,
+    important: 2,
+    reference: 1
+  };
+
+  function importanceWeight(entry) {
+    return IMPORTANCE_WEIGHT[entry.importance] || 1;
+  }
+
   function pickNextEntry(pool, rng) {
     rng = rng || Math.random;
-    return pool[Math.floor(rng() * pool.length)];
+    var weights = [];
+    var total = 0;
+    pool.forEach(function (e) {
+      var w = importanceWeight(e);
+      weights.push(w);
+      total += w;
+    });
+    var r = rng() * total;
+    for (var i = 0; i < pool.length; i++) {
+      r -= weights[i];
+      if (r < 0) return pool[i];
+    }
+    return pool[pool.length - 1];
   }
 
   function generateQuestion(entry, categoryPool, fullPool, lang, rng) {
@@ -126,9 +151,11 @@ var Quiz = (function () {
   }
 
   return {
+    IMPORTANCE_WEIGHT: IMPORTANCE_WEIGHT,
     shuffle: shuffle,
     filterByCategories: filterByCategories,
     filterByIds: filterByIds,
+    importanceWeight: importanceWeight,
     pickDistractors: pickDistractors,
     pickNextEntry: pickNextEntry,
     generateQuestion: generateQuestion
