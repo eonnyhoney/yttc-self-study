@@ -1,10 +1,13 @@
 var Storage = (function () {
   var STORAGE_KEY = 'ttc-vocab-quiz-progress-v1';
+  // Content quiz progress is a different shape ({streak, seen} per item, not a
+  // wrong-set), so it gets its own key rather than sharing the vocab one.
+  var CONTENT_KEY = 'ttc-content-quiz-progress-v1';
 
-  function load(store) {
+  function load(store, key) {
     var raw;
     try {
-      raw = store.getItem(STORAGE_KEY);
+      raw = store.getItem(key || STORAGE_KEY);
     } catch (e) {
       return {};
     }
@@ -17,9 +20,9 @@ var Storage = (function () {
     }
   }
 
-  function save(store, progress) {
+  function save(store, progress, key) {
     try {
-      store.setItem(STORAGE_KEY, JSON.stringify(progress));
+      store.setItem(key || STORAGE_KEY, JSON.stringify(progress));
     } catch (e) {
       // localStorage can throw (e.g. Safari SecurityError on file:// origin).
       // Progress persistence is best-effort; the quiz must keep working without it.
@@ -46,6 +49,7 @@ var Storage = (function () {
 
   return {
     STORAGE_KEY: STORAGE_KEY,
+    CONTENT_KEY: CONTENT_KEY,
     load: load,
     save: save,
     recordAnswer: recordAnswer,

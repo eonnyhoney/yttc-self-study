@@ -3,13 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>YTTC 단어 퀴즈</title>
+  <title>YTTC 스터디</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>YTTC 단어 퀴즈</h1>
+  <h1>YTTC 스터디</h1>
 
-  <section id="setup">
+  <section id="mode-select">
+    <h2>무엇을 공부할까요?</h2>
+    <div class="mode-cards">
+      <button id="mode-vocab-btn" class="mode-card">
+        <span class="mode-title">단어 퀴즈</span>
+        <span class="mode-desc">매뉴얼 용어 915개. 원문과 뜻을 양방향으로.</span>
+      </button>
+      <button id="mode-content-btn" class="mode-card">
+        <span class="mode-title">내용 퀴즈</span>
+        <span class="mode-desc">시험 범위 중심. 반복할수록 어려운 형식으로.</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="setup" hidden>
     <h2>범위 선택</h2>
     <div id="category-filters"></div>
     <div id="lang-toggle">
@@ -19,6 +33,15 @@
     <button id="start-btn">퀴즈 시작</button>
     <button id="wrong-only-btn">틀린 것만 다시 풀기</button>
     <p id="wrong-only-notice" hidden>틀린 문제가 없습니다</p>
+    <button id="vocab-back-btn" class="ghost">← 모드 선택</button>
+  </section>
+
+  <section id="content-setup" hidden>
+    <h2>과목 선택</h2>
+    <div id="subject-filters"></div>
+    <p id="mastery-indicator"></p>
+    <button id="content-start-btn">퀴즈 시작</button>
+    <button id="content-back-btn" class="ghost">← 모드 선택</button>
   </section>
 
   <section id="quiz" hidden>
@@ -31,9 +54,41 @@
     <button id="quit-btn">종료</button>
   </section>
 
+  <section id="content-quiz" hidden>
+    <p id="content-progress"></p>
+    <p id="content-label"></p>
+    <p id="content-prompt"></p>
+    <div id="content-choices"></div>
+
+    <div id="content-selfcheck" hidden>
+      <p id="content-note"></p>
+      <textarea id="content-answer" rows="5" placeholder="여기에 답을 써 보세요 (저장되지 않습니다)"></textarea>
+      <button id="content-reveal-btn">모범답안 보기</button>
+    </div>
+
+    <div id="content-model" hidden>
+      <h3>모범답안</h3>
+      <pre id="content-model-answer"></pre>
+      <h3>체크리스트</h3>
+      <div id="content-keypoints"></div>
+      <p class="selfgrade-question">스스로 채점하면 어땠나요?</p>
+      <button id="content-got-it-btn">맞혔다</button>
+      <button id="content-missed-btn" class="ghost">놓쳤다</button>
+    </div>
+
+    <div id="content-feedback" hidden></div>
+    <button id="content-next-btn" hidden>다음 문제</button>
+    <button id="content-quit-btn">종료</button>
+  </section>
+
   <script src="data/vocab.js"></script>
+  <script src="data/knowledge-units.js"></script>
+  <script src="data/content-questions.js"></script>
   <script src="quiz.js"></script>
+  <script src="content-quiz.js"></script>
+  <script src="srs.js"></script>
   <script src="storage.js"></script>
   <script src="app.js"></script>
+  <script src="content-app.js"></script>
 </body>
 </html>

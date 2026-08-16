@@ -1,3 +1,12 @@
+// Shows one top-level section and hides the rest. Shared by the vocab quiz
+// (below) and the content quiz (content-app.js) so only one screen is ever up.
+window.showSection = function (id) {
+  ['mode-select', 'setup', 'content-setup', 'quiz', 'content-quiz'].forEach(function (s) {
+    var el = document.getElementById(s);
+    if (el) el.hidden = (s !== id);
+  });
+};
+
 (function () {
   var CATEGORIES = Array.from(new Set(window.VOCAB.map(function (e) { return e.category; })));
 
@@ -24,6 +33,8 @@
   var feedbackEl = document.getElementById('feedback');
   var nextBtn = document.getElementById('next-btn');
   var quitBtn = document.getElementById('quit-btn');
+  var modeVocabBtn = document.getElementById('mode-vocab-btn');
+  var vocabBackBtn = document.getElementById('vocab-back-btn');
 
   function buildCategoryIndex() {
     var idx = {};
@@ -75,8 +86,7 @@
     state.pool = pool;
     var checkedLang = langToggleEl.querySelector('input[name=lang]:checked');
     state.lang = checkedLang ? checkedLang.value : 'ko';
-    setupEl.hidden = true;
-    quizEl.hidden = false;
+    window.showSection('quiz');
     nextQuestion();
   }
 
@@ -153,9 +163,17 @@
 
   nextBtn.addEventListener('click', nextQuestion);
 
+  modeVocabBtn.addEventListener('click', function () {
+    window.showSection('setup');
+    updateWrongOnlyButtonState();
+  });
+
+  vocabBackBtn.addEventListener('click', function () {
+    window.showSection('mode-select');
+  });
+
   quitBtn.addEventListener('click', function () {
-    quizEl.hidden = true;
-    setupEl.hidden = false;
+    window.showSection('setup');
     updateWrongOnlyButtonState();
   });
 
@@ -163,4 +181,5 @@
   renderFilters();
   updateStartButtonState();
   updateWrongOnlyButtonState();
+  window.showSection('mode-select');
 })();
