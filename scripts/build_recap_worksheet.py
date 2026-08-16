@@ -3,9 +3,12 @@ worksheet: blanks to write on, answers collapsed per page underneath. Reuses
 the same cloze data the content quiz draws from, so the worksheet can never
 drift out of sync with what the quiz actually asks.
 """
-import html
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from nav import esc, render_nav_shell, render_lnb, HEAD_LINKS, BODY_SCRIPT  # noqa: E402
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(BASE, 'data', 'content-source.json')
@@ -19,14 +22,6 @@ PAGE_TITLES = {
     'p.217': 'Prana & Kundalini',
     'p.218': 'Meditation Lab',
 }
-
-
-def esc(s):
-    # quote=True (the default) so this is always safe to place inside a
-    # double-quoted HTML attribute, not just in text content. A blank whose
-    # answer contains a literal '"' (e.g. 30") broke data-answer="..." when
-    # this used quote=False.
-    return html.escape(str(s if s is not None else ''))
 
 
 def render_blank_group(n, answer, blank_id, unit_id):
@@ -121,22 +116,20 @@ PAGE_TEMPLATE = """<!doctype html>
 <title>YTTC Recap Worksheet</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="notes.css">
+""" + HEAD_LINKS + """
 <link rel="stylesheet" href="worksheet.css">
 </head>
 <body class="notes-page">
-<header class="n-header">
-  <nav class="n-toc">
-    <a href="index.html" class="n-logo">YTTC Study</a>
-    {toc}
-    <a href="index.html" class="n-back">← Back to quiz</a>
-  </nav>
+{nav}
+<div class="n-header-block">
   <h1>Recap Fill-in-the-Blank</h1>
   <p class="n-sub">The 5 recap pages, blanked out. Fill from memory, then open each page's answers to check.</p>
-</header>
+</div>
 {sections}
 <script src="storage.js"></script>
 <script src="srs.js"></script>
 <script src="worksheet.js"></script>
+""" + BODY_SCRIPT + """
 </body>
 </html>
 """
@@ -151,16 +144,17 @@ def main():
     for u in cloze:
         by_page.setdefault(u['source'], []).append(u)
 
-    toc = ''.join(
-        '<a href="#' + p.replace('.', '-') + '">' + esc(PAGE_TITLES[p]) + '</a>'
+    lnb = render_lnb([
+        (PAGE_TITLES[p], '#' + p.replace('.', '-'))
         for p in PAGE_ORDER
-    )
+    ])
+    nav = render_nav_shell('recap-worksheet.html', lnb)
     sections = ''.join(
         '<div id="' + p.replace('.', '-') + '">' + render_page_section(p, by_page.get(p, [])) + '</div>'
         for p in PAGE_ORDER
     )
 
-    page = PAGE_TEMPLATE.format(toc=toc, sections=sections)
+    page = PAGE_TEMPLATE.format(nav=nav, sections=sections)
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write(page)
     print('wrote', OUT, '(%d bytes, %d sentences)' % (len(page), len(cloze)))

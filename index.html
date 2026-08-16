@@ -5,9 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>YTTC Study</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gnb.css">
 </head>
 <body>
-  <h1>YTTC Study</h1>
+  <header id="nav-shell">
+    <nav class="gnb">
+      <a href="index.html" class="gnb-logo">YTTC Study</a>
+      <div class="gnb-links">
+        <a href="index.html" class="active">Multiple Choice Quiz</a>
+        <a href="recap-worksheet.html">Fill-in-the-Blank Quiz</a>
+        <a href="notes.html">Summary Notes</a>
+      </div>
+    </nav>
+  </header>
 
   <section id="mode-select">
     <h2>What would you like to study?</h2>
@@ -20,14 +30,6 @@
         <span class="mode-title">Content</span>
         <span class="mode-desc">Exam scope. Gets harder as you get it right.</span>
       </button>
-      <a href="notes.html" class="mode-card">
-        <span class="mode-title">Exam Notes</span>
-        <span class="mode-desc">Read-through summary of everything above, bilingual.</span>
-      </a>
-      <a href="recap-worksheet.html" class="mode-card">
-        <span class="mode-title">Recap Worksheet</span>
-        <span class="mode-desc">The 5 recap pages, blanked out. Fill from memory, check after.</span>
-      </a>
     </div>
   </section>
 
@@ -103,5 +105,6 @@
   <script src="storage.js"></script>
   <script src="app.js"></script>
   <script src="content-app.js"></script>
+  <script src="gnb.js"></script>
 </body>
 </html>

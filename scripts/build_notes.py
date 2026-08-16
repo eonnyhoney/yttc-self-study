@@ -1,25 +1,27 @@
-"""Renders a bilingual, printable exam-review page straight from the content
-quiz's source data. Static HTML on purpose: this is read before the exam,
-not clicked through, so it should open instantly and print cleanly with no
-JS dependency for its content.
+"""Renders the exam-scope content as bilingual read-through pages: a landing
+page linking to one page per subject, each with a GNB (site-wide) and an LNB
+(subject switcher + this page's own chapter jumps). Static HTML on purpose:
+read before the exam, not clicked through, so it should open instantly and
+print cleanly with no JS dependency for its content.
 """
-import html
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from nav import esc, render_nav_shell, render_category_lnb, HEAD_LINKS, BODY_SCRIPT  # noqa: E402
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(BASE, 'data', 'content-source.json')
-OUT = os.path.join(BASE, 'notes.html')
 
-SUBJECT_ORDER = ['Philosophy', 'Meditation', 'Anatomy', 'Asana']
-
-
-def esc(s):
-    # quote=True (the default) so this is always safe to place inside a
-    # double-quoted HTML attribute, not just in text content. A blank whose
-    # answer contains a literal '"' (e.g. 30") broke data-answer="..." when
-    # this used quote=False.
-    return html.escape(str(s if s is not None else ''))
+# Philosophy's own chapter split mirrors the recap worksheet's page grouping —
+# same 4 source pages, same titles, so the two artifacts read consistently.
+PHIL_PAGE_TITLES = [
+    ('p.214', 'Foundations of Yoga'),
+    ('p.215', "Patanjali's Yoga Sutras"),
+    ('p.216', 'Hatha Yoga Texts'),
+    ('p.217', 'Prana & Kundalini'),
+]
 
 
 def bilingual(en_html, ko_text):
@@ -72,9 +74,8 @@ def unit_card(u, priority=False):
     )
 
 
-def render_subject_units(units, subject, skip_ids=()):
-    rows = [u for u in units if u['subject'] == subject and u['id'] not in skip_ids]
-    return ''.join(unit_card(u) for u in rows)
+def render_units(units, skip_ids=()):
+    return ''.join(unit_card(u) for u in units if u['id'] not in skip_ids)
 
 
 def render_priority_units(units, ids):
@@ -113,10 +114,9 @@ def render_asana_pose_table(questions, units):
                 for alt in base.split('/'):
                     name_map.setdefault(alt.strip(), pose)
 
-    poses = questions  # list of mc questions with a "Pose — Area" topic
     grouped = {}
     order = []
-    for q in poses:
+    for q in questions:
         topic = q.get('topic') or ''
         if ' — ' not in topic:
             continue
@@ -147,59 +147,140 @@ def render_asana_pose_table(questions, units):
     )
 
 
-PAGE_TEMPLATE = """<!doctype html>
+PAGE_SHELL = """<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>YTTC Exam Notes</title>
+<title>{title}</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="notes.css">
+""" + HEAD_LINKS + """
 </head>
 <body class="notes-page">
-<header class="n-header">
-  <nav class="n-toc">
-    <a href="index.html" class="n-logo">YTTC Study</a>
-    <a href="#philosophy">Philosophy</a>
-    <a href="#meditation">Meditation</a>
-    <a href="#anatomy">Anatomy</a>
-    <a href="#asana">Asana</a>
-    <a href="index.html" class="n-back">← Back to quiz</a>
-  </nav>
-  <h1>YTTC Exam Notes</h1>
-  <p class="n-sub">Everything the exam draws from, in one pass. English first, Korean underneath.</p>
-</header>
-
-<section id="philosophy" class="n-section">
-  <h2>Philosophy</h2>
-  {philosophy}
-</section>
-
-<section id="meditation" class="n-section">
-  <h2>Meditation</h2>
-  {meditation}
-</section>
-
-<section id="anatomy" class="n-section">
-  <h2>Anatomy</h2>
-  <h3 class="n-subsection">Instructor's review questions (highest priority)</h3>
-  {anatomy_priority}
-  <h3 class="n-subsection">General content</h3>
-  {anatomy}
-  <h3 class="n-subsection">System summaries</h3>
-  {anatomy_essays}
-</section>
-
-<section id="asana" class="n-section">
-  <h2>Asana</h2>
-  {asana}
-  <h3 class="n-subsection">Pose quick reference</h3>
-  {asana_poses}
-</section>
-
+{nav}
+{body}
+""" + BODY_SCRIPT + """
 </body>
 </html>
 """
+
+
+def write_page(path, title, active_href, lnb_html, body):
+    page = PAGE_SHELL.format(
+        title=esc(title),
+        nav=render_nav_shell(active_href, lnb_html),
+        body=body,
+    )
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(page)
+    print('wrote', path, '(%d bytes)' % len(page))
+
+
+def build_landing(out_dir):
+    cards = [
+        ('Philosophy', 'notes-philosophy.html', 'The 4 recap pages, in full.'),
+        ('Meditation', 'notes-meditation.html', 'The 1-page recap, in full.'),
+        ('Anatomy', 'notes-anatomy.html', "Instructor's questions, general content, system essays."),
+        ('Asana', 'notes-asana.html', 'Classification, plus a benefit/caution/cueing table per pose.'),
+    ]
+    card_html = ''.join(
+        '<a href="' + href + '" class="mode-card">'
+        '<span class="mode-title">' + esc(title) + '</span>'
+        '<span class="mode-desc">' + esc(desc) + '</span>'
+        '</a>'
+        for title, href, desc in cards
+    )
+    body = (
+        '<div class="n-header-block">'
+        '<h1>Summary Notes</h1>'
+        '<p class="n-sub">Everything the exam draws from. English first, Korean underneath. Pick a subject.</p>'
+        '</div>'
+        '<div class="mode-cards">' + card_html + '</div>'
+    )
+    write_page(os.path.join(out_dir, 'notes.html'), 'YTTC Summary Notes', 'notes.html', '', body)
+
+
+def build_philosophy(out_dir, units):
+    phil = [u for u in units if u['subject'] == 'Philosophy']
+    by_page = {}
+    for u in phil:
+        by_page.setdefault(u['source'], []).append(u)
+
+    chapters = [(t, '#' + p.replace('.', '-')) for p, t in PHIL_PAGE_TITLES]
+    lnb = render_category_lnb('notes-philosophy.html', chapters)
+
+    sections = ''
+    for page, title in PHIL_PAGE_TITLES:
+        sections += (
+            '<section id="' + page.replace('.', '-') + '" class="n-section">'
+            '<h2>' + esc(title) + ' <span class="n-source">(' + esc(page) + ')</span></h2>'
+            + render_units(by_page.get(page, [])) +
+            '</section>'
+        )
+    body = '<div class="n-header-block"><h1>Philosophy</h1></div>' + sections
+    write_page(os.path.join(out_dir, 'notes-philosophy.html'), 'Philosophy — YTTC Notes',
+               'notes.html', lnb, body)
+
+
+def build_meditation(out_dir, units):
+    med = [u for u in units if u['subject'] == 'Meditation']
+    lnb = render_category_lnb('notes-meditation.html')
+    body = (
+        '<div class="n-header-block"><h1>Meditation</h1></div>'
+        '<section class="n-section">' + render_units(med) + '</section>'
+    )
+    write_page(os.path.join(out_dir, 'notes-meditation.html'), 'Meditation — YTTC Notes',
+               'notes.html', lnb, body)
+
+
+def build_anatomy(out_dir, units, questions):
+    priority_ids = [u['id'] for u in units if u.get('importance') == 'core']
+    chapters = [
+        ("Instructor's questions", '#priority'),
+        ('General content', '#general'),
+        ('System summaries', '#essays'),
+    ]
+    lnb = render_category_lnb('notes-anatomy.html', chapters)
+    body = (
+        '<div class="n-header-block"><h1>Anatomy</h1></div>'
+        '<section id="priority" class="n-section">'
+        '<h2>Instructor’s review questions (highest priority)</h2>'
+        + render_priority_units(units, priority_ids) +
+        '</section>'
+        '<section id="general" class="n-section">'
+        '<h2>General content</h2>'
+        + render_units([u for u in units if u['subject'] == 'Anatomy'], skip_ids=set(priority_ids)) +
+        '</section>'
+        '<section id="essays" class="n-section">'
+        '<h2>System summaries</h2>'
+        + render_anatomy_essays(questions) +
+        '</section>'
+    )
+    write_page(os.path.join(out_dir, 'notes-anatomy.html'), 'Anatomy — YTTC Notes',
+               'notes.html', lnb, body)
+
+
+def build_asana(out_dir, units, questions):
+    asana_mc = [q for q in questions if q['subject'] == 'Asana' and q['type'] == 'mc']
+    chapters = [
+        ('Classification', '#classification'),
+        ('Pose quick reference', '#poses'),
+    ]
+    lnb = render_category_lnb('notes-asana.html', chapters)
+    body = (
+        '<div class="n-header-block"><h1>Asana</h1></div>'
+        '<section id="classification" class="n-section">'
+        '<h2>Classification</h2>'
+        + render_units([u for u in units if u['subject'] == 'Asana']) +
+        '</section>'
+        '<section id="poses" class="n-section">'
+        '<h2>Pose quick reference</h2>'
+        + render_asana_pose_table(asana_mc, units) +
+        '</section>'
+    )
+    write_page(os.path.join(out_dir, 'notes-asana.html'), 'Asana — YTTC Notes',
+               'notes.html', lnb, body)
 
 
 def main():
@@ -208,21 +289,11 @@ def main():
     units = data['units']
     questions = data['questions']
 
-    asana_mc = [q for q in questions if q['subject'] == 'Asana' and q['type'] == 'mc']
-    priority_ids = [u['id'] for u in units if u.get('importance') == 'core']
-
-    page = PAGE_TEMPLATE.format(
-        philosophy=render_subject_units(units, 'Philosophy'),
-        meditation=render_subject_units(units, 'Meditation'),
-        anatomy_priority=render_priority_units(units, priority_ids),
-        anatomy=render_subject_units(units, 'Anatomy', skip_ids=set(priority_ids)),
-        anatomy_essays=render_anatomy_essays(questions),
-        asana=render_subject_units(units, 'Asana'),
-        asana_poses=render_asana_pose_table(asana_mc, units),
-    )
-    with open(OUT, 'w', encoding='utf-8') as f:
-        f.write(page)
-    print('wrote', OUT, '(%d bytes)' % len(page))
+    build_landing(BASE)
+    build_philosophy(BASE, units)
+    build_meditation(BASE, units)
+    build_anatomy(BASE, units, questions)
+    build_asana(BASE, units, questions)
 
 
 if __name__ == '__main__':

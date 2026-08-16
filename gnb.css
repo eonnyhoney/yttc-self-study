@@ -1,0 +1,111 @@
+/* Shared top navigation for every page: a global bar (GNB, logo + the 3
+   quiz-type destinations) and, on pages that need in-page jumps, a local bar
+   (LNB) stacked directly beneath it. Both live inside #nav-shell so they
+   hide and reveal together as one unit on scroll (see gnb.js) rather than
+   fighting each other for space. */
+
+#nav-shell {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  margin: 0 -1.25rem;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  transition: transform 0.2s ease;
+}
+
+#nav-shell.nav-hidden {
+  transform: translateY(-100%);
+}
+
+.gnb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+}
+
+.gnb-logo {
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--text);
+  text-decoration: none;
+  margin-right: 0.75rem;
+}
+
+.gnb-logo:hover {
+  color: var(--accent);
+}
+
+.gnb-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.gnb-links a {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.gnb-links a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.gnb-links a.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.lnb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.lnb-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--border);
+}
+
+.lnb-group:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.lnb a {
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.lnb a:hover {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.lnb a.active {
+  color: var(--accent);
+  font-weight: 800;
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+@media print {
+  #nav-shell { display: none; }
+}
