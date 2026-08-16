@@ -47,6 +47,7 @@
   margin: 0;
 }
 
+/* Plain (n) marker, used only in the answer key where there's no input. */
 .blank {
   display: inline-block;
   min-width: 5.5rem;
@@ -57,6 +58,42 @@
   font-weight: 700;
   font-size: 0.75rem;
   vertical-align: baseline;
+}
+
+.blank-wrap {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.15rem;
+  vertical-align: baseline;
+}
+
+.blank-n {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.blank-input {
+  min-width: 5.5rem;
+  padding: 0 0.15rem;
+  border: none;
+  border-bottom: 1.5px solid var(--text);
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.blank-input:focus {
+  outline: none;
+  border-bottom-color: var(--accent);
+}
+
+.blank-input::placeholder {
+  color: var(--border);
+  font-weight: 400;
 }
 
 .ws-answers {
@@ -86,5 +123,8 @@
 @media print {
   .ws-answers:not([open]) { display: none; }
   .n-toc { display: none; }
-  .blank { border-bottom-color: #000; }
+  .blank,
+  .blank-input {
+    border-bottom-color: #000;
+  }
 }

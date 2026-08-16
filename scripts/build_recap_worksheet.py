@@ -25,10 +25,13 @@ def esc(s):
     return html.escape(str(s if s is not None else ''), quote=False)
 
 
-def numbered_blanks(text, blanks):
+def numbered_blanks(text, blanks, unit_id=None):
     """Locates each blank's position in the sentence and replaces it with a
-    numbered blank, numbered by where it actually falls in the sentence
-    (not by the order the data happens to list them in)."""
+    numbered input the reader types into, numbered by where it actually falls
+    in the sentence (not by the order the data happens to list them in).
+    `unit_id` is required to render inputs (each needs a stable, page-unique
+    key for localStorage); pass None to get plain (n) markers for the answer
+    key, which has no input to key."""
     spans = []
     for b in blanks:
         idx = text.find(b)
@@ -42,7 +45,17 @@ def numbered_blanks(text, blanks):
     key = []
     for i, (start, end, b) in enumerate(spans, 1):
         out.append(esc(text[last:start]))
-        out.append('<span class="blank">(' + str(i) + ')</span>')
+        if unit_id is None:
+            out.append('<span class="blank">(' + str(i) + ')</span>')
+        else:
+            blank_id = esc(unit_id) + '__' + str(i)
+            out.append(
+                '<span class="blank-wrap">'
+                '<span class="blank-n">(' + str(i) + ')</span>'
+                '<input type="text" class="blank-input" id="b-' + blank_id + '" '
+                'data-key="' + blank_id + '" autocomplete="off" autocapitalize="off" spellcheck="false">'
+                '</span>'
+            )
         key.append((i, b))
         last = end
     out.append(esc(text[last:]))
@@ -50,7 +63,7 @@ def numbered_blanks(text, blanks):
 
 
 def render_item(n, unit):
-    sentence, _key = numbered_blanks(unit['text'], unit['blanks'])
+    sentence, _key = numbered_blanks(unit['text'], unit['blanks'], unit_id=unit['id'])
     return (
         '<li class="ws-item">'
         '<p class="ws-sentence"><span class="ws-num">' + str(n) + '.</span> ' + sentence + '</p>'
@@ -99,6 +112,7 @@ PAGE_TEMPLATE = """<!doctype html>
   <p class="n-sub">The 5 recap pages, blanked out. Fill from memory, then open each page's answers to check.</p>
 </header>
 {sections}
+<script src="worksheet.js"></script>
 </body>
 </html>
 """
