@@ -6,12 +6,14 @@
     categoryPool: {},
     progress: {},
     currentQuestion: null,
-    answered: false
+    answered: false,
+    lang: 'ko'
   };
 
   var setupEl = document.getElementById('setup');
   var quizEl = document.getElementById('quiz');
   var filtersEl = document.getElementById('category-filters');
+  var langToggleEl = document.getElementById('lang-toggle');
   var startBtn = document.getElementById('start-btn');
   var wrongOnlyBtn = document.getElementById('wrong-only-btn');
   var wrongOnlyNoticeEl = document.getElementById('wrong-only-notice');
@@ -70,6 +72,8 @@
     }
     wrongOnlyNoticeEl.hidden = true;
     state.pool = pool;
+    var checkedLang = langToggleEl.querySelector('input[name=lang]:checked');
+    state.lang = checkedLang ? checkedLang.value : 'ko';
     setupEl.hidden = true;
     quizEl.hidden = false;
     nextQuestion();
@@ -81,7 +85,7 @@
     nextBtn.hidden = true;
     var entry = Quiz.pickNextEntry(state.pool);
     var categoryPool = state.categoryPool[entry.category] || state.pool;
-    state.currentQuestion = Quiz.generateQuestion(entry, categoryPool, window.VOCAB);
+    state.currentQuestion = Quiz.generateQuestion(entry, categoryPool, window.VOCAB, state.lang);
     renderQuestion(state.currentQuestion);
     progressEl.textContent = '남은 오답 노트: ' + Storage.wrongIds(state.progress).length + '개';
   }
