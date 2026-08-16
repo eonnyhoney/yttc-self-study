@@ -25,6 +25,27 @@ def esc(s):
     return html.escape(str(s if s is not None else ''), quote=False)
 
 
+def render_blank_group(n, answer, blank_id):
+    """One blank's input(s). A multi-word answer gets one input per word —
+    the classic worksheet convention of a line per word — so the number of
+    blanks itself hints how many words are expected."""
+    words = answer.split()
+    inputs = []
+    for wi, word in enumerate(words):
+        key = blank_id + '_w' + str(wi)
+        inputs.append(
+            '<input type="text" class="blank-input" id="b-' + esc(key) + '" '
+            'data-key="' + esc(key) + '" data-answer="' + esc(word) + '" '
+            'autocomplete="off" autocapitalize="off" spellcheck="false">'
+        )
+    return (
+        '<span class="blank-wrap">'
+        '<span class="blank-n">(' + str(n) + ')</span>'
+        + ''.join(inputs) +
+        '</span>'
+    )
+
+
 def numbered_blanks(text, blanks, unit_id=None):
     """Locates each blank's position in the sentence and replaces it with a
     numbered input the reader types into, numbered by where it actually falls
@@ -49,13 +70,7 @@ def numbered_blanks(text, blanks, unit_id=None):
             out.append('<span class="blank">(' + str(i) + ')</span>')
         else:
             blank_id = esc(unit_id) + '__' + str(i)
-            out.append(
-                '<span class="blank-wrap">'
-                '<span class="blank-n">(' + str(i) + ')</span>'
-                '<input type="text" class="blank-input" id="b-' + blank_id + '" '
-                'data-key="' + blank_id + '" autocomplete="off" autocapitalize="off" spellcheck="false">'
-                '</span>'
-            )
+            out.append(render_blank_group(i, b, blank_id))
         key.append((i, b))
         last = end
     out.append(esc(text[last:]))

@@ -63,7 +63,8 @@
 .blank-wrap {
   display: inline-flex;
   align-items: baseline;
-  gap: 0.15rem;
+  flex-wrap: wrap;
+  gap: 0.3rem;
   vertical-align: baseline;
 }
 
@@ -94,6 +95,20 @@
 .blank-input::placeholder {
   color: var(--border);
   font-weight: 400;
+}
+
+/* Graded on blur (see worksheet.js). Cleared while the field is being
+   retyped so a stale color never disagrees with what's currently in it. */
+.blank-input.is-correct {
+  color: var(--correct-text);
+  border-bottom-color: var(--correct-border);
+  background: var(--correct-bg);
+}
+
+.blank-input.is-incorrect {
+  color: var(--incorrect-text);
+  border-bottom-color: var(--incorrect-border);
+  background: var(--incorrect-bg);
 }
 
 .ws-answers {
